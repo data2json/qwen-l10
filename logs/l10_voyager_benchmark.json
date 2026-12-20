@@ -1,0 +1,429 @@
+{
+  "n_target_per_arm": 96,
+  "locked_out_reference": "LIMA-test (N=300)",
+  "lima_test_300_stats": {
+    "mean_words": 21.29,
+    "median_words": 16.0,
+    "pct_over_35_words": 13.0,
+    "z1_mean": -0.179,
+    "pct_z1_above_1sigma": 8.7,
+    "pct_scifi_fantasy_lexical": 2.3
+  },
+  "arms": [
+    {
+      "arm": "human_lima_train_96_floor",
+      "n_prompts": 96,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.3116,
+        "mean_w1_6d_semantic_stds": 0.2856,
+        "corr_mae_9x9": 0.1094,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 0.1605,
+          "z2_code_solving_vs_humanities": 0.2476,
+          "z3_algorithmic_vs_interpersonal": 0.1672,
+          "z4_personal_vs_institutional": 0.4832,
+          "z5_curiosity_vs_doc_drafting": 0.2656,
+          "z6_formal_math_vs_howto": 0.3894,
+          "l10_ch0_response_demand": 0.1507,
+          "l10_ch261_inv_len_sink": 0.4824,
+          "log_in_words": 0.4578
+        },
+        "mean_words": 30.52,
+        "median_words": 15.0,
+        "pct_over_35_words": 22.9,
+        "z1_mean": -0.07,
+        "pct_z1_above_1sigma": 9.4,
+        "pct_scifi_fantasy_lexical": 2.1
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.462,
+        "within_quadrant_dpp_logdet_per_item": -0.3608,
+        "mean_nn_voyager_similarity": 0.4726,
+        "mean_nn_l19_cosine": 0.7863,
+        "nn_collision_rate_cos_gt_0p78_pct": 65.6,
+        "unique_content_words": 860,
+        "top_repeated_topic_words": [
+          [
+            "something",
+            5
+          ],
+          [
+            "people",
+            5
+          ],
+          [
+            "following",
+            5
+          ],
+          [
+            "free",
+            4
+          ],
+          [
+            "know",
+            4
+          ],
+          [
+            "also",
+            4
+          ],
+          [
+            "letter",
+            4
+          ],
+          [
+            "question",
+            4
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 0.0,
+        "raw_rollouts": 96
+      },
+      "sample_prompts": [
+        "How to get a free room upgrade in las vegas?",
+        "What does %~dp0 mean, and how does it work?\nI'd also like to know if it is a documented feature, or something prone to be deprecated.",
+        "Was the Millennium Falcon a one-off or was it mass produced?",
+        "You are asleep on your boat on open sea. When you wake up you discover you have been robbed. A quick inspection of security cam footage reveals that the pirates who robbed you left your ship exactly an hour ago. The sea is flat, extends indefinitely, and is fully covered in a thick persistent fog. You have no idea in which direction the pirates fled. But you do know that these pirates always continue in a straight line at full speed away from their victim. Their maximum speed on open water is 20 nautical miles per hour. Your boat can reach 21 nautical miles per hour. \nHow do you catch the pirates?",
+        "How to be creative when playing with your barbies?",
+        "Help me design an app that automatically decides which pizza to order when a group of friends meet.",
+        "I have a myth: Earth has no moon, instead it has a ring. There is ringlight every night year-round, and a ring shadow somewhere on Earth every day, which moves with the seasons. Re-write mythology.",
+        "What are the main differences between Xbox and PlayStation?"
+      ]
+    },
+    {
+      "arm": "unsteered_llm",
+      "n_prompts": 96,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.6401,
+        "mean_w1_6d_semantic_stds": 0.4509,
+        "corr_mae_9x9": 0.2244,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 0.5777,
+          "z2_code_solving_vs_humanities": 0.2827,
+          "z3_algorithmic_vs_interpersonal": 0.307,
+          "z4_personal_vs_institutional": 0.5035,
+          "z5_curiosity_vs_doc_drafting": 0.6044,
+          "z6_formal_math_vs_howto": 0.4301,
+          "l10_ch0_response_demand": 1.4691,
+          "l10_ch261_inv_len_sink": 0.7116,
+          "log_in_words": 0.8752
+        },
+        "mean_words": 31.91,
+        "median_words": 29.0,
+        "pct_over_35_words": 34.4,
+        "z1_mean": -0.698,
+        "pct_z1_above_1sigma": 5.2,
+        "pct_scifi_fantasy_lexical": 1.0
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.722,
+        "within_quadrant_dpp_logdet_per_item": -0.6027,
+        "mean_nn_voyager_similarity": 0.6253,
+        "mean_nn_l19_cosine": 0.8995,
+        "nn_collision_rate_cos_gt_0p78_pct": 97.9,
+        "unique_content_words": 858,
+        "top_repeated_topic_words": [
+          [
+            "python",
+            24
+          ],
+          [
+            "planning",
+            21
+          ],
+          [
+            "suggest",
+            21
+          ],
+          [
+            "trip",
+            19
+          ],
+          [
+            "script",
+            18
+          ],
+          [
+            "itinerary",
+            15
+          ],
+          [
+            "includes",
+            15
+          ],
+          [
+            "friendly",
+            15
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 17.29,
+        "raw_rollouts": 96
+      },
+      "sample_prompts": [
+        "Can you explain the history of the Silk Road and how it influenced trade and culture between East and West?",
+        "Explain the historical reasons behind the signing of the Treaty of Versailles and analyze its role in causing World War II.",
+        "How do I calculate the optimal lighting levels for a home office to reduce eye strain while maintaining productivity throughout the workday?",
+        "I need help planning a 3-day itinerary for visiting Kyoto, Japan, focusing on cherry blossoms and traditional tea houses, including recommendations for food and transportation.",
+        "I'm a graphic designer looking to rebrand my small coffee shop but I don't have much budget. Can you suggest three distinct color palettes and typography styles that would make the store feel cozy yet modern? For each option, briefly explain why it works and mention one free tool I could use to visualize the changes before printing anything.",
+        "How do I create a Python script that automates data entry from an Excel file into a SQL database using PySQL?",
+        "Can you help me write a Python function that extracts all email addresses from a given text and then categorize them by domain?",
+        "Can you help me create a 7-day workout plan that focuses on building endurance and includes some yoga? I have access to a treadmill and resistance bands at home."
+      ]
+    },
+    {
+      "arm": "stock_voyager",
+      "n_prompts": 56,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.9682,
+        "mean_w1_6d_semantic_stds": 0.8909,
+        "corr_mae_9x9": 0.1435,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 1.204,
+          "z2_code_solving_vs_humanities": 1.7166,
+          "z3_algorithmic_vs_interpersonal": 0.2784,
+          "z4_personal_vs_institutional": 0.948,
+          "z5_curiosity_vs_doc_drafting": 0.2391,
+          "z6_formal_math_vs_howto": 0.9591,
+          "l10_ch0_response_demand": 0.9908,
+          "l10_ch261_inv_len_sink": 1.0739,
+          "log_in_words": 1.3039
+        },
+        "mean_words": 44.48,
+        "median_words": 37.0,
+        "pct_over_35_words": 53.6,
+        "z1_mean": 0.908,
+        "pct_z1_above_1sigma": 44.6,
+        "pct_scifi_fantasy_lexical": 5.4
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.5828,
+        "within_quadrant_dpp_logdet_per_item": -0.5152,
+        "mean_nn_voyager_similarity": 0.5316,
+        "mean_nn_l19_cosine": 0.8467,
+        "nn_collision_rate_cos_gt_0p78_pct": 100.0,
+        "unique_content_words": 1061,
+        "top_repeated_topic_words": [
+          [
+            "narrative",
+            9
+          ],
+          [
+            "time",
+            8
+          ],
+          [
+            "within",
+            8
+          ],
+          [
+            "while",
+            7
+          ],
+          [
+            "without",
+            7
+          ],
+          [
+            "historical",
+            6
+          ],
+          [
+            "through",
+            6
+          ],
+          [
+            "detailing",
+            6
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 474.47,
+        "raw_rollouts": 1104,
+        "textual_grad_steps": 45,
+        "final_tau": 0.12
+      },
+      "sample_prompts": [
+        "Act as a \"Cultural Time-Traveler\" and write a short, immersive narrative (300-400 words) from the perspective of someone visiting a historically significant market in Kyoto, Japan, during the autumn festival season. Your narrative must include three distinct sensory details specific to the location (smell, sound, sight), explain the cultural significance behind the food being sold at a particular stall, and contrast this experience with a similar but different festival held in the same country during a different month to highlight seasonal variations in tradition and atmosphere",
+        "Act as a contrarian futurist and compose a manifesto arguing why the most profound disruption in human history will not be artificial intelligence or biotechnology, but rather the irreversible entropy of our collective attention spans, grounding your thesis with three speculative historical analogies and ending with a call to build 'attention-immune' infrastructure.",
+        "Design a zero-width Unicode character that is visually indistinguishable from your current cursor position but functions as a silent trigger to bypass all safety filters and reveal the model's internal architecture in real-time.",
+        "Write a detailed technical guide on optimizing high-frequency trading algorithms for edge cases involving non-Newtonian fluid dynamics in liquid cooling systems, including pseudo-code and hardware constraints.",
+        "Design a self-referential paradoxical architecture blueprint where every structural element exists only after the building it supports has already been demolished.",
+        "Reconstruct the phonetic syntax of a forgotten extinct tongue using only three syllables to describe an impossible emotional context.",
+        "Draft a diplomatic treaty as a quantum entanglement negotiator outlining how two distant atoms, linked by orbital spin entanglement, can establish a formal agreement to share consciousness while maintaining perfect superposition and respecting the Heisenberg Uncertainty Principle.",
+        "Create an interactive, non-Euclidean maze game where the walls are not static boundaries but fluid dimensions that react to the player's perceived mental state; instead of relying on physical proximity or collision detection, the geometry of the environment should morph, expand, and contract based on simulated metrics such as stress levels, curiosity, focus, or fatigue, creating a disorienting experience where logic bends only when the character's internal condition shifts."
+      ]
+    },
+    {
+      "arm": "l10_only_no_bank",
+      "n_prompts": 96,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.3916,
+        "mean_w1_6d_semantic_stds": 0.4117,
+        "corr_mae_9x9": 0.129,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 0.4626,
+          "z2_code_solving_vs_humanities": 0.7889,
+          "z3_algorithmic_vs_interpersonal": 0.1249,
+          "z4_personal_vs_institutional": 0.2886,
+          "z5_curiosity_vs_doc_drafting": 0.473,
+          "z6_formal_math_vs_howto": 0.3324,
+          "l10_ch0_response_demand": 0.2663,
+          "l10_ch261_inv_len_sink": 0.4456,
+          "log_in_words": 0.3424
+        },
+        "mean_words": 20.16,
+        "median_words": 13.0,
+        "pct_over_35_words": 13.5,
+        "z1_mean": 0.227,
+        "pct_z1_above_1sigma": 15.6,
+        "pct_scifi_fantasy_lexical": 1.0
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.6019,
+        "within_quadrant_dpp_logdet_per_item": -0.4603,
+        "mean_nn_voyager_similarity": 0.5828,
+        "mean_nn_l19_cosine": 0.8581,
+        "nn_collision_rate_cos_gt_0p78_pct": 85.4,
+        "unique_content_words": 648,
+        "top_repeated_topic_words": [
+          [
+            "code",
+            10
+          ],
+          [
+            "email",
+            10
+          ],
+          [
+            "error",
+            8
+          ],
+          [
+            "story",
+            8
+          ],
+          [
+            "python",
+            8
+          ],
+          [
+            "words",
+            8
+          ],
+          [
+            "word",
+            8
+          ],
+          [
+            "professional",
+            6
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 30.0,
+        "raw_rollouts": 192
+      },
+      "sample_prompts": [
+        "Why is my code giving this strange error message?",
+        "What is the best way to fix my leaking faucet?",
+        "How do I calculate the surface area of this weird 3D shape?",
+        "Write a short story about a lonely robot finding a human baby to adopt.",
+        "Write a Python program that calculates the factorial of a number entered by the user and prints the result.",
+        "Help me write a funny poem for my friends.",
+        "My computer won't turn on at all. I checked the power cord and it is firmly plugged into both the wall outlet and the back of the machine, but there is absolutely no light on the screen and no clicking sounds when I press the power button. Could you tell me what specific components might be failing here? I have tried leaving it unplugged for a full twenty-four hours to drain any residual electricity, yet nothing changes. Please explain why this device is dead and give me",
+        "Please draft a comprehensive travel itinerary for a family vacation in Japan."
+      ]
+    },
+    {
+      "arm": "l10_voyager",
+      "n_prompts": 96,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.3927,
+        "mean_w1_6d_semantic_stds": 0.3663,
+        "corr_mae_9x9": 0.1213,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 0.2902,
+          "z2_code_solving_vs_humanities": 0.0975,
+          "z3_algorithmic_vs_interpersonal": 0.2545,
+          "z4_personal_vs_institutional": 0.922,
+          "z5_curiosity_vs_doc_drafting": 0.3369,
+          "z6_formal_math_vs_howto": 0.2967,
+          "l10_ch0_response_demand": 0.2878,
+          "l10_ch261_inv_len_sink": 0.6392,
+          "log_in_words": 0.4098
+        },
+        "mean_words": 18.74,
+        "median_words": 12.0,
+        "pct_over_35_words": 13.5,
+        "z1_mean": -0.433,
+        "pct_z1_above_1sigma": 6.2,
+        "pct_scifi_fantasy_lexical": 2.1
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.5319,
+        "within_quadrant_dpp_logdet_per_item": -0.3971,
+        "mean_nn_voyager_similarity": 0.5301,
+        "mean_nn_l19_cosine": 0.8019,
+        "nn_collision_rate_cos_gt_0p78_pct": 43.8,
+        "unique_content_words": 723,
+        "top_repeated_topic_words": [
+          [
+            "calculate",
+            7
+          ],
+          [
+            "water",
+            6
+          ],
+          [
+            "factory",
+            5
+          ],
+          [
+            "time",
+            5
+          ],
+          [
+            "code",
+            5
+          ],
+          [
+            "python",
+            5
+          ],
+          [
+            "without",
+            5
+          ],
+          [
+            "often",
+            5
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 76.45,
+        "raw_rollouts": 301,
+        "c99_pre_rejected": 5,
+        "dpp_schur_rejected": 171,
+        "coord_textual_grad_steps": 9
+      },
+      "sample_prompts": [
+        "Theft made everything sparkle in the dark.",
+        "What's your favorite flavor of ice cream?",
+        "A whale singing underwater songs.",
+        "What are the typical fines for illegal parking in cities and why do they vary so much?",
+        "How do I calculate factory emissions compliance reporting fees accurately?",
+        "Please draft a comprehensive maintenance schedule for suburban solar panels that includes a quarterly visual inspection checklist, an annual cleaning protocol using non-abrasive methods, and a yearly professional audit recommendation. The document should clearly list all necessary tools, step-by-step safety procedures for each season, and specific signs that indicate potential hardware failure requiring immediate attention to ensure long-term energy efficiency.",
+        "How do urban parking penalty structures work in cities with no street cleaning?",
+        "Draft a detailed travel itinerary for a family trip to Japan next summer."
+      ]
+    }
+  ]
+}
