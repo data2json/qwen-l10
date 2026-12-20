@@ -341,7 +341,7 @@
       ]
     },
     {
-      "arm": "l10_voyager",
+      "arm": "l10_voyager_v1",
       "n_prompts": 96,
       "macro_fidelity_vs_lima_test_300": {
         "mean_w1_9d_stds": 0.3927,
@@ -390,11 +390,11 @@
             5
           ],
           [
-            "code",
+            "python",
             5
           ],
           [
-            "python",
+            "code",
             5
           ],
           [
@@ -423,6 +423,91 @@
         "Please draft a comprehensive maintenance schedule for suburban solar panels that includes a quarterly visual inspection checklist, an annual cleaning protocol using non-abrasive methods, and a yearly professional audit recommendation. The document should clearly list all necessary tools, step-by-step safety procedures for each season, and specific signs that indicate potential hardware failure requiring immediate attention to ensure long-term energy efficiency.",
         "How do urban parking penalty structures work in cities with no street cleaning?",
         "Draft a detailed travel itinerary for a family trip to Japan next summer."
+      ]
+    },
+    {
+      "arm": "l10_voyager",
+      "n_prompts": 96,
+      "macro_fidelity_vs_lima_test_300": {
+        "mean_w1_9d_stds": 0.3258,
+        "mean_w1_6d_semantic_stds": 0.3184,
+        "corr_mae_9x9": 0.097,
+        "w1_by_dim": {
+          "z1_imaginative_vs_practical": 0.1555,
+          "z2_code_solving_vs_humanities": 0.2361,
+          "z3_algorithmic_vs_interpersonal": 0.2817,
+          "z4_personal_vs_institutional": 0.3959,
+          "z5_curiosity_vs_doc_drafting": 0.3511,
+          "z6_formal_math_vs_howto": 0.4904,
+          "l10_ch0_response_demand": 0.221,
+          "l10_ch261_inv_len_sink": 0.4821,
+          "log_in_words": 0.3183
+        },
+        "mean_words": 18.33,
+        "median_words": 13.0,
+        "pct_over_35_words": 7.3,
+        "z1_mean": -0.229,
+        "pct_z1_above_1sigma": 15.6,
+        "pct_scifi_fantasy_lexical": 1.0
+      },
+      "micro_diversity_voyager_kernel": {
+        "global_dpp_logdet_per_item": -0.4249,
+        "within_quadrant_dpp_logdet_per_item": -0.3184,
+        "mean_nn_voyager_similarity": 0.4355,
+        "mean_nn_l19_cosine": 0.7512,
+        "nn_collision_rate_cos_gt_0p78_pct": 16.7,
+        "unique_content_words": 738,
+        "top_repeated_topic_words": [
+          [
+            "without",
+            6
+          ],
+          [
+            "before",
+            6
+          ],
+          [
+            "actually",
+            5
+          ],
+          [
+            "keep",
+            5
+          ],
+          [
+            "next",
+            4
+          ],
+          [
+            "read",
+            4
+          ],
+          [
+            "text",
+            4
+          ],
+          [
+            "error",
+            4
+          ]
+        ]
+      },
+      "runtime": {
+        "wall_sec": 254.02,
+        "raw_rollouts": 734,
+        "c99_pre_rejected": 0,
+        "dpp_schur_rejected": 306,
+        "coord_textual_grad_steps": 23
+      },
+      "sample_prompts": [
+        "Why did you say that?",
+        "What are the core cognitive behavioral therapy techniques used to change thought patterns?",
+        "What if stars were made of glass?",
+        "What is the maximum thermodynamic efficiency a heat engine can theoretically achieve according to the laws of physics?",
+        "What is the length of your original request?",
+        "How often do these specific steps actually happen when citizens want to change their country's foundational rules, and why is the process designed to be so deliberately difficult to pass?",
+        "How does my geothermal energy extraction process impact the grid?",
+        "Do biodiversity conservation efforts align with your goals?"
       ]
     }
   ]
