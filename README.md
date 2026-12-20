@@ -1,53 +1,45 @@
-# `qwen-l10` — Layer-10 Prompt Manifold, Steering & Zero-VRAM Routing (`Qwen/Qwen3.5-4B`)
+# `qwen-l10` — Layer-10 Prompt Manifold, Steering & Zero-VRAM C99 Routing (`Qwen/Qwen3.5-4B` & `0.8B`)
 
-Code, calibration matrices, and experimental logs accompanying the **Layer-10 (`L10`)** series on [logprobs.top](https://logprobs.top).
+Code, C99 inference engines, calibration matrices, and experimental logs accompanying the 5-part **Layer-10 (`L10`)** series on [logprobs.top](https://logprobs.top).
 
-- **Dataset & OOD feature projections:** [huggingface.co/datasets/essobi/qwen35-4b-l10-manifold](https://huggingface.co/datasets/essobi/qwen35-4b-l10-manifold)
-- **Part 1 tag:** `blog-2026-12-20-part1` — *L10 Part 1: What Layer 10 Actually Encodes (and Three Ways Length Fools You)*
+- **Companion Hugging Face Dataset (`1,330` LIMA coords, `19.5K` OOD projections, `2k` inverse-Jacobian + `1k` MILP `j2` synthetic sets, `104.6K` exact L10 teacher corpus):** [huggingface.co/datasets/essobi/qwen35-4b-l10-manifold](https://huggingface.co/datasets/essobi/qwen35-4b-l10-manifold)
+- **Series tags:** `blog-2026-12-20-part1` .. `blog-2026-12-20-part5`
 
 ---
 
-## Quickstart (Part 1 Reproduction, `<1s` CPU)
+## Build & Quickstart
 
-Reproduce the length-confound audit (`Ch 261` `r(1/W) = +0.959`, `R² = 0.923`), the `wikiHow` Voronoi self-purity collapse (`93.5% -> 61.0% -> 52.0% -> 43.5%`), and the whitened `K = 6` (`69.48%` variance) and `K = 4` (`52.99%` variance, `81 / 81` populated `3^4` cells) orthogonal Varimax bases from the numeric Layer-10 activation matrix (`N = 1,030` train + `N = 300` locked-out test):
-
+### 1. Part 1 — Length-Sink Deconfounding & Whitened `6D` / `4D` Varimax Bases (`<1s` CPU)
 ```bash
 python3 scripts/orthogonality_audit.py
 python3 scripts/build_orthogonal_axes.py
 ```
 
-Run the regex-vs-activation comparison against the Hugging Face dataset (`11 / 12` semantic channels fail regex replication; only `Ch 261` matches `"How to..."` at `r = 0.874`):
-
+### 2. Parts 3, 4 & 5 — Compile Zero-VRAM Pure-C99 Routers (`libc + libm [+ libgomp]` only)
 ```bash
-python3 scripts/regex_validation.py
-```
+# 20 ns mid-prefill 4x21 collapse + 4.1 us pre-prefill raw-UTF8 INT8 Region-MLP router (1.78 MB weights included)
+gcc -O3 -mavx2 -mfma -fno-math-errno -shared -fPIC c99/trit_router_81.c -lm -o c99/libtrit_router_81.so
 
-Re-run full `Qwen/Qwen3.5-4B` hidden-state sweeps on GPU (optional):
-
-```bash
-python3 scripts/position_layer_variance.py --device cuda
-python3 scripts/ood_generalization.py --device cuda
+# 42 KB pure-C99 mmap W8A32 Qwen3.5-4B L0..10 + cleaved [17, 9216] L10.down_proj engine
+gcc -O3 -mavx2 -mfma -mf16c -fopenmp -fno-math-errno -shared -fPIC c99/qwen4b_l10_w8a32.c -lm -o c99/libqwen4b_l10_w8a32.so
 ```
 
 ---
 
-## Repository Layout (`blog-2026-12-20-part1`)
+## Repository Layout
 
-| Path | Description |
-| :--- | :--- |
-| `scripts/build_orthogonal_axes.py` | Regresses `[1, W, log(1+W), 1/W]` on train, drops `Ch 0` & `Ch 261`, fits `K=6` & `K=4` whitened Varimax bases, scores held-out `LIMA-test` (`N=300`) |
-| `scripts/orthogonality_audit.py` | Computes `15 x 15` z-scored pairwise cosine matrix and flags `|cos| > 0.35` (`Ch 261` participates in `4 / 6` flagged pairs) |
-| `scripts/regex_validation.py` | Tests keyword/pattern regex batteries against Layer-10 channels |
-| `scripts/position_layer_variance.py` | Decomposes `36 positions x 31 layers` inter-source variance (`Pos 0` `0.227` vs. `Pos 4` `0.029`) |
-| `scripts/ood_generalization.py` | Truncates `Qwen/Qwen3.5-4B` to `layers[0..10]` and evaluates KS `D` & Cohen's `d` on `UltraFeedback` (`test_sft`, `N=1,000`) |
-| `data/lima_15d_features.tsv` | Numeric `1,330 x 15` Layer-10 features + `split`, `source`, `word_len`, `how_to_prefix` |
-| `data/orthogonal_axes_transform.json` | Exact OLS length weights, eigenvalues, `6D` & `4D` Varimax loadings, score matrices, and `P25`/`P75` trit thresholds |
-| `data/lima_orthogonal_6d_coords.tsv` | Deconfounded `6D` & `4D` continuous coordinates and ternary `L/M/H` cell assignments (`1,330` items) |
-| `data/pca_weights.json` | Calibration weights for the 6 creative channels `[39, 1538, 2472, 334, 1010, 17]` |
-| `logs/cache_inter_source.txt` | Raw `36 positions x 31 layers` inter-source variance log |
-| `logs/cache_controlled_1891.txt` | Raw `61 positions x 31 layers = 1,891` `2560-dim` KMeans sweep log |
-| `logs/regex_validation.json` | Archived August 2026 regex-vs-activation correlation audit |
+| Directory / File | Series Part | Description |
+| :--- | :---: | :--- |
+| `c99/trit_router_81.{h,c}` + `trit_router_weights.bin` | Parts 3 & 5 | `19.7 ns` `4x21` collapse, `2,592 B` `81`-row `RoutingPrior81` lookup table, and `4.13 µs` (`389K prompts/s`) `1.78 MB` INT8 pre-tokenizer router |
+| `c99/qwen4b_l10_w8a32.{h,c}` | Part 4 | `42 KB` pure-C99 `mmap` `W8A32` `Qwen3.5-4B` `L0–10` engine (`99.34%` dead-channel cleave on `L10.down_proj`, `16x6` AVX2 FMA, register-blocked DeltaNet, ragged `cu_seqlens` batching) |
+| `routers/` | Parts 4 & 5 | `zero_vram_router.py`, `qwen4b_c99_w8a32_router.py`, `qwen4b_l10_int8_cpu_router.py`, `qwen08b_cpu_router.py`, `intern_decision_prompt_router.py`, `cell_routed_rubric.py` |
+| `scripts/build_orthogonal_axes.py`, `orthogonality_audit.py`, `regex_validation.py`, `position_layer_variance.py`, `ood_generalization.py` | Part 1 | `1,891` position-layer sweeps, regex validation, `[1, W, log(1+W), 1/W]` deconfounding, OOD tests |
+| `scripts/l10_steering_probe.py`, `datamix_steerer.py`, `telegraphic_cot_probe.py`, `j2_lima_pipeline.py` | Part 2 | 11-layer early-exit parity, Löwdin `U_sem` steering, inverse-Jacobian `2k` synthesis, MILP `j2` + phase-gated `s=0.40` telegraphic CoT |
+| `scripts/build_zero_vram_router.py`, `extract_qwen_vocab_prior.py`, `expand_gpu_teacher_110k.py`, `ablate_cycle11.py` | Part 3 | `104.6K` exact L10 teacher distillation, bit-16 partitioned `67.5K` `L0+L10` Qwen vocab prior, bagged `int8` Softsign-Swish MLP compiler |
+| `scripts/distill_qwen08b_l10_token_router.py`, `distill_qwen08b_cpu_router.py`, `verify_c99_w8a32_speed.py`, `bench_cpu_scaling.py` | Part 4 | `Qwen3.5-0.8B` `L0–10` multi-tap unit-RMSNorm Ridge warmstart vs. token co-distillation & CPU Pareto benchmarks |
+| `data/` | Parts 1–5 | `lima_15d_features.tsv`, `orthogonal_axes_transform.json`, `l10_steering_vectors.npz`, `zero_vram_81_table.json`, `intern_decision_router_weights.json` |
+| `logs/` | Parts 1–5 | Raw JSON/TSV evaluation logs for every table in Parts 1–5 |
 
 ## License
 
-Code and numeric transforms are released under Apache-2.0. Underlying LIMA prompt splits follow [GAIR/lima](https://arxiv.org/abs/2305.11206).
+Code, C99 sources, and numeric transforms are released under Apache-2.0.

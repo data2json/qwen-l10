@@ -1,0 +1,394 @@
+{
+  "regime": "cot_quartet_s0.40_uncomp_ans",
+  "telegraphic_cot_scale": 0.4,
+  "n_target": 1000,
+  "n_written": 1000,
+  "hard_gate_pass_rate": 1.0,
+  "mean_g1_g8_q_score": 0.7377,
+  "min_g1_g8_q_score": 0.64098,
+  "mean_think_tokens": 683.99,
+  "mean_answer_tokens": 368.92,
+  "think_closed_naturally_rate": 0.003,
+  "mean_think_articles_copulas_rate": 0.0837,
+  "mean_answer_articles_copulas_rate": 0.0684,
+  "max_abs_deviation_vs_lima": 0.0,
+  "max_abs_deviation_vs_lima_pct": 0.0,
+  "max_abs_deviation_vs_integer_quota": 0.0,
+  "theoretical_integer_rounding_bound": 0.0,
+  "judge_forward_chunks_executed": 683,
+  "judge_items_evaluated": 683,
+  "elapsed_seconds": 530.61,
+  "accepted_rows_per_minute": 113.08,
+  "pipeline_counters": {
+    "raw_think_rollouts": 251,
+    "raw_answer_rollouts": 502,
+    "answer_json_parse_fail": 38,
+    "answer_py_reject:unclosed_code_fence": 3,
+    "answer_py_reject:meta_term_leak:the seed": 1,
+    "answer_py_reject:invalid_python_ast_in_fence": 2,
+    "answer_py_reject:meta_term_leak:provided text": 1,
+    "query_judge_hard_fail": 87,
+    "lazy_backup_answers_skipped": 88,
+    "answer_judge_hard_fail": 76,
+    "answer_hard_fail:success": 62,
+    "answer_hard_fail:q_score<0.64": 52,
+    "answer_hard_fail:G1": 16,
+    "answer_hard_fail:G4": 12,
+    "answer_hard_fail:G8": 20,
+    "answer_hard_fail:natural_delivery": 13,
+    "answer_hard_fail:meta_leak": 13,
+    "judge_forward_chunks": 683,
+    "judge_items_scored": 683,
+    "answer_py_reject:meta_term_leak:informal_reader": 1
+  },
+  "per_axis_deviation": {
+    "cognitive_process": {
+      "Remember": {
+        "lima_prob": 0.066,
+        "target_quota": 66,
+        "realized_count": 66,
+        "realized_prob": 0.066,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Understand": {
+        "lima_prob": 0.104,
+        "target_quota": 104,
+        "realized_count": 104,
+        "realized_prob": 0.104,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Apply": {
+        "lima_prob": 0.436,
+        "target_quota": 436,
+        "realized_count": 436,
+        "realized_prob": 0.436,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Analyze": {
+        "lima_prob": 0.154,
+        "target_quota": 154,
+        "realized_count": 154,
+        "realized_prob": 0.154,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Evaluate": {
+        "lima_prob": 0.023,
+        "target_quota": 23,
+        "realized_count": 23,
+        "realized_prob": 0.023,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Create": {
+        "lima_prob": 0.217,
+        "target_quota": 217,
+        "realized_count": 217,
+        "realized_prob": 0.217,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "knowledge_dimension": {
+      "Factual": {
+        "lima_prob": 0.145,
+        "target_quota": 145,
+        "realized_count": 145,
+        "realized_prob": 0.145,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Conceptual": {
+        "lima_prob": 0.452,
+        "target_quota": 452,
+        "realized_count": 452,
+        "realized_prob": 0.452,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Procedural": {
+        "lima_prob": 0.4,
+        "target_quota": 400,
+        "realized_count": 400,
+        "realized_prob": 0.4,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "Metacognitive": {
+        "lima_prob": 0.003,
+        "target_quota": 3,
+        "realized_count": 3,
+        "realized_prob": 0.003,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "query_type_class": {
+      "information_retrieval": {
+        "lima_prob": 0.221,
+        "target_quota": 221,
+        "realized_count": 221,
+        "realized_prob": 0.221,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "problem_solving": {
+        "lima_prob": 0.35,
+        "target_quota": 350,
+        "realized_count": 350,
+        "realized_prob": 0.35,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "analytical": {
+        "lima_prob": 0.153,
+        "target_quota": 153,
+        "realized_count": 153,
+        "realized_prob": 0.153,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "comparative": {
+        "lima_prob": 0.068,
+        "target_quota": 68,
+        "realized_count": 68,
+        "realized_prob": 0.068,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "predictive": {
+        "lima_prob": 0.109,
+        "target_quota": 109,
+        "realized_count": 109,
+        "realized_prob": 0.109,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "integrative": {
+        "lima_prob": 0.099,
+        "target_quota": 99,
+        "realized_count": 99,
+        "realized_prob": 0.099,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "complexity_class": {
+      "simple": {
+        "lima_prob": 0.364,
+        "target_quota": 364,
+        "realized_count": 364,
+        "realized_prob": 0.364,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "moderate": {
+        "lima_prob": 0.548,
+        "target_quota": 548,
+        "realized_count": 548,
+        "realized_prob": 0.548,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "complex": {
+        "lima_prob": 0.088,
+        "target_quota": 88,
+        "realized_count": 88,
+        "realized_prob": 0.088,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "user_profile_class": {
+      "expert": {
+        "lima_prob": 0.066,
+        "target_quota": 66,
+        "realized_count": 66,
+        "realized_prob": 0.066,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "professional": {
+        "lima_prob": 0.267,
+        "target_quota": 267,
+        "realized_count": 267,
+        "realized_prob": 0.267,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "informal_reader": {
+        "lima_prob": 0.667,
+        "target_quota": 667,
+        "realized_count": 667,
+        "realized_prob": 0.667,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "grounding_outcome": {
+      "positive": {
+        "lima_prob": 0.815,
+        "target_quota": 815,
+        "realized_count": 815,
+        "realized_prob": 0.815,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "negative": {
+        "lima_prob": 0.132,
+        "target_quota": 132,
+        "realized_count": 132,
+        "realized_prob": 0.132,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "absurd": {
+        "lima_prob": 0.043,
+        "target_quota": 43,
+        "realized_count": 43,
+        "realized_prob": 0.043,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "ambiguous": {
+        "lima_prob": 0.01,
+        "target_quota": 10,
+        "realized_count": 10,
+        "realized_prob": 0.01,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "query_style_class": {
+      "direct": {
+        "lima_prob": 0.723,
+        "target_quota": 723,
+        "realized_count": 723,
+        "realized_prob": 0.723,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "indirect": {
+        "lima_prob": 0.058,
+        "target_quota": 58,
+        "realized_count": 58,
+        "realized_prob": 0.058,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "oral": {
+        "lima_prob": 0.219,
+        "target_quota": 219,
+        "realized_count": 219,
+        "realized_prob": 0.219,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "domain_class": {
+      "software_computing": {
+        "lima_prob": 0.254,
+        "target_quota": 254,
+        "realized_count": 254,
+        "realized_prob": 0.254,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "math_logic": {
+        "lima_prob": 0.026,
+        "target_quota": 26,
+        "realized_count": 26,
+        "realized_prob": 0.026,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "science_health_eng": {
+        "lima_prob": 0.141,
+        "target_quota": 141,
+        "realized_count": 141,
+        "realized_prob": 0.141,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "business_law_civics": {
+        "lima_prob": 0.088,
+        "target_quota": 88,
+        "realized_count": 88,
+        "realized_prob": 0.088,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "humanities_education": {
+        "lima_prob": 0.083,
+        "target_quota": 83,
+        "realized_count": 83,
+        "realized_prob": 0.083,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "lifestyle_creative_social": {
+        "lima_prob": 0.408,
+        "target_quota": 408,
+        "realized_count": 408,
+        "realized_prob": 0.408,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "response_length_class": {
+      "concise_lt1200c": {
+        "lima_prob": 0.458,
+        "target_quota": 458,
+        "realized_count": 458,
+        "realized_prob": 0.458,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "standard_1200_4096c": {
+        "lima_prob": 0.482,
+        "target_quota": 482,
+        "realized_count": 482,
+        "realized_prob": 0.482,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "longform_gt4096c": {
+        "lima_prob": 0.06,
+        "target_quota": 60,
+        "realized_count": 60,
+        "realized_prob": 0.06,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    },
+    "output_structure_class": {
+      "continuous_prose": {
+        "lima_prob": 0.469,
+        "target_quota": 469,
+        "realized_count": 469,
+        "realized_prob": 0.469,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "structured_lists_sections": {
+        "lima_prob": 0.424,
+        "target_quota": 424,
+        "realized_count": 424,
+        "realized_prob": 0.424,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      },
+      "code_centric": {
+        "lima_prob": 0.107,
+        "target_quota": 107,
+        "realized_count": 107,
+        "realized_prob": 0.107,
+        "abs_dev_vs_lima": 0.0,
+        "abs_dev_vs_quota": 0.0
+      }
+    }
+  }
+}

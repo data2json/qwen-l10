@@ -1,0 +1,32 @@
+{
+  "n_test": 300,
+  "guard_info": {
+    "blob_bytes": 1866880,
+    "c_exact_4x21_ns": 20.893,
+    "c_pre_prefill_raw_str_ns": 4141.0,
+    "struct_bytes": 32,
+    "table_bytes": 2592,
+    "sink": 6078385609
+  },
+  "test_exact_trit_acc": 0.745,
+  "baseline_test_exact_trit_acc": 0.655,
+  "test_cell81_exact_acc": 0.3,
+  "test_within_1_trit_acc": 0.9992,
+  "baseline_test_within_1_trit_acc": 0.9875,
+  "test_opposite_pole_flip": 0.0008,
+  "baseline_test_opposite_pole_flip": 0.0125,
+  "test_mean_pearson_r": 0.8733,
+  "baseline_test_mean_pearson_r": 0.7004,
+  "test_axis_pearson_r": {
+    "technical_inquiry_vs_narrative_lore": 0.8803,
+    "imaginative_roleplay_vs_practical_realworld": 0.858,
+    "analytical_curiosity_vs_formal_drafting": 0.8686,
+    "algorithmic_systems_vs_personal_domestic": 0.8865
+  },
+  "test_mean_l1_trit_dist": 1.0233,
+  "baseline_test_mean_l1_trit_dist": 1.43,
+  "test_lora_route_exact_acc": 0.61,
+  "test_cot_scale_adj_acc": 0.8567,
+  "test_temperature_corr": 0.7133,
+  "test_temperature_mae": 0.102
+}

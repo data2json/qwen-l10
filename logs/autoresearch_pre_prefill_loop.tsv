@@ -1,0 +1,13 @@
+iteration	commit	oof_exact_trit_acc	oof_mean_r	oof_cell81_acc	blob_bytes	c_latency_ns	units	decision	description
+0	fa68ae7	0.646602	0.720966	0.197087	527760	1326.79	1.42307	baseline	Baseline 32k hashed Ridge(0.8) + 21 dense cues (640B head n-grams)
+1	fa68ae7	0.637621	0.702473	0.172816	527760	1372.93	2.61822	discard	Iter 1: C-backed OOF + fold-local smoothed IDF + dense Z-score + spectral LOO per-axis Ridge + threshold calibration
+2	ce69118	0.665777	0.764757	0.216505	527760	1377.40	0.983351	keep	Iter 2: Add 18,473 offline cached Layer-10 prompts (GSM8K/Alpaca/OpenThoughts) with strict fold-local Ch3 imputation
+3	ce69118	0.681796	0.784117	0.237864	528064	13642.34	1.7082	guard_fail_discard	Iter 3: 65k int16 buckets + log1p-TF/L2 norm + head/tail char 3/4/5-grams + stems + skip-bigrams + 40 dense cues
+4	ce69118	0.701699	0.795698	0.251456	528064	7260.86	1.4331	guard_fail_discard	Iter 4: RTX 4090 43k exact L10 teacher distillation + cuSPARSE GPU JPCG + fast <2.5us C99 65k direct-register features + Bayes MAP calibration
+5	a26e7bc	0.701942	0.793410	0.260194	527872	2223.65	0.442752	keep	Iter 5: Macro-specialized C99 register accum (<2.5us) + 43k RTX-4090 exact L10 distillation + cuSPARSE GPU JPCG + Bayes MAP calibration
+6	a26e7bc	0.701942	0.793410	0.260194	527872	2223.65	0.442752	discard	Iter 6: Zero-SciPy C99 batch fastpath + Region-pooled int8 (65k x 24) + 100->96 Smooth-Swish C99 Residual MLP
+7	a26e7bc	0.728398	0.827888	0.299029	1618816	5286.10	1.12422	guard_fail_discard	Iter 7: 65k x 24 int8 multi-view Stage-1 + 3-fold cross-fit + bagged 100->96 Smooth-Swish C99 Residual MLP
+8	0fcd0de	0.725485	0.826951	0.301942	1069120	4007.76	0.155407	keep	Iter 8: L2-resident 65k x 16 int8 + zero-multiply int32 accum + fp32 epilogue + bagged 76->48 Softsign-Swish C99 MLP
+9	0fcd0de	0.724029	0.827188	0.307767	1338368	2935.16	0.170996	discard	Iter 9: safe_open Qwen3.5-4B 67.5k-word 2560D prior-anchored 20-ch int8 + domain-calibrated bagged 88->60 Softsign-Swish MLP
+10	ffda663	0.733981	0.838379	0.305825	1861440	3786.10	0.0644433	keep	Iter 10: 131k partitioned buckets (0..65k pure Qwen-2560 unigram prior, 65k..131k full char 3/5-grams+ngrams) + 8 ordinal tanh boundary channels + 70->72 MLP
+11	3bec85f	0.743204	0.855372	0.316505	1866880	4165.64	0	keep	Iter 11: 105k RTX-4090 exact L10 teacher + 67.5k Layer-0+Layer-10 dual Qwen unigram prior + 5x18=90 bagged Softsign-Swish C99 MLP + smooth trit-hit loss

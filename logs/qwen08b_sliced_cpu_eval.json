@@ -1,0 +1,57 @@
+{
+  "safetensors_mb": 348.29,
+  "cuda_available_during_eval": false,
+  "gpu_vram_bytes": 0,
+  "heldout_val_103_oof_w8a32": {
+    "exact_trit_acc": 0.9102,
+    "cell81_exact_acc": 0.6796,
+    "within_1_trit_acc": 1.0,
+    "mean_pearson_r": 0.9803,
+    "axis_pearson_r": [
+      0.9893,
+      0.9617,
+      0.9833,
+      0.9867
+    ]
+  },
+  "modes_heldout_lima_test_300": {
+    "w8a32": {
+      "n_test": 300,
+      "cpu_latency_ms": {
+        "mean": 100.54,
+        "p50": 87.57,
+        "p95": 189.94
+      },
+      "test_exact_trit_acc": 0.905,
+      "test_cell81_exact_acc": 0.6633,
+      "test_within_1_trit_acc": 1.0,
+      "test_opposite_pole_flip": 0.0,
+      "test_mean_pearson_r": 0.9808,
+      "test_axis_pearson_r": [
+        0.9856,
+        0.9751,
+        0.9809,
+        0.9817
+      ]
+    },
+    "w8a8_per_channel": {
+      "n_test": 300,
+      "cpu_latency_ms": {
+        "mean": 57.19,
+        "p50": 44.91,
+        "p95": 134.84
+      },
+      "test_exact_trit_acc": 0.8917,
+      "test_cell81_exact_acc": 0.6133,
+      "test_within_1_trit_acc": 1.0,
+      "test_opposite_pole_flip": 0.0,
+      "test_mean_pearson_r": 0.9776,
+      "test_axis_pearson_r": [
+        0.9809,
+        0.9724,
+        0.9779,
+        0.9793
+      ]
+    }
+  }
+}

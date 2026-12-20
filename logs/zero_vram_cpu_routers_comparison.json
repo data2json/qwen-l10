@@ -1,0 +1,73 @@
+{
+  "hardware_verified": {
+    "cpu": "Intel(R) Core(TM) i7-4790K @ 4.00GHz (4 physical cores / 8 threads, 2014 Haswell AVX2 + FMA, DDR3)",
+    "gpu_vram_bytes": 0,
+    "env": "CUDA_VISIBLE_DEVICES=\"\""
+  },
+  "heldout_lima_test_300_pareto_frontier": [
+    {
+      "router": "Standalone C99 tr81_route_pre_prefill (Per-Axis INT8 Hash)",
+      "runtime": "Pure C99 (libc + libm)",
+      "disk_mb": 1.78,
+      "init_ms": 0.4,
+      "latency_p50_ms": 0.00413,
+      "peak_prompts_per_sec_4core": 389438.0,
+      "peak_prompts_per_day_4core": 33647440200,
+      "exact_trit_acc": 0.745,
+      "cell81_acc": 0.3,
+      "within_1_trit_acc": 0.9992,
+      "mean_r": 0.8733
+    },
+    {
+      "router": "Option 1: Qwen3.5-0.8B L0..10 Token-Distilled + Folded 1024x1024 Emb (W8FP32)",
+      "runtime": "PyTorch CPU",
+      "disk_mb": 369.0,
+      "init_ms": 6200.0,
+      "latency_p50_ms": 100.34,
+      "exact_trit_acc": 0.9017,
+      "unseen_val_ext_500_acc": 0.9165,
+      "cell81_acc": 0.6367,
+      "within_1_trit_acc": 1.0,
+      "mean_r": 0.9754
+    },
+    {
+      "router": "Option 2 (PyTorch): Direct Cleaved Qwen3.5-4B L0..10 (w8a8_per_channel)",
+      "runtime": "PyTorch FBGEMM CPU",
+      "disk_mb": 1522.01,
+      "init_ms": 24000.0,
+      "latency_p50_ms": 153.69,
+      "exact_trit_acc": 0.9208,
+      "cell81_acc": 0.72,
+      "within_1_trit_acc": 1.0,
+      "mean_r": 0.9911
+    },
+    {
+      "router": "Option 2 (PyTorch): Direct Cleaved Qwen3.5-4B L0..10 (w8a32 / W8FP32)",
+      "runtime": "PyTorch OneDNN CPU",
+      "disk_mb": 1522.01,
+      "init_ms": 22260.0,
+      "latency_p50_ms": 516.95,
+      "exact_trit_acc": 0.995,
+      "cell81_acc": 0.98,
+      "within_1_trit_acc": 1.0,
+      "mean_r": 0.9999
+    },
+    {
+      "router": "DEFAULT CHAMPION: Pure C99 + AVX2/FMA/OpenMP mmap W8A32 Qwen3.5-4B L0..10 (libqwen4b_l10_w8a32.so)",
+      "runtime": "Pure C99 (42 KB .so, libc + libm + libgomp, zero PyTorch)",
+      "disk_mb": 1522.01,
+      "c99_mmap_init_ms": 0.62,
+      "full_sdk_init_ms": 486.5,
+      "latency_min_ms": 96.56,
+      "latency_p50_ms": 222.93,
+      "latency_mean_ms": 315.16,
+      "ragged_batch_ms_per_prompt": 268.23,
+      "prompts_per_sec_4core": 3.42,
+      "prompts_per_day_4core": 295749,
+      "exact_trit_acc": 0.995,
+      "cell81_acc": 0.98,
+      "within_1_trit_acc": 1.0,
+      "mean_r": 0.9999
+    }
+  ]
+}

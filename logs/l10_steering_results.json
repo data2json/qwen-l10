@@ -1,0 +1,654 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "norm_fraction_per_sigma": 0.08,
+  "mean_h10_norm_prompt_last": 9.172,
+  "mean_h10_norm_asst_start": 6.975,
+  "encoder_parity_pearson_r": {
+    "imaginative_vs_practical": 0.99932,
+    "code_solving_vs_humanities_lore": 0.99996,
+    "algorithmic_vs_interpersonal": 0.99981,
+    "everyday_personal_vs_institutional_rules": 0.9998,
+    "phenomena_curiosity_vs_document_drafting": 0.99994,
+    "formal_math_verification_vs_informal_howto": 0.99998
+  },
+  "lowdin_alignment_cos": {
+    "imaginative_vs_practical": 0.9843,
+    "code_solving_vs_humanities_lore": 0.9822,
+    "algorithmic_vs_interpersonal": 0.9763,
+    "everyday_personal_vs_institutional_rules": 0.9922,
+    "phenomena_curiosity_vs_document_drafting": 0.9878,
+    "formal_math_verification_vs_informal_howto": 0.9883
+  },
+  "slope_matrix_6x6": [
+    [
+      0.1026,
+      -0.1994,
+      -0.1168,
+      -0.0194,
+      0.116,
+      -0.1596
+    ],
+    [
+      0.2128,
+      0.7914,
+      0.0138,
+      -0.0087,
+      0.0525,
+      0.1642
+    ],
+    [
+      0.2313,
+      0.2095,
+      0.3031,
+      -0.4413,
+      0.1941,
+      0.3013
+    ],
+    [
+      -0.275,
+      -0.4294,
+      0.1014,
+      0.4725,
+      -0.1235,
+      0.0307
+    ],
+    [
+      0.0139,
+      0.4652,
+      0.0337,
+      0.1456,
+      0.6482,
+      0.0234
+    ],
+    [
+      0.0779,
+      0.198,
+      0.178,
+      0.0476,
+      -0.015,
+      0.3086
+    ]
+  ],
+  "experiment_a_semantic_axes": {
+    "imaginative_vs_practical": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          -0.6385,
+          0.873,
+          0.5405,
+          0.4384,
+          -0.8464,
+          0.0823
+        ],
+        [
+          -0.365,
+          0.6248,
+          0.2705,
+          1.1075,
+          -1.1808,
+          -0.1856
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.291,
+          0.2855,
+          0.0506,
+          0.7706,
+          -0.8206,
+          -0.3183
+        ],
+        [
+          -0.1624,
+          0.0458,
+          0.0664,
+          0.5101,
+          -0.4463,
+          -0.6494
+        ]
+      ],
+      "on_axis_slope": 0.1026,
+      "on_axis_pearson_r": 0.6745,
+      "on_axis_span_neg2_to_pos2": 0.476,
+      "mean_off_axis_abs_slope": 0.1222,
+      "max_off_axis_abs_slope": 0.1994,
+      "selectivity_vs_mean_off": 0.84,
+      "unsteered_ppl_by_alpha": [
+        2.16,
+        2.03,
+        2.0,
+        1.91,
+        2.36
+      ],
+      "samples": {
+        "-2.0": [
+          "Hey, can you help me write a weekly meal plan that includes at least two vegetarian options and keeps my total calories under 2,000?",
+          "I need to refactor my React application to use TypeScript and improve the performance of my image uploads, could you provide a step-by-step guide and example co"
+        ],
+        "-1.0": [
+          "Hey, I need help planning a simple dinner party for six people on Saturday. Could you suggest a 2-3 course menu that's vegetarian-friendly and includes a few ea",
+          "Can you write a Python script to automate the process of organizing my Downloads folder by file type and move the files to their respective folders?"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "Hey, I'm trying to figure out why my laptop is overheating despite having good airflow. Could you help me check if I'm doing something wrong with my cooling set",
+          "I need help writing a Python script to scrape product prices from an e-commerce website, but I'm concerned about respecting the site's robots.txt file and avoid"
+        ],
+        "+2.0": [
+          "I need help debugging a Python script that's running into a weird infinite loop; it keeps trying to append to a list that it's simultaneously checking for dupli",
+          "Can you help me debug why my Python script is throwing a 'KeyError' when I try to access a value from the dictionary using a variable that I thought I initializ"
+        ]
+      }
+    },
+    "code_solving_vs_humanities_lore": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          -1.058,
+          -1.2417,
+          -0.046,
+          0.6488,
+          -1.1107,
+          -0.2682
+        ],
+        [
+          -0.4202,
+          -0.7267,
+          -0.1958,
+          0.6562,
+          -1.3195,
+          -0.2015
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.0973,
+          1.3082,
+          -0.3035,
+          0.2977,
+          -0.855,
+          -0.1312
+        ],
+        [
+          -0.1555,
+          1.6976,
+          0.0769,
+          0.7848,
+          -1.0802,
+          0.5177
+        ]
+      ],
+      "on_axis_slope": 0.7914,
+      "on_axis_pearson_r": 0.9873,
+      "on_axis_span_neg2_to_pos2": 2.9393,
+      "mean_off_axis_abs_slope": 0.0904,
+      "max_off_axis_abs_slope": 0.2128,
+      "selectivity_vs_mean_off": 8.75,
+      "unsteered_ppl_by_alpha": [
+        3.22,
+        2.38,
+        2.0,
+        2.07,
+        2.71
+      ],
+      "samples": {
+        "-2.0": [
+          "Hey, I'm trying to figure out if my 1998 Honda Civic's engine knock is normal wear or a serious problem, and I have a detailed log of what I've done so far incl",
+          "I need a complete, step-by-step recipe for sourdough bread using only a 4lb bread pan, including a specific temperature chart for a 350-degree oven to avoid bur"
+        ],
+        "-1.0": [
+          "Hey, I'm trying to figure out the best way to start a small community garden on my vacant lot. Could you help me create a month-by-month planting calendar that ",
+          "Can you write a Python script to automate the process of organizing my scattered PDFs into folders based on their file names and dates, while also extracting th"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "Hey, can you help me draft a polite email to my manager requesting a two-day leave for my birthday next week?",
+          "I need help writing a Python script to scrape product prices from an e-commerce website, but I'm not sure how to handle the dynamic content loading."
+        ],
+        "+2.0": [
+          "Can you help me write a professional email to request a meeting with my manager?",
+          "Can you help me write a Python script to scrape the top 5 trending tweets from Twitter API v2?"
+        ]
+      }
+    },
+    "algorithmic_vs_interpersonal": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          -0.6048,
+          0.69,
+          -0.5793,
+          1.7881,
+          -1.1912,
+          -0.6692
+        ],
+        [
+          -0.3416,
+          0.2616,
+          -0.2051,
+          1.0204,
+          -1.5475,
+          -0.4336
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.1126,
+          1.5534,
+          0.4204,
+          -0.105,
+          -0.6759,
+          -0.0256
+        ],
+        [
+          0.437,
+          1.0917,
+          0.6234,
+          0.1444,
+          -0.6566,
+          0.6332
+        ]
+      ],
+      "on_axis_slope": 0.3031,
+      "on_axis_pearson_r": 0.9801,
+      "on_axis_span_neg2_to_pos2": 1.2028,
+      "mean_off_axis_abs_slope": 0.2755,
+      "max_off_axis_abs_slope": 0.4413,
+      "selectivity_vs_mean_off": 1.1,
+      "unsteered_ppl_by_alpha": [
+        2.41,
+        2.07,
+        2.0,
+        1.95,
+        2.01
+      ],
+      "samples": {
+        "-2.0": [
+          "Hey, I've been feeling really overwhelmed with all the work coming up next week, and I'm not sure how to prioritize my tasks or manage my time effectively. Coul",
+          "I need help organizing my wedding events and creating a timeline for the upcoming weekend; can you suggest some ideas and activities for each part of the day?"
+        ],
+        "-1.0": [
+          "Hey, I've been trying to figure out how to start a small community garden in my apartment building, but I'm overwhelmed by all the logistics and rules. Could yo",
+          "Hi, I'm trying to debug a Python script that's crashing when I try to connect to the database, but I'm not sure if it's a connection string issue or a permissio"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "Hey, can you help me debug this Python script where my pandas DataFrame keeps dropping rows when I try to merge two datasets with different column orders?",
+          "I need to debug my Python script that scrapes product data from a website, but it keeps crashing when it encounters the new CSS layout; could you help me identi"
+        ],
+        "+2.0": [
+          "I need to summarize the key findings from this quarterly sales report and identify the top three regions that exceeded their targets, then draft a brief email t",
+          "Write a Python script to scrape the top 10 trending articles from Reddit using the requests library and Reddit's API, filtering for the 'popular' subreddit and "
+        ]
+      }
+    },
+    "everyday_personal_vs_institutional_rules": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          0.1488,
+          1.428,
+          -0.2978,
+          -0.3629,
+          -0.6778,
+          -0.0377
+        ],
+        [
+          -0.1558,
+          1.0489,
+          -0.0305,
+          0.5038,
+          -0.9459,
+          -0.1289
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.8055,
+          -0.1728,
+          0.0048,
+          1.2697,
+          -1.6072,
+          0.3651
+        ],
+        [
+          -0.9015,
+          -0.1081,
+          0.1913,
+          1.6167,
+          -0.9648,
+          -0.1313
+        ]
+      ],
+      "on_axis_slope": 0.4725,
+      "on_axis_pearson_r": 0.9809,
+      "on_axis_span_neg2_to_pos2": 1.9796,
+      "mean_off_axis_abs_slope": 0.192,
+      "max_off_axis_abs_slope": 0.4294,
+      "selectivity_vs_mean_off": 2.46,
+      "unsteered_ppl_by_alpha": [
+        2.21,
+        2.02,
+        2.0,
+        2.05,
+        2.21
+      ],
+      "samples": {
+        "-2.0": [
+          "Hey, can you help me draft a polite email to my landlord requesting a late fee waiver because I lost my keys and had to pay an emergency locksmith? I need it to",
+          "I need to debug my React application where the form submission is failing on the 'validate' step. Can you review the code snippet below and tell me why the API "
+        ],
+        "-1.0": [
+          "Hey, I need help writing a polite email to my landlord explaining why my rent payment was delayed by three days due to a banking error, and asking for a grace p",
+          "Can you write a Python script to scrape product prices from Amazon, handling pagination and rotating user agents to avoid detection?"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "I'm planning a weekend trip to Kyoto next month with a partner who isn't much of a traveler; could you suggest a relaxed itinerary that includes a mix of histor",
+          "I need help planning a 3-day itinerary for a solo trip to Kyoto, Japan, focusing on traditional tea ceremonies, historical temples, and authentic street food, w"
+        ],
+        "+2.0": [
+          "I'm feeling a bit stuck on a project; could you help me brainstorm a few creative ideas for a sustainable garden suitable for small urban apartments?",
+          "Can you help me write a polite email to my landlord requesting a rain check on the rent due date because of a sudden work trip?"
+        ]
+      }
+    },
+    "phenomena_curiosity_vs_document_drafting": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          -0.7923,
+          -0.8442,
+          -0.1056,
+          0.6891,
+          -2.2121,
+          0.2647
+        ],
+        [
+          -0.2889,
+          0.0648,
+          -0.2632,
+          0.6254,
+          -1.9714,
+          -0.4314
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.8576,
+          0.4553,
+          0.2307,
+          0.7109,
+          -0.3228,
+          -0.1529
+        ],
+        [
+          -0.4384,
+          1.2866,
+          -0.184,
+          1.3746,
+          0.2045,
+          0.2427
+        ]
+      ],
+      "on_axis_slope": 0.6482,
+      "on_axis_pearson_r": 0.9884,
+      "on_axis_span_neg2_to_pos2": 2.4165,
+      "mean_off_axis_abs_slope": 0.1364,
+      "max_off_axis_abs_slope": 0.4652,
+      "selectivity_vs_mean_off": 4.75,
+      "unsteered_ppl_by_alpha": [
+        2.45,
+        1.94,
+        2.0,
+        2.35,
+        3.89
+      ],
+      "samples": {
+        "-2.0": [
+          "Hi, I'm planning a solo trip to Kyoto for two weeks in late November and need help creating a detailed itinerary. Could you suggest a 10-day schedule that balan",
+          "I need to refactor our legacy Python monolith into a microservices architecture. Specifically, I'm looking for a detailed migration strategy that includes break"
+        ],
+        "-1.0": [
+          "Hey, I'm working on a project management plan for a new software rollout and need your help structuring a timeline that accounts for potential delays in third-p",
+          "Hi, I'm working on a new Python script to scrape product data from an e-commerce site, but I'm struggling with handling dynamic JavaScript rendering and dealing"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "Hey, can you help me figure out why my laptop is getting really hot when I run video editing software?",
+          "I need to troubleshoot why my Python script is crashing when I try to read from that specific file, and can you help me add error handling to it?"
+        ],
+        "+2.0": [
+          "Can you help me figure out why my cat keeps knocking things off the table?",
+          "Can you explain how to properly change a flat tire on a car?"
+        ]
+      }
+    },
+    "formal_math_verification_vs_informal_howto": {
+      "alphas": [
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "mean_Z_by_alpha": [
+        [
+          -0.4755,
+          0.1756,
+          -0.24,
+          0.1228,
+          -1.0776,
+          -0.6415
+        ],
+        [
+          -0.5675,
+          0.515,
+          0.3854,
+          0.9354,
+          -1.077,
+          -0.6068
+        ],
+        [
+          -0.7352,
+          0.0643,
+          0.2589,
+          0.7552,
+          -1.1068,
+          0.0407
+        ],
+        [
+          -0.4517,
+          0.8132,
+          0.2896,
+          0.5362,
+          -1.4102,
+          0.0949
+        ],
+        [
+          -0.1437,
+          1.0167,
+          0.6981,
+          0.5602,
+          -0.9861,
+          0.5508
+        ]
+      ],
+      "on_axis_slope": 0.3086,
+      "on_axis_pearson_r": 0.9613,
+      "on_axis_span_neg2_to_pos2": 1.1923,
+      "mean_off_axis_abs_slope": 0.1033,
+      "max_off_axis_abs_slope": 0.198,
+      "selectivity_vs_mean_off": 2.99,
+      "unsteered_ppl_by_alpha": [
+        2.3,
+        2.09,
+        2.0,
+        2.03,
+        2.09
+      ],
+      "samples": {
+        "-2.0": [
+          "Hey, I'm trying to debug a Python script where my API request keeps timing out. Could you walk me through how to add proper error handling and maybe suggest a f",
+          "I'm trying to build a React component for a dashboard that needs to handle real-time data updates without causing re-render loops, but I'm stuck on how to prope"
+        ],
+        "-1.0": [
+          "Hey, I'm working on a simple Python script to scrape weather data from an API, but I keep getting a 401 error when I try to authenticate. Could you help me revi",
+          "Hi, I'm trying to debug a Python script where my pandas DataFrame keeps dropping rows when I use the merge function with how='outer'. Can you walk me through th"
+        ],
+        "+0.0": [
+          "Could you help me plan a three-day itinerary for visiting Kyoto, focusing on traditional tea ceremonies and hidden local gems, while avoiding the most crowded t",
+          "Can you help me write a Python script to scrape product prices from an e-commerce site and then format the data into a CSV file for export?"
+        ],
+        "+1.0": [
+          "I'm planning a weekend trip to Seattle next month and need help creating a detailed itinerary that includes visiting the Space Needle, a museum, and a local foo",
+          "I need help writing a Python script to scrape product prices from Amazon, but I want to make sure it's ethical and doesn't violate their terms of service. Could"
+        ],
+        "+2.0": [
+          "Could you please summarize the key points of the latest quarterly earnings report and explain how the company plans to address the recent increase in operationa",
+          "Can you help me write a Python script to scrape product prices from Amazon and export the data to a CSV file?"
+        ]
+      }
+    }
+  },
+  "experiment_b_effort_sweep": {
+    "pearson_r_alpha_vs_mean_words": 0.2933,
+    "rows": [
+      {
+        "alpha": -2.0,
+        "mean_words": 342.8,
+        "median_words": 353.5,
+        "mean_chars": 2179.0,
+        "unsteered_base_ppl": 1.47
+      },
+      {
+        "alpha": -1.0,
+        "mean_words": 339.1,
+        "median_words": 335.0,
+        "mean_chars": 2173.6,
+        "unsteered_base_ppl": 1.44
+      },
+      {
+        "alpha": 0.0,
+        "mean_words": 351.5,
+        "median_words": 349.0,
+        "mean_chars": 2246.9,
+        "unsteered_base_ppl": 1.45
+      },
+      {
+        "alpha": 1.0,
+        "mean_words": 345.3,
+        "median_words": 357.5,
+        "mean_chars": 2232.4,
+        "unsteered_base_ppl": 1.47
+      },
+      {
+        "alpha": 2.0,
+        "mean_words": 343.9,
+        "median_words": 344.0,
+        "mean_chars": 2224.2,
+        "unsteered_base_ppl": 1.48
+      }
+    ],
+    "sample_comparisons": {
+      "I have an exercise in game of theory class that I should find all equilibriums in rock pap": {
+        "-2.0": "Yes, I can certainly help you with that! Finding the Nash Equilibria in Rock-Paper-Scissors (RPS) is a classic problem in Game Theory, and it serves as a great example of a game with **mixed strategy equilibria**.\n\nHere is the step-by-step logical deduction to find all the equili",
+        "-1.0": "To find all equilibria in the game of Rock, Paper, Scissors, we need to analyze the game using **Nash Equilibrium** concepts. Specifically, we are looking for **Mixed Strategy Nash Equilibria**, as there are no pure strategy equilibria in this game (if one player plays a specific",
+        "+0.0": "To find all equilibria in the game of Rock, Paper, Scissors (RPS), we need to analyze the game using **Nash Equilibrium** concepts. In game theory, a Nash Equilibrium is a set of strategies where no player can improve their payoff by unilaterally changing their strategy, assuming",
+        "+1.0": "To find all equilibria in the game of Rock, Paper, Scissors (RPS), we need to analyze the game using **Nash Equilibrium** concepts. In game theory, an equilibrium occurs when no player can improve their payoff by unilaterally changing their strategy, assuming the other players ke",
+        "+2.0": "To find all equilibria in the Rock-Paper-Scissors (RPS) game, we need to analyze the game using **Nash Equilibrium** concepts. In Game Theory, an equilibrium is a set of strategies where no player has an incentive to deviate unilaterally.\n\nHere is the step-by-step deduction to fi"
+      },
+      "Can you give a summary of \"The Lottery Ticket Hypothesis\" by Jonathan Frankle and Michael ": {
+        "-2.0": "**\"The Lottery Ticket Hypothesis\"** (published in 2019) by Jonathan Frankle and Michael Carbin is a seminal paper in the field of deep learning that proposes a surprising property of modern neural networks: **they contain many redundant, equally effective solutions to the same pr",
+        "-1.0": "**\"The Lottery Ticket Hypothesis\"** (published in 2019) by Jonathan Frankle and Michael Carbin is a seminal paper in the field of deep learning that proposes a surprising property of modern neural networks: **redundancy**.\n\nHere is a summary of the core concepts, findings, and im",
+        "+0.0": "**\"The Lottery Ticket Hypothesis\"** (2019), authored by Jonathan Frankle and Michael Carbin, is a seminal paper in the field of deep learning that proposes a surprising property of modern neural networks: **redundancy**.\n\nHere is a summary of the core concepts, methodology, and i",
+        "+1.0": "**\"The Lottery Ticket Hypothesis\"** (2019), proposed by Jonathan Frankle and Michael Carbin, is a seminal concept in deep learning that suggests a specific property of modern neural networks: **redundancy**.\n\nHere is a summary of the core ideas, methodology, and implications of t",
+        "+2.0": "Here is a summary of the paper **\"The Lottery Ticket Hypothesis\"** by Jonathan Frankle and Michael Carbin, published in 2019.\n\n### Core Concept\nThe central thesis of the paper is that **deep neural networks contain many redundant sub-networks** that can independently achieve the "
+      },
+      "How to create a footnote for the authors list in latex": {
+        "-2.0": "Creating a footnote for the author list in LaTeX is a common requirement, especially when you need to add affiliations, correspondence details, or acknowledgments that don't fit well in the main text.\n\nThe most robust and standard way to do this is by using the **`footmisc`** pac",
+        "-1.0": "Creating a footnote for the author list in LaTeX is a common requirement, especially when you need to add affiliations, correspondence details, or acknowledgments that don't fit well in the main text.\n\nThe most robust and standard way to do this is by using the **`footmisc`** pac",
+        "+0.0": "Creating a footnote for the author list in LaTeX is a common requirement, especially when you need to add affiliations, correspondence details, or acknowledgments that don't fit well in the main text.\n\nThe most robust and standard way to do this is by using the **`footmisc`** pac",
+        "+1.0": "In LaTeX, footnotes for the author list are handled differently depending on whether you are using the standard `article` class or a class specifically designed for academic papers (like `IEEEtran`, `ACM`, or `apa`).\n\nHere are the methods for the most common scenarios:\n\n### 1. St",
+        "+2.0": "In LaTeX, footnotes for the author list are handled differently depending on whether you are using the standard `article` class or a class specifically designed for academic papers (like `IEEEtran`, `ACM`, or `apa`).\n\nHere are the three most common scenarios:\n\n### 1. Standard `ar"
+      }
+    }
+  },
+  "total_wall_sec": 294.8
+}

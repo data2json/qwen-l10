@@ -1,0 +1,31 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "num_layers": 11,
+  "tap_layers": [
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10
+  ],
+  "hidden_size": 1024,
+  "raw_norm_identity": true,
+  "folded_embedding_adapter": true,
+  "max_length": 512,
+  "kept_vocab_rows": 149457,
+  "fallback_rows": 256,
+  "p25": [
+    -0.699694,
+    -0.61742,
+    -0.683945,
+    -0.653447
+  ],
+  "p75": [
+    0.736698,
+    0.581681,
+    0.656075,
+    0.653098
+  ]
+}

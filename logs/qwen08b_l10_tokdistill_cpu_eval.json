@@ -1,0 +1,84 @@
+{
+  "model": "Option 1: Qwen3.5-0.8B L0..10 Token-Distilled + Folded 1024x1024 Emb Adapter",
+  "safetensors_path": "/home/essobi/exp1/qwen08b_l10_tokdistill_int8_cpu.safetensors",
+  "safetensors_mb": 369.0,
+  "gpu_vram_bytes": 0,
+  "applied_post_quant_ols": true,
+  "cpu_w8a32_lima_fit_875": {
+    "exact_trit_acc": 0.9497,
+    "cell81_acc": 0.8206,
+    "within_1_trit_acc": 1.0,
+    "opposite_pole_flip": 0.0,
+    "mean_r": 0.9952,
+    "axis_r": [
+      0.9962,
+      0.9928,
+      0.9964,
+      0.9955
+    ]
+  },
+  "cpu_w8a32_unseen_val_lima_155": {
+    "exact_trit_acc": 0.9065,
+    "cell81_acc": 0.6839,
+    "within_1_trit_acc": 1.0,
+    "opposite_pole_flip": 0.0,
+    "mean_r": 0.9755,
+    "axis_r": [
+      0.9846,
+      0.9696,
+      0.9768,
+      0.9712
+    ]
+  },
+  "cpu_w8a32_unseen_val_ext_500": {
+    "exact_trit_acc": 0.9175,
+    "cell81_acc": 0.706,
+    "within_1_trit_acc": 1.0,
+    "opposite_pole_flip": 0.0,
+    "mean_r": 0.9769,
+    "axis_r": [
+      0.9864,
+      0.9587,
+      0.9833,
+      0.9791
+    ]
+  },
+  "heldout_lima_test_300": {
+    "w8a32": {
+      "cpu_latency_ms": {
+        "mean": 114.15,
+        "p50": 100.34,
+        "p95": 213.9
+      },
+      "exact_trit_acc": 0.9017,
+      "cell81_acc": 0.6367,
+      "within_1_trit_acc": 1.0,
+      "opposite_pole_flip": 0.0,
+      "mean_r": 0.9754,
+      "axis_r": [
+        0.9825,
+        0.9695,
+        0.9769,
+        0.9729
+      ]
+    },
+    "w8a8_per_channel": {
+      "cpu_latency_ms": {
+        "mean": 61.68,
+        "p50": 48.04,
+        "p95": 148.81
+      },
+      "exact_trit_acc": 0.85,
+      "cell81_acc": 0.51,
+      "within_1_trit_acc": 1.0,
+      "opposite_pole_flip": 0.0,
+      "mean_r": 0.9664,
+      "axis_r": [
+        0.9718,
+        0.957,
+        0.9708,
+        0.9659
+      ]
+    }
+  }
+}

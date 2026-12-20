@@ -1,0 +1,112 @@
+{
+  "c_native_latency": {
+    "c_exact_ns": {
+      "mean": 19.73,
+      "p50": 19.67,
+      "p95": 20.06,
+      "p99": 20.59,
+      "mops_s": 50.68
+    },
+    "c_lex_300_ns": {
+      "mean": 1349.5,
+      "min": 192.2,
+      "p50": 1054.1,
+      "p95": 3217.8,
+      "p99": 8930.8,
+      "kops_s": 741.0
+    },
+    "sink": 158922632
+  },
+  "python_numpy_batch_exact_21": {
+    "batch_1": {
+      "ns_per_prompt_p50": 28196.0,
+      "ns_per_prompt_p95": 33392.0,
+      "mops_per_sec": 0.04
+    },
+    "batch_32": {
+      "ns_per_prompt_p50": 607.78,
+      "ns_per_prompt_p95": 727.34,
+      "mops_per_sec": 1.65
+    },
+    "batch_256": {
+      "ns_per_prompt_p50": 92.31,
+      "ns_per_prompt_p95": 97.16,
+      "mops_per_sec": 10.83
+    },
+    "batch_1024": {
+      "ns_per_prompt_p50": 43.3,
+      "ns_per_prompt_p95": 47.86,
+      "mops_per_sec": 23.1
+    }
+  },
+  "python_ctypes_single_prompt_300_test_us": {
+    "route_only_p50_us": 7.0,
+    "route_only_p95_us": 10.06,
+    "route_only_p99_us": 16.92,
+    "route_plus_12slot_rubric_p50_us": 25.91,
+    "route_plus_12slot_rubric_p95_us": 30.39
+  },
+  "accuracy_and_parity": {
+    "mid_prefill_4x21": {
+      "float64_max_abs_err": 1.0658141036401503e-14,
+      "float32_max_abs_err": 2.514682025278603e-06,
+      "exact_cell_match_rate": 1.0
+    },
+    "pre_prefill_lexical_300_test": {
+      "c_vs_python_max_abs_diff": 6.6310964101923275e-06,
+      "pearson_r_by_axis_3k_fit": {
+        "technical_inquiry_vs_narrative_lore": 0.7158,
+        "imaginative_roleplay_vs_practical_realworld": 0.6501,
+        "analytical_curiosity_vs_formal_drafting": 0.6792,
+        "algorithmic_systems_vs_personal_domestic": 0.7565
+      },
+      "mean_pearson_r_3k_fit": 0.7004,
+      "mean_pearson_r_1k_lima_only_ablation": 0.627,
+      "per_axis_exact_trit_acc_3k": 0.655,
+      "per_axis_exact_trit_acc_random_baseline": 0.375,
+      "per_axis_within_1_trit_acc_3k": 0.9875,
+      "opposite_pole_flip_rate_L_vs_H": 0.0125,
+      "per_axis_within_1_trit_acc_1k_only": 0.9833,
+      "mean_l1_trit_distance_across_4d": 1.43,
+      "routed_temperature_mae_vs_exact_l10": 0.128,
+      "routed_temperature_corr_vs_exact_l10": 0.5941,
+      "cot_scale_exact_agreement_or_adjacent": 0.8167,
+      "token_budget_mae_tokens_vs_exact_l10": 346.6
+    }
+  },
+  "economics_and_rubric_impact": {
+    "populated_cells_in_table": 81,
+    "lima_completion_non_truncation_rate_under_p90_budget": 0.8573,
+    "mean_routed_max_new_tokens": 1072.7,
+    "kv_budget_reservation_reduction_vs_2048_pct": 47.62,
+    "test_prompts_routed_to_telegraphic_cot_0p40_exact": 0.2733,
+    "test_prompts_routed_to_telegraphic_cot_0p40_pre_prefill": 0.3267,
+    "lora_route_distribution_81_cells": {
+      "code_systems_lora": 19,
+      "math_analytical_lora": 12,
+      "procedural_howto_lora": 8,
+      "creative_narrative_lora": 19,
+      "professional_drafting_lora": 11,
+      "general_interpersonal_lora": 12
+    },
+    "solver_route_distribution_81_cells": {
+      "DIRECT_INSTRUCT": 27,
+      "TELEGRAPHIC_COT": 15,
+      "CODE_SANDBOX_VERIFY": 16,
+      "STRUCTURED_OUTLINE": 23
+    },
+    "retrospective_2k_rubric_distribution": {
+      "interpersonal_advice_rubric": 274,
+      "code_systems_rubric": 487,
+      "creative_narrative_rubric": 572,
+      "document_drafting_rubric": 305,
+      "math_analytical_rubric": 319,
+      "procedural_howto_rubric": 43
+    },
+    "uniform_hardpass_count_2k": 1772,
+    "routed_g1_g8_hardpass_count_2k": 1562,
+    "creative_stories_rescued_from_g6_bias": 208,
+    "broken_constraints_caught_by_hard_g3": 195,
+    "tech_epistemic_slips_caught_by_hard_g5": 4
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "build_seconds": 53.4,
+  "memory_footprint": {
+    "exact_4x21_matrix_bytes": 336,
+    "exact_thresholds_and_bias_bytes": 48,
+    "lookup_row_struct_bytes": 32,
+    "lookup_table_81_rows_bytes": 2592,
+    "pre_prefill_hash_matrix_kb": 1792.0,
+    "total_binary_blob_kb": 1823.12,
+    "gpu_vram_bytes": 0
+  },
+  "latency_benchmarks": {
+    "c_mid_prefill_exact_4x21_ns": 20.896,
+    "c_pre_prefill_raw_string_ns": 4128.44,
+    "numpy_batched_exact_4x21_ns_per_prompt": 50.57,
+    "python_ctypes_pre_prefill_us_per_prompt": 18.46
+  },
+  "mid_prefill_exact_4x21_parity": {
+    "float64_max_abs_err": 1.0658141036401503e-14,
+    "float32_max_abs_err": 2.514682025278603e-06,
+    "exact_cell_match_rate": 1.0
+  },
+  "pre_prefill_lexical_router_heldout_test_300": {
+    "c_vs_python_max_abs_diff": 1.6689300537109375e-06,
+    "pearson_r_by_axis_3k_fit": {
+      "technical_inquiry_vs_narrative_lore": 0.8803,
+      "imaginative_roleplay_vs_practical_realworld": 0.858,
+      "analytical_curiosity_vs_formal_drafting": 0.8686,
+      "algorithmic_systems_vs_personal_domestic": 0.8865
+    },
+    "mean_pearson_r_3k_fit": 0.8733,
+    "per_axis_exact_trit_acc_3k": 0.745,
+    "per_axis_exact_trit_acc_random_baseline": 0.375,
+    "per_axis_within_1_trit_acc_3k": 0.9992,
+    "opposite_pole_flip_rate_L_vs_H": 0.0008,
+    "mean_l1_trit_distance_across_4d": 1.023,
+    "routed_temperature_mae_vs_exact_l10": 0.102,
+    "routed_temperature_corr_vs_exact_l10": 0.7133,
+    "cot_scale_exact_agreement_or_adjacent": 0.8567,
+    "token_budget_mae_tokens_vs_exact_l10": 306.7
+  },
+  "routing_utility_summary": {
+    "populated_cells_in_table": 81,
+    "lima_completion_non_truncation_rate_under_p90_budget": 0.8806,
+    "mean_routed_max_new_tokens": 1219.4,
+    "kv_budget_reservation_reduction_vs_2048_pct": 40.46,
+    "test_prompts_routed_to_telegraphic_cot_0p40_exact": 0.2767,
+    "test_prompts_routed_to_telegraphic_cot_0p40_pre_prefill": 0.2467,
+    "lora_route_distribution_81_cells": {
+      "code_systems_lora": 20,
+      "math_analytical_lora": 12,
+      "procedural_howto_lora": 8,
+      "creative_narrative_lora": 19,
+      "professional_drafting_lora": 9,
+      "general_interpersonal_lora": 13
+    },
+    "solver_route_distribution_81_cells": {
+      "DIRECT_INSTRUCT": 26,
+      "TELEGRAPHIC_COT": 16,
+      "CODE_SANDBOX_VERIFY": 16,
+      "STRUCTURED_OUTLINE": 23
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "n_scored": 2000,
+  "hard_gate_pass_rate": 0.8315,
+  "mean_q_score": 0.8043,
+  "q_score_quantiles_10_50_90": [
+    0.6195,
+    0.8465,
+    0.9309
+  ],
+  "candidate_upgrades": 0,
+  "gates": {
+    "q_g1_intent_alignment": {
+      "mean_p_yes": 0.8281,
+      "pass_pct": 89.8
+    },
+    "q_g2_completeness": {
+      "mean_p_yes": 0.728,
+      "pass_pct": 86.4
+    },
+    "q_g3_constraint_compliance": {
+      "mean_p_yes": 0.7937,
+      "pass_pct": 82.75
+    },
+    "q_g4_internal_consistency": {
+      "mean_p_yes": 0.8757,
+      "pass_pct": 97.85
+    },
+    "q_g5_epistemic_calibration": {
+      "mean_p_yes": 0.8568,
+      "pass_pct": 98.5
+    },
+    "q_g6_structural_organization": {
+      "mean_p_yes": 0.7081,
+      "pass_pct": 76.65
+    },
+    "q_g7_actionable_clarity": {
+      "mean_p_yes": 0.8467,
+      "pass_pct": 96.35
+    },
+    "q_g8_token_economy": {
+      "mean_p_yes": 0.7933,
+      "pass_pct": 92.4
+    }
+  },
+  "judge_wall_sec": 316.9
+}

@@ -1,0 +1,9 @@
+cycle	hypothesis	mode	pps	ms_per_prompt	p50_ms	exact_trit	cell81	mean_r	decision
+0	Baseline C99 W8A32 (pack16 16x6 FMA, threads=4)	fast	5.045	198.21	166.20	0.9922	0.9688	0.999954	KEEP
+1	AVX2 8-wide fast_exp/fast_silu + -fno-math-errno	fast	5.177	193.18	161.77	0.9922	0.9688	0.999954	KEEP
+2	Shared X_pack + L2 _mm_prefetch + 4x FMA unroll (overflowed 64-uop LSD)	fast	4.849	206.22	207.86	0.9922	0.9688	0.999954	DISCARD
+3	Shared X_pack reuse + 2x LSD unroll (host contention: VLLM::EngineCor @ 133% CPU)	fast	3.055	327.32	310.22	0.9922	0.9688	0.999954	NOISY_HOST
+3b	Shared X_pack reuse + 2x LSD unroll (clean idle CPU re-test)	fast	5.162	193.73	163.75	0.9922	0.9688	0.999954	KEEP
+4	KC=128 TB_SUPER=24 (extra DDR3 passes on 360-tok batch)	fast	5.122	195.23	164.39	0.9922	0.9688	0.999954	DISCARD
+5	2x64 register-blocked DeltaNet recurrence	fast	5.175	193.25	163.96	0.9922	0.9688	0.999954	KEEP
+6	Independent full N=300 held-out verification (CONVERGED)	full	5.911	169.16	159.42	0.9950	0.9800	0.999946	PASS_CONVERGED

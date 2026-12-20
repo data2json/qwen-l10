@@ -1,0 +1,44 @@
+{
+  "model": "Option 2: Direct safe_open INT8 Qwen3.5-4B L0..10 CPU Slice + tr81_route_exact_21",
+  "safetensors_path": "/home/essobi/exp1/qwen4b_l10_int8_cpu.safetensors",
+  "safetensors_mb": 1522.01,
+  "gpu_vram_bytes": 0,
+  "heldout_lima_test_300": {
+    "w8a32": {
+      "cpu_latency_ms": {
+        "mean": 548.42,
+        "p50": 516.95,
+        "p95": 850.43
+      },
+      "exact_trit_acc": 0.995,
+      "cell81_acc": 0.98,
+      "within_1_trit_acc": 1.0,
+      "opposite_pole_flip": 0.0,
+      "mean_r": 0.9999,
+      "axis_r": [
+        1.0,
+        0.9999,
+        1.0,
+        1.0
+      ]
+    },
+    "w8a8_per_channel": {
+      "cpu_latency_ms": {
+        "mean": 205.18,
+        "p50": 153.69,
+        "p95": 529.76
+      },
+      "exact_trit_acc": 0.9208,
+      "cell81_acc": 0.72,
+      "within_1_trit_acc": 1.0,
+      "opposite_pole_flip": 0.0,
+      "mean_r": 0.9911,
+      "axis_r": [
+        0.9935,
+        0.9873,
+        0.9924,
+        0.9914
+      ]
+    }
+  }
+}
