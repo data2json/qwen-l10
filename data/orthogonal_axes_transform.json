@@ -1,0 +1,973 @@
+{
+  "source_file": "lima_15d_features.tsv",
+  "n_train": 1030,
+  "n_test": 300,
+  "all_input_dims": [
+    "meta_prompt_length",
+    "domain_programming_technical",
+    "axis_quantitative_analytical",
+    "axis_formal_vs_personal",
+    "domain_health_safety",
+    "axis_inquiry_vs_creative",
+    "axis_creative_vs_instructional",
+    "axis_general_vs_specific",
+    "format_tech_howto",
+    "domain_lifestyle_domestic",
+    "axis_technical_vs_interpersonal",
+    "format_procedural_instructional",
+    "meta_query_complexity",
+    "axis_abstract_vs_practical",
+    "format_roleplay_framing"
+  ],
+  "dropped_dims": [
+    "meta_prompt_length",
+    "format_procedural_instructional"
+  ],
+  "kept_dims": [
+    "domain_programming_technical",
+    "axis_quantitative_analytical",
+    "axis_formal_vs_personal",
+    "domain_health_safety",
+    "axis_inquiry_vs_creative",
+    "axis_creative_vs_instructional",
+    "axis_general_vs_specific",
+    "format_tech_howto",
+    "domain_lifestyle_domestic",
+    "axis_technical_vs_interpersonal",
+    "meta_query_complexity",
+    "axis_abstract_vs_practical",
+    "format_roleplay_framing"
+  ],
+  "length_basis": [
+    "intercept",
+    "word_len",
+    "log1p_word_len",
+    "inv_word_len"
+  ],
+  "confound_audit_train": {
+    "meta_prompt_length": {
+      "r_word_len": 0.2732,
+      "r_log_word_len": 0.3613,
+      "r_inv_word_len": -0.385,
+      "r_how_to": -0.0718,
+      "r2_length_basis": 0.1525
+    },
+    "domain_programming_technical": {
+      "r_word_len": 0.3156,
+      "r_log_word_len": 0.4863,
+      "r_inv_word_len": -0.4788,
+      "r_how_to": -0.343,
+      "r2_length_basis": 0.2747
+    },
+    "axis_quantitative_analytical": {
+      "r_word_len": 0.25,
+      "r_log_word_len": 0.3428,
+      "r_inv_word_len": -0.3257,
+      "r_how_to": -0.3643,
+      "r2_length_basis": 0.1243
+    },
+    "axis_formal_vs_personal": {
+      "r_word_len": 0.0576,
+      "r_log_word_len": 0.0778,
+      "r_inv_word_len": -0.0286,
+      "r_how_to": 0.0686,
+      "r2_length_basis": 0.0263
+    },
+    "domain_health_safety": {
+      "r_word_len": -0.1907,
+      "r_log_word_len": -0.2916,
+      "r_inv_word_len": 0.3152,
+      "r_how_to": 0.3227,
+      "r2_length_basis": 0.1012
+    },
+    "axis_inquiry_vs_creative": {
+      "r_word_len": 0.0036,
+      "r_log_word_len": 0.0471,
+      "r_inv_word_len": -0.107,
+      "r_how_to": 0.0556,
+      "r2_length_basis": 0.0239
+    },
+    "axis_creative_vs_instructional": {
+      "r_word_len": 0.2832,
+      "r_log_word_len": 0.3135,
+      "r_inv_word_len": -0.2666,
+      "r_how_to": -0.382,
+      "r2_length_basis": 0.0992
+    },
+    "axis_general_vs_specific": {
+      "r_word_len": -0.2177,
+      "r_log_word_len": -0.2171,
+      "r_inv_word_len": 0.1673,
+      "r_how_to": -0.0436,
+      "r2_length_basis": 0.0512
+    },
+    "format_tech_howto": {
+      "r_word_len": -0.2606,
+      "r_log_word_len": -0.1698,
+      "r_inv_word_len": 0.0284,
+      "r_how_to": -0.2046,
+      "r2_length_basis": 0.0999
+    },
+    "domain_lifestyle_domestic": {
+      "r_word_len": -0.0723,
+      "r_log_word_len": -0.1128,
+      "r_inv_word_len": 0.1273,
+      "r_how_to": 0.1101,
+      "r2_length_basis": 0.0162
+    },
+    "axis_technical_vs_interpersonal": {
+      "r_word_len": -0.0542,
+      "r_log_word_len": -0.072,
+      "r_inv_word_len": 0.0881,
+      "r_how_to": -0.0287,
+      "r2_length_basis": 0.0091
+    },
+    "format_procedural_instructional": {
+      "r_word_len": -0.5809,
+      "r_log_word_len": -0.8721,
+      "r_inv_word_len": 0.9591,
+      "r_how_to": 0.7169,
+      "r2_length_basis": 0.9234
+    },
+    "meta_query_complexity": {
+      "r_word_len": 0.3366,
+      "r_log_word_len": 0.4832,
+      "r_inv_word_len": -0.5333,
+      "r_how_to": -0.5603,
+      "r2_length_basis": 0.2857
+    },
+    "axis_abstract_vs_practical": {
+      "r_word_len": 0.2418,
+      "r_log_word_len": 0.4206,
+      "r_inv_word_len": -0.5085,
+      "r_how_to": -0.3981,
+      "r2_length_basis": 0.263
+    },
+    "format_roleplay_framing": {
+      "r_word_len": 0.0324,
+      "r_log_word_len": 0.077,
+      "r_inv_word_len": -0.1482,
+      "r_how_to": -0.1564,
+      "r2_length_basis": 0.0428
+    }
+  },
+  "manifold_raw_15d_train": {
+    "voronoi_own_region": {
+      "authors": 0.49,
+      "multi_turn": 0.2,
+      "nlp": 0.7,
+      "stackexchange": 0.5375,
+      "wikihow": 0.935,
+      "writingprompts": 0.8133
+    },
+    "wikihow_inter_intra": {
+      "authors": 0.794,
+      "multi_turn": 0.917,
+      "nlp": 1.342,
+      "stackexchange": 1.009,
+      "writingprompts": 1.288
+    }
+  },
+  "manifold_clean_13d_train": {
+    "voronoi_own_region": {
+      "authors": 0.335,
+      "multi_turn": 0.2667,
+      "nlp": 0.54,
+      "stackexchange": 0.505,
+      "wikihow": 0.61,
+      "writingprompts": 0.7867
+    },
+    "wikihow_inter_intra": {
+      "authors": 0.481,
+      "multi_turn": 0.384,
+      "nlp": 0.728,
+      "stackexchange": 0.394,
+      "writingprompts": 0.769
+    }
+  },
+  "eigenvalues_clean_13d": [
+    1.9562,
+    1.8199,
+    1.6457,
+    1.4733,
+    1.0994,
+    1.0471,
+    0.8687,
+    0.7887,
+    0.6572,
+    0.5625,
+    0.4295,
+    0.3877,
+    0.2767
+  ],
+  "preprocessing": {
+    "raw_mean": {
+      "meta_prompt_length": 4.679885,
+      "domain_programming_technical": 0.096929,
+      "axis_quantitative_analytical": 0.014902,
+      "axis_formal_vs_personal": 0.16157,
+      "domain_health_safety": 0.120597,
+      "axis_inquiry_vs_creative": 0.028006,
+      "axis_creative_vs_instructional": -0.26716,
+      "axis_general_vs_specific": 0.07618,
+      "format_tech_howto": -0.137601,
+      "domain_lifestyle_domestic": -0.001511,
+      "axis_technical_vs_interpersonal": 0.00727,
+      "format_procedural_instructional": 2.08806,
+      "meta_query_complexity": 1.651179,
+      "axis_abstract_vs_practical": 0.001986,
+      "format_roleplay_framing": 0.028964
+    },
+    "raw_std": {
+      "meta_prompt_length": 0.425826,
+      "domain_programming_technical": 0.342287,
+      "axis_quantitative_analytical": 0.250201,
+      "axis_formal_vs_personal": 0.212182,
+      "domain_health_safety": 0.192925,
+      "axis_inquiry_vs_creative": 0.190854,
+      "axis_creative_vs_instructional": 0.214978,
+      "axis_general_vs_specific": 0.164556,
+      "format_tech_howto": 0.185459,
+      "domain_lifestyle_domestic": 0.178937,
+      "axis_technical_vs_interpersonal": 0.180756,
+      "format_procedural_instructional": 1.554559,
+      "meta_query_complexity": 1.758803,
+      "axis_abstract_vs_practical": 0.259413,
+      "format_roleplay_framing": 0.084361
+    },
+    "length_beta": {
+      "meta_prompt_length": [
+        0.749395,
+        0.002713,
+        -0.11467,
+        -6.502033
+      ],
+      "domain_programming_technical": [
+        -2.95465,
+        -0.009302,
+        1.012559,
+        2.278446
+      ],
+      "axis_quantitative_analytical": [
+        -1.603134,
+        -0.003772,
+        0.546846,
+        0.727405
+      ],
+      "axis_formal_vs_personal": [
+        -2.569942,
+        -0.006352,
+        0.737449,
+        6.94723
+      ],
+      "domain_health_safety": [
+        0.325915,
+        0.001862,
+        -0.202804,
+        3.03585
+      ],
+      "axis_inquiry_vs_creative": [
+        1.669412,
+        0.002464,
+        -0.413817,
+        -6.355413
+      ],
+      "axis_creative_vs_instructional": [
+        -0.911523,
+        0.001075,
+        0.279606,
+        0.136387
+      ],
+      "axis_general_vs_specific": [
+        0.655796,
+        -0.00192,
+        -0.174359,
+        -0.632718
+      ],
+      "format_tech_howto": [
+        2.091151,
+        -0.002722,
+        -0.466393,
+        -7.276374
+      ],
+      "domain_lifestyle_domestic": [
+        -0.085515,
+        0.000269,
+        -0.021204,
+        1.852436
+      ],
+      "axis_technical_vs_interpersonal": [
+        -0.704904,
+        -0.001922,
+        0.177273,
+        3.004035
+      ],
+      "format_procedural_instructional": [
+        -0.25384,
+        0.001862,
+        -0.251302,
+        12.612979
+      ],
+      "meta_query_complexity": [
+        0.805387,
+        0.001486,
+        -0.063767,
+        -8.709291
+      ],
+      "axis_abstract_vs_practical": [
+        0.912115,
+        -0.001115,
+        -0.052255,
+        -9.328536
+      ],
+      "format_roleplay_framing": [
+        2.427981,
+        0.004794,
+        -0.62477,
+        -8.896507
+      ]
+    },
+    "residual_mean": {
+      "domain_programming_technical": -0.0,
+      "axis_quantitative_analytical": -0.0,
+      "axis_formal_vs_personal": -0.0,
+      "domain_health_safety": 0.0,
+      "axis_inquiry_vs_creative": 0.0,
+      "axis_creative_vs_instructional": -0.0,
+      "axis_general_vs_specific": 0.0,
+      "format_tech_howto": 0.0,
+      "domain_lifestyle_domestic": 0.0,
+      "axis_technical_vs_interpersonal": -0.0,
+      "meta_query_complexity": -0.0,
+      "axis_abstract_vs_practical": 0.0,
+      "format_roleplay_framing": 0.0
+    },
+    "residual_std": {
+      "domain_programming_technical": 0.85165,
+      "axis_quantitative_analytical": 0.935792,
+      "axis_formal_vs_personal": 0.986747,
+      "domain_health_safety": 0.948051,
+      "axis_inquiry_vs_creative": 0.987994,
+      "axis_creative_vs_instructional": 0.949094,
+      "axis_general_vs_specific": 0.974068,
+      "format_tech_howto": 0.948718,
+      "domain_lifestyle_domestic": 0.991859,
+      "axis_technical_vs_interpersonal": 0.995436,
+      "meta_query_complexity": 0.845155,
+      "axis_abstract_vs_practical": 0.858499,
+      "format_roleplay_framing": 0.978368
+    }
+  },
+  "canonical_6d": {
+    "k": 6,
+    "total_variance_explained_pct": 69.48,
+    "max_off_diag_corr_train": 0.0,
+    "max_off_diag_corr_test": 0.1445,
+    "corr_matrix_test": [
+      [
+        1.0,
+        0.1015,
+        0.0194,
+        0.0322,
+        -0.0803,
+        -0.0788
+      ],
+      [
+        0.1015,
+        1.0,
+        -0.1174,
+        -0.0341,
+        0.0463,
+        -0.0379
+      ],
+      [
+        0.0194,
+        -0.1174,
+        1.0,
+        0.0393,
+        0.0133,
+        0.0482
+      ],
+      [
+        0.0322,
+        -0.0341,
+        0.0393,
+        1.0,
+        0.0023,
+        -0.1445
+      ],
+      [
+        -0.0803,
+        0.0463,
+        0.0133,
+        0.0023,
+        1.0,
+        -0.0992
+      ],
+      [
+        -0.0788,
+        -0.0379,
+        0.0482,
+        -0.1445,
+        -0.0992,
+        1.0
+      ]
+    ],
+    "cell_coverage": {
+      "total_possible_cells": 729,
+      "train_populated_cells": 405,
+      "train_coverage_pct": 55.56,
+      "test_populated_cells": 204,
+      "test_samples_in_train_cells": 215,
+      "test_total_samples": 300
+    },
+    "manifold_train": {
+      "voronoi_own_region": {
+        "authors": 0.3,
+        "multi_turn": 0.1333,
+        "nlp": 0.5,
+        "stackexchange": 0.405,
+        "wikihow": 0.52,
+        "writingprompts": 0.7733
+      },
+      "wikihow_inter_intra": {
+        "authors": 0.568,
+        "multi_turn": 0.461,
+        "nlp": 0.898,
+        "stackexchange": 0.4,
+        "writingprompts": 0.865
+      }
+    },
+    "axes": [
+      {
+        "index": 0,
+        "name": "imaginative_vs_practical",
+        "variance_explained_pct": 13.61,
+        "p25": -0.643591,
+        "p75": 0.580736,
+        "test_mean": -0.177,
+        "test_std": 0.9146,
+        "source_means_train": {
+          "authors": 0.1034,
+          "multi_turn": -0.3,
+          "nlp": 0.236,
+          "stackexchange": -0.3372,
+          "wikihow": -0.4193,
+          "writingprompts": 1.3019
+        },
+        "loadings": {
+          "domain_programming_technical": 0.0423,
+          "axis_quantitative_analytical": 0.1718,
+          "axis_formal_vs_personal": -0.114,
+          "domain_health_safety": 0.0176,
+          "axis_inquiry_vs_creative": -0.079,
+          "axis_creative_vs_instructional": -0.0783,
+          "axis_general_vs_specific": 0.5423,
+          "format_tech_howto": 0.0459,
+          "domain_lifestyle_domestic": -0.0147,
+          "axis_technical_vs_interpersonal": -0.0457,
+          "meta_query_complexity": 0.7146,
+          "axis_abstract_vs_practical": 0.7184,
+          "format_roleplay_framing": 0.6226
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.03369,
+          "axis_quantitative_analytical": 0.101163,
+          "axis_formal_vs_personal": -0.017531,
+          "domain_health_safety": 0.041505,
+          "axis_inquiry_vs_creative": -0.030221,
+          "axis_creative_vs_instructional": -0.033455,
+          "axis_general_vs_specific": 0.297184,
+          "format_tech_howto": 0.017903,
+          "domain_lifestyle_domestic": -0.080253,
+          "axis_technical_vs_interpersonal": -0.036782,
+          "meta_query_complexity": 0.401439,
+          "axis_abstract_vs_practical": 0.399374,
+          "format_roleplay_framing": 0.377195
+        }
+      },
+      {
+        "index": 1,
+        "name": "code_solving_vs_humanities_lore",
+        "variance_explained_pct": 12.64,
+        "p25": -0.71743,
+        "p75": 0.710004,
+        "test_mean": -0.2868,
+        "test_std": 1.0212,
+        "source_means_train": {
+          "authors": 0.2136,
+          "multi_turn": 0.0653,
+          "nlp": 0.0983,
+          "stackexchange": 0.1063,
+          "wikihow": -0.1609,
+          "writingprompts": -0.3995
+        },
+        "loadings": {
+          "domain_programming_technical": 0.6426,
+          "axis_quantitative_analytical": 0.1134,
+          "axis_formal_vs_personal": -0.0175,
+          "domain_health_safety": 0.4509,
+          "axis_inquiry_vs_creative": 0.7747,
+          "axis_creative_vs_instructional": -0.1,
+          "axis_general_vs_specific": -0.161,
+          "format_tech_howto": 0.5782,
+          "domain_lifestyle_domestic": -0.0567,
+          "axis_technical_vs_interpersonal": -0.0052,
+          "meta_query_complexity": -0.0827,
+          "axis_abstract_vs_practical": 0.162,
+          "format_roleplay_framing": -0.0818
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.401621,
+          "axis_quantitative_analytical": 0.166373,
+          "axis_formal_vs_personal": -0.015522,
+          "domain_health_safety": 0.220977,
+          "axis_inquiry_vs_creative": 0.473631,
+          "axis_creative_vs_instructional": 0.051788,
+          "axis_general_vs_specific": -0.079701,
+          "format_tech_howto": 0.391004,
+          "domain_lifestyle_domestic": -0.021669,
+          "axis_technical_vs_interpersonal": -0.014935,
+          "meta_query_complexity": -0.031422,
+          "axis_abstract_vs_practical": 0.091645,
+          "format_roleplay_framing": -0.046389
+        }
+      },
+      {
+        "index": 2,
+        "name": "algorithmic_vs_interpersonal",
+        "variance_explained_pct": 11.31,
+        "p25": -0.648794,
+        "p75": 0.672588,
+        "test_mean": -0.1075,
+        "test_std": 1.0192,
+        "source_means_train": {
+          "authors": -0.0645,
+          "multi_turn": -0.1462,
+          "nlp": -0.0657,
+          "stackexchange": 0.2329,
+          "wikihow": -0.2942,
+          "writingprompts": -0.0918
+        },
+        "loadings": {
+          "domain_programming_technical": 0.4439,
+          "axis_quantitative_analytical": 0.2483,
+          "axis_formal_vs_personal": -0.0141,
+          "domain_health_safety": -0.3744,
+          "axis_inquiry_vs_creative": -0.0592,
+          "axis_creative_vs_instructional": -0.1332,
+          "axis_general_vs_specific": -0.0151,
+          "format_tech_howto": -0.1835,
+          "domain_lifestyle_domestic": -0.0859,
+          "axis_technical_vs_interpersonal": 0.8438,
+          "meta_query_complexity": 0.4395,
+          "axis_abstract_vs_practical": -0.2034,
+          "format_roleplay_framing": -0.25
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.30085,
+          "axis_quantitative_analytical": 0.126196,
+          "axis_formal_vs_personal": -0.054741,
+          "domain_health_safety": -0.25393,
+          "axis_inquiry_vs_creative": -0.029625,
+          "axis_creative_vs_instructional": -0.172577,
+          "axis_general_vs_specific": -0.002024,
+          "format_tech_howto": -0.099003,
+          "domain_lifestyle_domestic": 0.042801,
+          "axis_technical_vs_interpersonal": 0.589369,
+          "meta_query_complexity": 0.283034,
+          "axis_abstract_vs_practical": -0.123389,
+          "format_roleplay_framing": -0.212713
+        }
+      },
+      {
+        "index": 3,
+        "name": "everyday_personal_vs_institutional_rules",
+        "variance_explained_pct": 11.0,
+        "p25": -0.667255,
+        "p75": 0.662731,
+        "test_mean": 0.4482,
+        "test_std": 1.0659,
+        "source_means_train": {
+          "authors": 0.4446,
+          "multi_turn": 0.3102,
+          "nlp": 0.3739,
+          "stackexchange": -0.1642,
+          "wikihow": -0.1119,
+          "writingprompts": -0.1926
+        },
+        "loadings": {
+          "domain_programming_technical": -0.2248,
+          "axis_quantitative_analytical": 0.2099,
+          "axis_formal_vs_personal": -0.0719,
+          "domain_health_safety": -0.2662,
+          "axis_inquiry_vs_creative": -0.0409,
+          "axis_creative_vs_instructional": -0.1526,
+          "axis_general_vs_specific": 0.3895,
+          "format_tech_howto": 0.4344,
+          "domain_lifestyle_domestic": 0.9106,
+          "axis_technical_vs_interpersonal": -0.1125,
+          "meta_query_complexity": -0.064,
+          "axis_abstract_vs_practical": 0.0907,
+          "format_roleplay_framing": -0.1997
+        },
+        "score_weights": {
+          "domain_programming_technical": -0.085049,
+          "axis_quantitative_analytical": 0.109344,
+          "axis_formal_vs_personal": -0.169271,
+          "domain_health_safety": -0.211636,
+          "axis_inquiry_vs_creative": -0.002949,
+          "axis_creative_vs_instructional": -0.11785,
+          "axis_general_vs_specific": 0.193927,
+          "format_tech_howto": 0.287783,
+          "domain_lifestyle_domestic": 0.680721,
+          "axis_technical_vs_interpersonal": 0.002602,
+          "meta_query_complexity": -0.051898,
+          "axis_abstract_vs_practical": 0.037792,
+          "format_roleplay_framing": -0.22249
+        }
+      },
+      {
+        "index": 4,
+        "name": "phenomena_curiosity_vs_document_drafting",
+        "variance_explained_pct": 10.64,
+        "p25": -0.649005,
+        "p75": 0.64448,
+        "test_mean": -0.2969,
+        "test_std": 1.1207,
+        "source_means_train": {
+          "authors": -0.3315,
+          "multi_turn": -0.0759,
+          "nlp": 0.1167,
+          "stackexchange": 0.1155,
+          "wikihow": 0.0362,
+          "writingprompts": 0.062
+        },
+        "loadings": {
+          "domain_programming_technical": -0.1583,
+          "axis_quantitative_analytical": 0.4213,
+          "axis_formal_vs_personal": 0.9353,
+          "domain_health_safety": -0.055,
+          "axis_inquiry_vs_creative": -0.0211,
+          "axis_creative_vs_instructional": -0.13,
+          "axis_general_vs_specific": 0.3703,
+          "format_tech_howto": 0.2281,
+          "domain_lifestyle_domestic": -0.0876,
+          "axis_technical_vs_interpersonal": 0.0274,
+          "meta_query_complexity": -0.0627,
+          "axis_abstract_vs_practical": -0.2901,
+          "format_roleplay_framing": -0.0072
+        },
+        "score_weights": {
+          "domain_programming_technical": -0.1032,
+          "axis_quantitative_analytical": 0.24504,
+          "axis_formal_vs_personal": 0.7194,
+          "domain_health_safety": 0.04669,
+          "axis_inquiry_vs_creative": 0.004415,
+          "axis_creative_vs_instructional": -0.144208,
+          "axis_general_vs_specific": 0.25439,
+          "format_tech_howto": 0.127468,
+          "domain_lifestyle_domestic": -0.177066,
+          "axis_technical_vs_interpersonal": -0.000551,
+          "meta_query_complexity": -0.033898,
+          "axis_abstract_vs_practical": -0.175965,
+          "format_roleplay_framing": 0.058944
+        }
+      },
+      {
+        "index": 5,
+        "name": "formal_math_verification_vs_informal_howto",
+        "variance_explained_pct": 10.35,
+        "p25": -0.652869,
+        "p75": 0.523391,
+        "test_mean": 0.4044,
+        "test_std": 1.0664,
+        "source_means_train": {
+          "authors": 0.3461,
+          "multi_turn": 0.3326,
+          "nlp": 1.0907,
+          "stackexchange": 0.0166,
+          "wikihow": -0.5684,
+          "writingprompts": -0.1779
+        },
+        "loadings": {
+          "domain_programming_technical": -0.0153,
+          "axis_quantitative_analytical": 0.5771,
+          "axis_formal_vs_personal": -0.0608,
+          "domain_health_safety": -0.4022,
+          "axis_inquiry_vs_creative": -0.1187,
+          "axis_creative_vs_instructional": 0.8851,
+          "axis_general_vs_specific": -0.0051,
+          "format_tech_howto": 0.0584,
+          "domain_lifestyle_domestic": -0.0833,
+          "axis_technical_vs_interpersonal": -0.0859,
+          "meta_query_complexity": 0.0731,
+          "axis_abstract_vs_practical": -0.1587,
+          "format_roleplay_framing": 0.0223
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.056713,
+          "axis_quantitative_analytical": 0.419779,
+          "axis_formal_vs_personal": -0.120658,
+          "domain_health_safety": -0.218763,
+          "axis_inquiry_vs_creative": 0.020009,
+          "axis_creative_vs_instructional": 0.710158,
+          "axis_general_vs_specific": -0.055498,
+          "format_tech_howto": 0.118959,
+          "domain_lifestyle_domestic": -0.071495,
+          "axis_technical_vs_interpersonal": -0.137381,
+          "meta_query_complexity": 0.020506,
+          "axis_abstract_vs_practical": -0.062352,
+          "format_roleplay_framing": 0.032489
+        }
+      }
+    ]
+  },
+  "compact_4d": {
+    "k": 4,
+    "total_variance_explained_pct": 52.99,
+    "max_off_diag_corr_train": 0.0,
+    "max_off_diag_corr_test": 0.1169,
+    "corr_matrix_test": [
+      [
+        1.0,
+        0.0904,
+        0.0557,
+        -0.1169
+      ],
+      [
+        0.0904,
+        1.0,
+        -0.0983,
+        -0.0102
+      ],
+      [
+        0.0557,
+        -0.0983,
+        1.0,
+        -0.0041
+      ],
+      [
+        -0.1169,
+        -0.0102,
+        -0.0041,
+        1.0
+      ]
+    ],
+    "cell_coverage": {
+      "total_possible_cells": 81,
+      "train_populated_cells": 81,
+      "train_coverage_pct": 100.0,
+      "test_populated_cells": 68,
+      "test_samples_in_train_cells": 300,
+      "test_total_samples": 300
+    },
+    "manifold_train": {
+      "voronoi_own_region": {
+        "authors": 0.1,
+        "multi_turn": 0.1333,
+        "nlp": 0.48,
+        "stackexchange": 0.4275,
+        "wikihow": 0.435,
+        "writingprompts": 0.68
+      },
+      "wikihow_inter_intra": {
+        "authors": 0.397,
+        "multi_turn": 0.286,
+        "nlp": 0.716,
+        "stackexchange": 0.413,
+        "writingprompts": 1.064
+      }
+    },
+    "axes": [
+      {
+        "index": 0,
+        "name": "technical_inquiry_vs_narrative_lore",
+        "variance_explained_pct": 13.91,
+        "p25": -0.699694,
+        "p75": 0.736698,
+        "test_mean": -0.3863,
+        "test_std": 1.0724,
+        "source_means_train": {
+          "authors": 0.0602,
+          "multi_turn": -0.0359,
+          "nlp": -0.3487,
+          "stackexchange": 0.0526,
+          "wikihow": 0.1561,
+          "writingprompts": -0.3053
+        },
+        "loadings": {
+          "domain_programming_technical": 0.4673,
+          "axis_quantitative_analytical": -0.1414,
+          "axis_formal_vs_personal": 0.0838,
+          "domain_health_safety": 0.5913,
+          "axis_inquiry_vs_creative": 0.7331,
+          "axis_creative_vs_instructional": -0.4901,
+          "axis_general_vs_specific": -0.0773,
+          "format_tech_howto": 0.5687,
+          "domain_lifestyle_domestic": 0.0932,
+          "axis_technical_vs_interpersonal": -0.0924,
+          "meta_query_complexity": -0.1961,
+          "axis_abstract_vs_practical": 0.2092,
+          "format_roleplay_framing": -0.0848
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.264752,
+          "axis_quantitative_analytical": -0.031139,
+          "axis_formal_vs_personal": 0.087518,
+          "domain_health_safety": 0.305425,
+          "axis_inquiry_vs_creative": 0.409206,
+          "axis_creative_vs_instructional": -0.272283,
+          "axis_general_vs_specific": -0.010238,
+          "format_tech_howto": 0.34308,
+          "domain_lifestyle_domestic": 0.06982,
+          "axis_technical_vs_interpersonal": -0.032308,
+          "meta_query_complexity": -0.094503,
+          "axis_abstract_vs_practical": 0.104983,
+          "format_roleplay_framing": -0.054716
+        }
+      },
+      {
+        "index": 1,
+        "name": "imaginative_roleplay_vs_practical_realworld",
+        "variance_explained_pct": 13.84,
+        "p25": -0.61742,
+        "p75": 0.581681,
+        "test_mean": -0.094,
+        "test_std": 0.9625,
+        "source_means_train": {
+          "authors": 0.1865,
+          "multi_turn": -0.2766,
+          "nlp": 0.1193,
+          "stackexchange": -0.3642,
+          "wikihow": -0.3698,
+          "writingprompts": 1.2311
+        },
+        "loadings": {
+          "domain_programming_technical": 0.0691,
+          "axis_quantitative_analytical": 0.0211,
+          "axis_formal_vs_personal": -0.3521,
+          "domain_health_safety": 0.0375,
+          "axis_inquiry_vs_creative": -0.0678,
+          "axis_creative_vs_instructional": -0.1424,
+          "axis_general_vs_specific": 0.4571,
+          "format_tech_howto": 0.0089,
+          "domain_lifestyle_domestic": 0.0928,
+          "axis_technical_vs_interpersonal": -0.035,
+          "meta_query_complexity": 0.6967,
+          "axis_abstract_vs_practical": 0.7808,
+          "format_roleplay_framing": 0.5738
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.049949,
+          "axis_quantitative_analytical": 0.00322,
+          "axis_formal_vs_personal": -0.207131,
+          "domain_health_safety": 0.024473,
+          "axis_inquiry_vs_creative": -0.035642,
+          "axis_creative_vs_instructional": -0.077491,
+          "axis_general_vs_specific": 0.240664,
+          "format_tech_howto": -0.007333,
+          "domain_lifestyle_domestic": 0.035018,
+          "axis_technical_vs_interpersonal": -0.009523,
+          "meta_query_complexity": 0.392369,
+          "axis_abstract_vs_practical": 0.434056,
+          "format_roleplay_framing": 0.319519
+        }
+      },
+      {
+        "index": 2,
+        "name": "analytical_curiosity_vs_formal_drafting",
+        "variance_explained_pct": 12.74,
+        "p25": -0.683945,
+        "p75": 0.656075,
+        "test_mean": 0.0537,
+        "test_std": 1.0446,
+        "source_means_train": {
+          "authors": 0.1042,
+          "multi_turn": 0.1118,
+          "nlp": 0.6199,
+          "stackexchange": 0.0193,
+          "wikihow": -0.3641,
+          "writingprompts": 0.0659
+        },
+        "loadings": {
+          "domain_programming_technical": -0.057,
+          "axis_quantitative_analytical": 0.6898,
+          "axis_formal_vs_personal": 0.5977,
+          "domain_health_safety": -0.3708,
+          "axis_inquiry_vs_creative": -0.0506,
+          "axis_creative_vs_instructional": 0.0199,
+          "axis_general_vs_specific": 0.5494,
+          "format_tech_howto": 0.4014,
+          "domain_lifestyle_domestic": 0.3573,
+          "axis_technical_vs_interpersonal": 0.1751,
+          "meta_query_complexity": 0.1891,
+          "axis_abstract_vs_practical": -0.1325,
+          "format_roleplay_framing": -0.0738
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.017303,
+          "axis_quantitative_analytical": 0.420125,
+          "axis_formal_vs_personal": 0.378245,
+          "domain_health_safety": -0.191872,
+          "axis_inquiry_vs_creative": 0.024663,
+          "axis_creative_vs_instructional": -0.015994,
+          "axis_general_vs_specific": 0.315519,
+          "format_tech_howto": 0.276676,
+          "domain_lifestyle_domestic": 0.20425,
+          "axis_technical_vs_interpersonal": 0.126791,
+          "meta_query_complexity": 0.104523,
+          "axis_abstract_vs_practical": -0.086404,
+          "format_roleplay_framing": -0.064197
+        }
+      },
+      {
+        "index": 3,
+        "name": "algorithmic_systems_vs_personal_domestic",
+        "variance_explained_pct": 12.55,
+        "p25": -0.653447,
+        "p75": 0.653098,
+        "test_mean": -0.3439,
+        "test_std": 1.0104,
+        "source_means_train": {
+          "authors": -0.1728,
+          "multi_turn": -0.2297,
+          "nlp": -0.0798,
+          "stackexchange": 0.2865,
+          "wikihow": -0.3065,
+          "writingprompts": -0.0524
+        },
+        "loadings": {
+          "domain_programming_technical": 0.6445,
+          "axis_quantitative_analytical": 0.1858,
+          "axis_formal_vs_personal": -0.0147,
+          "domain_health_safety": -0.09,
+          "axis_inquiry_vs_creative": 0.1594,
+          "axis_creative_vs_instructional": 0.0596,
+          "axis_general_vs_specific": -0.2489,
+          "format_tech_howto": -0.2203,
+          "domain_lifestyle_domestic": -0.5701,
+          "axis_technical_vs_interpersonal": 0.7185,
+          "meta_query_complexity": 0.4005,
+          "axis_abstract_vs_practical": -0.1534,
+          "format_roleplay_framing": -0.0902
+        },
+        "score_weights": {
+          "domain_programming_technical": 0.401143,
+          "axis_quantitative_analytical": 0.137136,
+          "axis_formal_vs_personal": 0.006189,
+          "domain_health_safety": -0.061254,
+          "axis_inquiry_vs_creative": 0.10304,
+          "axis_creative_vs_instructional": 0.0296,
+          "axis_general_vs_specific": -0.126915,
+          "format_tech_howto": -0.115567,
+          "domain_lifestyle_domestic": -0.336046,
+          "axis_technical_vs_interpersonal": 0.446891,
+          "meta_query_complexity": 0.263516,
+          "axis_abstract_vs_practical": -0.082816,
+          "format_roleplay_framing": -0.048749
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "code_technical": {
+    "dim_id": 2,
+    "activation_high_pct": 24.94736842105263,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 40.421052631578945,
+    "correlation": 0.3755731426903346,
+    "source_agreement": 3
+  },
+  "math_science": {
+    "dim_id": 3,
+    "activation_high_pct": 24.736842105263158,
+    "activation_low_pct": 24.94736842105263,
+    "regex_match_pct": 4.0,
+    "correlation": 0.312772453283677,
+    "source_agreement": 2
+  },
+  "safety_health": {
+    "dim_id": 14,
+    "activation_high_pct": 25.157894736842106,
+    "activation_low_pct": 24.736842105263158,
+    "regex_match_pct": 4.842105263157895,
+    "correlation": 0.14368620618242775,
+    "source_agreement": 3
+  },
+  "travel": {
+    "dim_id": 46,
+    "activation_high_pct": 25.157894736842106,
+    "activation_low_pct": 25.157894736842106,
+    "regex_match_pct": 3.5789473684210527,
+    "correlation": -0.07109592961545957,
+    "source_agreement": 2
+  },
+  "wikihow_lifestyle": {
+    "dim_id": 55,
+    "activation_high_pct": 24.94736842105263,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 7.368421052631579,
+    "correlation": 0.052545485673349525,
+    "source_agreement": 2
+  },
+  "relationships": {
+    "dim_id": 59,
+    "activation_high_pct": 24.94736842105263,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 9.368421052631579,
+    "correlation": -0.14347275097957835,
+    "source_agreement": 2
+  },
+  "wikihow_procedural": {
+    "dim_id": 261,
+    "activation_high_pct": 25.05263157894737,
+    "activation_low_pct": 24.94736842105263,
+    "regex_match_pct": 24.63157894736842,
+    "correlation": 0.8735154630442395,
+    "source_agreement": 2
+  },
+  "writing_prompts": {
+    "dim_id": 29,
+    "activation_high_pct": 25.05263157894737,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 5.473684210526316,
+    "correlation": 0.1033776890287147,
+    "source_agreement": 1
+  },
+  "prompt_length": {
+    "dim_id": 0,
+    "activation_high_pct": 25.05263157894737,
+    "activation_low_pct": 25.263157894736842,
+    "regex_match_pct": 10.947368421052632,
+    "correlation": 0.14765271508079958,
+    "source_agreement": 3
+  },
+  "how_to_format": {
+    "dim_id": 19,
+    "activation_high_pct": 25.05263157894737,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 28.842105263157894,
+    "correlation": -0.2141560721166309,
+    "source_agreement": 1
+  },
+  "direct_question": {
+    "dim_id": 47,
+    "activation_high_pct": 24.842105263157894,
+    "activation_low_pct": 25.05263157894737,
+    "regex_match_pct": 46.63157894736842,
+    "correlation": 0.17623446672356644,
+    "source_agreement": 1
+  }
+}

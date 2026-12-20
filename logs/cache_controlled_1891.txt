@@ -1,0 +1,181 @@
+Loading LIMA sources...
+  1030 items, sources: Counter({'stackexchange': 400, 'authors': 200, 'wikihow': 200, 'writingprompts': 150, 'nlp': 50, 'multi_turn': 30})
+  Analyzing 61 positions × 31 layers = 1891 combos
+
+======================================================================
+BATCHED EXTRACTION
+======================================================================
+  Batch 1/6 done
+  Batch 2/6 done
+  Batch 3/6 done
+  Batch 4/6 done
+  Batch 5/6 done
+  Batch 6/6 done
+  Collected 1891 combos
+
+======================================================================
+CLUSTERING (raw 2560-dim, no PCA)
+======================================================================
+  Clustered 62/1891 (pos 1 L30, purity=0.575)
+  Clustered 124/1891 (pos 3 L30, purity=0.435)
+  Clustered 186/1891 (pos 5 L30, purity=0.473)
+  Clustered 248/1891 (pos 7 L30, purity=0.506)
+  Clustered 310/1891 (pos 9 L30, purity=0.519)
+  Clustered 372/1891 (pos 20 L30, purity=0.498)
+  Clustered 434/1891 (pos 40 L30, purity=0.523)
+  Clustered 496/1891 (pos 60 L30, purity=0.658)
+  Clustered 558/1891 (pos 80 L30, purity=0.685)
+  Clustered 620/1891 (pos 100 L30, purity=0.710)
+  Clustered 682/1891 (pos 120 L30, purity=0.727)
+  Clustered 744/1891 (pos 140 L30, purity=0.709)
+  Clustered 806/1891 (pos 160 L30, purity=0.694)
+  Clustered 868/1891 (pos 180 L30, purity=0.632)
+  Clustered 930/1891 (pos 200 L30, purity=0.556)
+  Clustered 992/1891 (pos 220 L30, purity=0.528)
+  Clustered 1054/1891 (pos 240 L30, purity=0.500)
+  Clustered 1116/1891 (pos 260 L30, purity=0.490)
+  Clustered 1178/1891 (pos 280 L30, purity=0.625)
+  Clustered 1240/1891 (pos 300 L30, purity=0.766)
+  Clustered 1302/1891 (pos 320 L30, purity=0.857)
+  Clustered 1364/1891 (pos 340 L30, purity=0.857)
+  Clustered 1426/1891 (pos 360 L30, purity=0.857)
+  Clustered 1488/1891 (pos 380 L30, purity=0.857)
+  Clustered 1550/1891 (pos 400 L30, purity=0.833)
+  Clustered 1612/1891 (pos 420 L30, purity=0.854)
+  Clustered 1674/1891 (pos 440 L30, purity=0.854)
+  Clustered 1736/1891 (pos 460 L30, purity=0.833)
+  Clustered 1798/1891 (pos 480 L30, purity=0.825)
+  Clustered 1860/1891 (pos 500 L30, purity=0.825)
+
+======================================================================
+POSITION × LAYER SUMMARY
+======================================================================
+
+  Pos      n  Layer    Pur    k  Source dist  Composition
+--------------------------------------------------------------------------------------------------------------
+    0   1030  L 1  0.599    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(81: stackexchange:41, authors:27, nlp:8, writingprompts:3, multi_turn:2); C1(69: stackexchange:40, authors:26, nlp:2, multi_turn:1); C2(472: stackexchange:249, authors:82, nlp:23, writingprompts:96, multi_turn:22); C3(46: stackexchange:36, authors:9, multi_turn:1); C4(252: stackexchange:30, authors:19, wikihow:200, multi_turn:3); C5(110: stackexchange:4, authors:37, nlp:17, writingprompts:51, multi_turn:1)
+    1   1030  L11  0.634    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(61: stackexchange:23, authors:31, nlp:3, writingprompts:3, multi_turn:1); C1(213: stackexchange:8, authors:5, wikihow:200); C2(339: stackexchange:193, authors:41, nlp:20, writingprompts:70, multi_turn:15); C3(125: stackexchange:82, authors:38, nlp:2, multi_turn:3); C4(171: stackexchange:91, authors:45, nlp:4, writingprompts:21, multi_turn:10); C5(121: stackexchange:3, authors:40, nlp:21, writingprompts:56, multi_turn:1)
+    2   1030  L18  0.627    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(256: stackexchange:136, authors:36, wikihow:3, nlp:16, writingprompts:57, multi_turn:8); C1(215: stackexchange:12, authors:5, wikihow:197, nlp:1); C2(163: stackexchange:102, authors:35, nlp:5, writingprompts:11, multi_turn:10); C3(172: stackexchange:111, authors:38, nlp:4, writingprompts:13, multi_turn:6); C4(161: stackexchange:5, authors:63, nlp:24, writingprompts:66, multi_turn:3); C5(63: stackexchange:34, authors:23, writingprompts:3, multi_turn:3)
+    3   1030  L14  0.537    5  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(295: stackexchange:121, authors:47, wikihow:66, nlp:11, writingprompts:42, multi_turn:8); C1(336: stackexchange:196, authors:61, wikihow:1, nlp:14, writingprompts:49, multi_turn:15); C2(65: stackexchange:46, authors:17, multi_turn:2); C3(184: stackexchange:30, authors:19, wikihow:132, nlp:1, writingprompts:1, multi_turn:1); C4(150: stackexchange:7, authors:56, wikihow:1, nlp:24, writingprompts:58, multi_turn:4)
+    4   1030  L21  0.488    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(297: stackexchange:131, authors:45, wikihow:67, nlp:13, writingprompts:33, multi_turn:8); C1(206: stackexchange:64, authors:43, wikihow:45, nlp:4, writingprompts:38, multi_turn:12); C2(94: stackexchange:60, authors:23, wikihow:4, nlp:2, writingprompts:2, multi_turn:3); C3(120: stackexchange:28, authors:16, wikihow:73, nlp:1, writingprompts:2); C4(148: stackexchange:12, authors:37, nlp:26, writingprompts:70, multi_turn:3); C5(165: stackexchange:105, authors:36, wikihow:11, nlp:4, writingprompts:5, multi_turn:4)
+    5   1030  L19  0.513    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(214: stackexchange:133, authors:27, wikihow:29, nlp:7, writingprompts:12, multi_turn:6); C1(148: stackexchange:17, authors:36, nlp:24, writingprompts:68, multi_turn:3); C2(178: stackexchange:36, authors:30, wikihow:85, nlp:4, writingprompts:19, multi_turn:4); C3(257: stackexchange:106, authors:54, wikihow:36, nlp:10, writingprompts:41, multi_turn:10); C4(67: stackexchange:11, authors:14, wikihow:39, nlp:1, writingprompts:2); C5(166: stackexchange:97, authors:39, wikihow:11, nlp:4, writingprompts:8, multi_turn:7)
+    6   1030  L19  0.523    6  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(233: stackexchange:134, authors:36, wikihow:21, nlp:12, writingprompts:18, multi_turn:12); C1(110: stackexchange:1, authors:27, nlp:24, writingprompts:57, multi_turn:1); C2(245: stackexchange:102, authors:58, wikihow:33, nlp:10, writingprompts:36, multi_turn:6); C3(104: stackexchange:7, authors:15, wikihow:82); C4(150: stackexchange:101, authors:24, wikihow:1, nlp:2, writingprompts:17, multi_turn:5); C5(188: stackexchange:55, authors:40, wikihow:63, nlp:2, writingprompts:22, multi_turn:6)
+    7   1030  L23  0.544    5  3:400, 0:200, 4:200, 5:150, 2:50, 1:30  C0(138: stackexchange:66, authors:37, nlp:4, writingprompts:24, multi_turn:7); C1(265: stackexchange:151, authors:54, wikihow:18, nlp:8, writingprompts:28, multi_turn:6); C2(338: stackexchange:160, authors:59, wikihow:62, nlp:15, writingprompts:30, multi_turn:12); C3(177: stackexchange:18, authors:28, wikihow:118, nlp:9, writingprompts:3, multi_turn:1); C4(112: stackexchange:5, authors:22, wikihow:2, nlp:14, writingprompts:65, multi_turn:4)
+    8   1022  L24  0.520    6  3:400, 0:200, 4:192, 5:150, 2:50, 1:30  C0(171: stackexchange:156, authors:11, wikihow:1, nlp:1, multi_turn:2); C1(292: stackexchange:75, authors:74, wikihow:7, nlp:27, writingprompts:97, multi_turn:12); C2(37: stackexchange:16, authors:5, wikihow:2, nlp:1, writingprompts:12, multi_turn:1); C3(153: stackexchange:13, authors:26, wikihow:110, nlp:1, writingprompts:1, multi_turn:2); C4(54: stackexchange:14, authors:13, wikihow:26, multi_turn:1); C5(315: stackexchange:126, authors:71, wikihow:46, nlp:20, writingprompts:40, multi_turn:12)
+    9   1014  L21  0.565    6  3:400, 0:200, 4:184, 5:150, 2:50, 1:30  C0(1: stackexchange:1); C1(255: stackexchange:143, authors:43, wikihow:27, nlp:11, writingprompts:25, multi_turn:6); C2(410: stackexchange:218, authors:87, wikihow:6, nlp:21, writingprompts:59, multi_turn:19); C3(191: stackexchange:22, authors:36, wikihow:128, writingprompts:2, multi_turn:3); C4(99: stackexchange:4, authors:21, wikihow:1, nlp:11, writingprompts:61, multi_turn:1); C5(58: stackexchange:12, authors:13, wikihow:22, nlp:7, writingprompts:3, multi_turn:1)
+   10    982  L24  0.552    5  3:400, 0:200, 4:152, 5:150, 2:50, 1:30  C0(75: stackexchange:29, authors:14, wikihow:16, nlp:7, writingprompts:8, multi_turn:1); C1(285: stackexchange:152, authors:55, wikihow:15, nlp:15, writingprompts:30, multi_turn:18); C2(155: stackexchange:135, authors:14, nlp:5, multi_turn:1); C3(199: stackexchange:27, authors:46, wikihow:117, nlp:2, writingprompts:3, multi_turn:4); C4(268: stackexchange:57, authors:71, wikihow:4, nlp:21, writingprompts:109, multi_turn:6)
+   20    830  L 1  0.504    5  3:400, 0:200, 5:150, 2:50, 1:30  C0(227: stackexchange:113, authors:33, nlp:20, writingprompts:50, multi_turn:11); C1(235: stackexchange:101, authors:96, nlp:7, writingprompts:24, multi_turn:7); C2(271: stackexchange:167, authors:34, nlp:21, writingprompts:43, multi_turn:6); C3(21: stackexchange:3, authors:9, nlp:1, writingprompts:7, multi_turn:1); C4(76: stackexchange:16, authors:28, nlp:1, writingprompts:26, multi_turn:5)
+   30    806  L21  0.519    5  3:400, 0:176, 5:150, 2:50, 1:30  C0(276: stackexchange:110, authors:103, nlp:7, writingprompts:45, multi_turn:11); C1(113: stackexchange:32, authors:29, nlp:6, writingprompts:41, multi_turn:5); C2(401: stackexchange:255, authors:43, nlp:37, writingprompts:52, multi_turn:14); C3(14: stackexchange:2, authors:1, writingprompts:11); C4(2: stackexchange:1, writingprompts:1)
+   40    766  L 2  0.574    4  3:400, 0:144, 5:142, 2:50, 1:30  C0(202: stackexchange:53, authors:37, nlp:11, writingprompts:93, multi_turn:8); C1(220: stackexchange:114, authors:77, nlp:6, writingprompts:13, multi_turn:10); C2(7: stackexchange:7); C3(337: stackexchange:226, authors:30, nlp:33, writingprompts:36, multi_turn:12)
+   50    670  L 2  0.599    5  3:400, 0:136, 5:54, 2:50, 1:30  C0(219: stackexchange:118, authors:75, nlp:6, writingprompts:9, multi_turn:11); C1(3: stackexchange:1, nlp:2); C2(167: stackexchange:67, authors:40, nlp:14, writingprompts:37, multi_turn:9); C3(132: stackexchange:100, authors:9, nlp:14, writingprompts:4, multi_turn:5); C4(149: stackexchange:114, authors:12, nlp:14, writingprompts:4, multi_turn:5)
+   60    608  L23  0.661    3  3:400, 0:120, 2:50, 1:24, 5:14  C0(2: nlp:2); C1(238: stackexchange:186, authors:17, nlp:25, writingprompts:2, multi_turn:8); C2(368: stackexchange:214, authors:103, nlp:23, writingprompts:12, multi_turn:16)
+   70    600  L 0  0.668    5  3:400, 0:120, 2:50, 1:24, 5:6  C0(382: stackexchange:230, authors:103, nlp:27, writingprompts:5, multi_turn:17); C1(100: stackexchange:81, authors:8, nlp:8, multi_turn:3); C2(116: stackexchange:88, authors:9, nlp:15, writingprompts:1, multi_turn:3); C3(1: stackexchange:1); C4(1: multi_turn:1)
+   80    584  L 0  0.687    4  3:400, 0:104, 2:50, 1:24, 5:6  C0(392: stackexchange:249, authors:90, nlp:29, writingprompts:5, multi_turn:19); C1(1: writingprompts:1); C2(74: stackexchange:58, authors:5, nlp:10, multi_turn:1); C3(117: stackexchange:93, authors:9, nlp:11, multi_turn:4)
+   90    576  L 3  0.682    4  3:392, 0:104, 2:50, 1:24, 5:6  C0(175: stackexchange:138, authors:13, nlp:18, writingprompts:1, multi_turn:5); C1(143: stackexchange:114, authors:7, nlp:17, writingprompts:1, multi_turn:4); C2(257: stackexchange:140, authors:83, nlp:15, writingprompts:4, multi_turn:15); C3(1: authors:1)
+  100    552  L 0  0.712    5  3:392, 0:80, 2:50, 1:24, 5:6  C0(208: stackexchange:144, authors:19, nlp:24, writingprompts:4, multi_turn:17); C1(82: stackexchange:59, authors:8, nlp:11, writingprompts:1, multi_turn:3); C2(75: stackexchange:66, authors:2, nlp:6, multi_turn:1); C3(186: stackexchange:123, authors:50, nlp:9, writingprompts:1, multi_turn:3); C4(1: authors:1)
+  110    528  L24  0.731    5  3:384, 0:72, 2:50, 1:16, 5:6  C0(134: stackexchange:107, authors:8, nlp:16, writingprompts:1, multi_turn:2); C1(295: stackexchange:196, authors:59, nlp:24, writingprompts:4, multi_turn:12); C2(95: stackexchange:79, authors:3, nlp:10, writingprompts:1, multi_turn:2); C3(2: stackexchange:2); C4(2: authors:2)
+  120    528  L18  0.731    5  3:384, 0:72, 2:50, 1:16, 5:6  C0(224: stackexchange:145, authors:47, nlp:18, writingprompts:3, multi_turn:11); C1(43: stackexchange:38, authors:1, nlp:1, writingprompts:1, multi_turn:2); C2(84: stackexchange:62, authors:9, nlp:13); C3(2: nlp:2); C4(175: stackexchange:139, authors:15, nlp:16, writingprompts:2, multi_turn:3)
+  130    480  L24  0.721    6  3:344, 0:64, 2:50, 1:16, 5:6  C0(352: stackexchange:244, authors:55, nlp:34, writingprompts:5, multi_turn:14); C1(2: stackexchange:2); C2(83: stackexchange:63, authors:8, nlp:11, multi_turn:1); C3(1: nlp:1); C4(1: writingprompts:1); C5(41: stackexchange:35, authors:1, nlp:4, multi_turn:1)
+  140    440  L10  0.714    6  3:312, 0:64, 2:48, 1:16  C0(45: stackexchange:31, authors:5, nlp:9); C1(262: stackexchange:172, authors:55, nlp:23, multi_turn:12); C2(97: stackexchange:84, nlp:11, multi_turn:2); C3(1: nlp:1); C4(1: nlp:1); C5(34: stackexchange:25, authors:4, nlp:3, multi_turn:2)
+  150    408  L 0  0.711    5  3:288, 0:56, 2:48, 1:16  C0(175: stackexchange:120, authors:40, nlp:10, multi_turn:5); C1(68: stackexchange:47, authors:7, nlp:12, multi_turn:2); C2(163: stackexchange:121, authors:8, nlp:25, multi_turn:9); C3(1: authors:1); C4(1: nlp:1)
+  160    392  L14  0.704    4  3:272, 0:56, 2:48, 1:16  C0(215: stackexchange:136, authors:45, nlp:22, multi_turn:12); C1(112: stackexchange:94, authors:3, nlp:13, multi_turn:2); C2(52: stackexchange:39, authors:6, nlp:6, multi_turn:1); C3(13: stackexchange:3, authors:2, nlp:7, multi_turn:1)
+  170    352  L21  0.679    5  3:232, 0:56, 2:48, 1:16  C0(90: stackexchange:78, authors:2, nlp:8, multi_turn:2); C1(204: stackexchange:119, authors:46, nlp:27, multi_turn:12); C2(48: stackexchange:34, authors:6, nlp:6, multi_turn:2); C3(1: authors:1); C4(9: stackexchange:1, authors:1, nlp:7)
+  180    280  L 8  0.643    5  3:176, 2:48, 0:40, 1:16  C0(146: stackexchange:82, authors:34, nlp:18, multi_turn:12); C1(15: stackexchange:5, nlp:9, multi_turn:1); C2(32: stackexchange:22, authors:5, nlp:4, multi_turn:1); C3(86: stackexchange:66, authors:1, nlp:17, multi_turn:2); C4(1: stackexchange:1)
+  190    256  L11  0.602    5  3:152, 2:48, 0:40, 1:16  C0(41: stackexchange:23, authors:4, nlp:13, multi_turn:1); C1(125: stackexchange:63, authors:30, nlp:20, multi_turn:12); C2(88: stackexchange:66, authors:5, nlp:15, multi_turn:2); C3(1: multi_turn:1); C4(1: authors:1)
+  200    232  L20  0.586    4  3:128, 2:48, 0:40, 1:16  C0(29: stackexchange:19, authors:3, nlp:5, multi_turn:2); C1(62: stackexchange:44, authors:8, nlp:8, multi_turn:2); C2(131: stackexchange:65, authors:27, nlp:27, multi_turn:12); C3(10: authors:2, nlp:8)
+  210    200  L 6  0.600    5  3:112, 2:48, 0:40  C0(11: stackexchange:10, nlp:1); C1(107: stackexchange:51, authors:34, nlp:22); C2(60: stackexchange:46, authors:1, nlp:13); C3(21: stackexchange:4, authors:5, nlp:12); C4(1: stackexchange:1)
+  220    176  L 3  0.551    4  3:88, 2:48, 0:40  C0(80: stackexchange:49, authors:6, nlp:25); C1(22: stackexchange:12, authors:4, nlp:6); C2(66: stackexchange:27, authors:29, nlp:10); C3(8: authors:1, nlp:7)
+  230    144  L 4  0.549    5  3:56, 2:48, 0:40  C0(68: stackexchange:36, authors:7, nlp:25); C1(51: stackexchange:13, authors:28, nlp:10); C2(1: stackexchange:1); C3(23: stackexchange:5, authors:5, nlp:13); C4(1: stackexchange:1)
+  240    120  L10  0.575    6  2:48, 0:40, 3:32  C0(44: stackexchange:7, authors:28, nlp:9); C1(1: nlp:1); C2(4: stackexchange:2, authors:2); C3(54: stackexchange:21, authors:7, nlp:26); C4(1: nlp:1); C5(16: stackexchange:2, authors:3, nlp:11)
+  250    112  L22  0.625    6  2:48, 0:40, 3:24  C0(56: stackexchange:11, authors:33, nlp:12); C1(1: nlp:1); C2(35: stackexchange:10, authors:2, nlp:23); C3(18: stackexchange:3, authors:4, nlp:11); C4(1: authors:1); C5(1: nlp:1)
+  260    104  L 1  0.596    6  2:48, 0:32, 3:24  C0(36: stackexchange:6, authors:21, nlp:9); C1(48: stackexchange:15, authors:7, nlp:26); C2(1: stackexchange:1); C3(17: stackexchange:2, authors:3, nlp:12); C4(1: nlp:1); C5(1: authors:1)
+  270     96  L 1  0.583    6  2:48, 3:24, 0:24  C0(1: authors:1); C1(47: stackexchange:15, authors:6, nlp:26); C2(1: stackexchange:1); C3(1: nlp:1); C4(30: stackexchange:6, authors:15, nlp:9); C5(16: stackexchange:2, authors:2, nlp:12)
+  280     80  L23  0.637    6  2:48, 3:16, 0:16  C0(1: authors:1); C1(13: authors:1, nlp:12); C2(63: stackexchange:14, authors:14, nlp:35); C3(1: stackexchange:1); C4(1: stackexchange:1); C5(1: nlp:1)
+  290     72  L 6  0.708    5  2:48, 0:16, 3:8  C0(21: stackexchange:2, authors:11, nlp:8); C1(14: stackexchange:1, authors:2, nlp:11); C2(35: stackexchange:5, authors:3, nlp:27); C3(1: nlp:1); C4(1: nlp:1)
+  300     64  L 2  0.781    6  2:48, 0:16  C0(21: authors:11, nlp:10); C1(12: authors:1, nlp:11); C2(28: authors:3, nlp:25); C3(1: nlp:1); C4(1: authors:1); C5(1: nlp:1)
+  310     56  L 1  0.875    6  2:48, 0:8  C0(43: authors:7, nlp:36); C1(1: nlp:1); C2(9: nlp:9); C3(1: nlp:1); C4(1: nlp:1); C5(1: authors:1)
+  320     56  L 0  0.875    4  2:48, 0:8  C0(11: nlp:11); C1(43: authors:7, nlp:36); C2(1: authors:1); C3(1: nlp:1)
+  330     56  L 0  0.875    4  2:48, 0:8  C0(43: authors:7, nlp:36); C1(11: nlp:11); C2(1: nlp:1); C3(1: authors:1)
+  340     56  L 8  0.875    6  2:48, 0:8  C0(43: authors:7, nlp:36); C1(9: nlp:9); C2(1: nlp:1); C3(1: nlp:1); C4(1: nlp:1); C5(1: authors:1)
+  350     56  L 0  0.875    6  2:48, 0:8  C0(44: authors:7, nlp:37); C1(1: nlp:1); C2(8: nlp:8); C3(1: nlp:1); C4(1: nlp:1); C5(1: authors:1)
+  360     56  L13  0.875    4  2:48, 0:8  C0(45: authors:7, nlp:38); C1(9: nlp:9); C2(1: nlp:1); C3(1: authors:1)
+  370     56  L 2  0.875    6  2:48, 0:8  C0(46: authors:7, nlp:39); C1(1: nlp:1); C2(6: nlp:6); C3(1: nlp:1); C4(1: nlp:1); C5(1: authors:1)
+  380     56  L 0  0.875    4  2:48, 0:8  C0(8: nlp:8); C1(46: authors:7, nlp:39); C2(1: authors:1); C3(1: nlp:1)
+  390     56  L 0  0.875    3  2:48, 0:8  C0(46: authors:7, nlp:39); C1(1: authors:1); C2(9: nlp:9)
+  400     48  L 0  0.854    4  2:40, 0:8  C0(40: authors:7, nlp:33); C1(6: nlp:6); C2(1: authors:1); C3(1: nlp:1)
+  410     48  L 9  0.854    6  2:40, 0:8  C0(43: authors:7, nlp:36); C1(1: nlp:1); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1); C5(1: nlp:1)
+  420     48  L 3  0.854    6  2:40, 0:8  C0(40: authors:7, nlp:33); C1(4: nlp:4); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1); C5(1: nlp:1)
+  430     48  L 0  0.854    4  2:40, 0:8  C0(40: authors:7, nlp:33); C1(6: nlp:6); C2(1: authors:1); C3(1: nlp:1)
+  440     48  L 1  0.854    6  2:40, 0:8  C0(40: authors:7, nlp:33); C1(3: nlp:3); C2(1: nlp:1); C3(2: nlp:2); C4(1: authors:1); C5(1: nlp:1)
+  450     48  L 0  0.854    3  2:40, 0:8  C0(40: authors:7, nlp:33); C1(7: nlp:7); C2(1: authors:1)
+  460     48  L 0  0.854    5  2:40, 0:8  C0(40: authors:7, nlp:33); C1(5: nlp:5); C2(1: authors:1); C3(1: nlp:1); C4(1: nlp:1)
+  470     40  L 0  0.825    6  2:32, 0:8  C0(33: authors:7, nlp:26); C1(3: nlp:3); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1); C5(1: nlp:1)
+  480     40  L 0  0.875    6  2:32, 0:8  C0(1: authors:1); C1(21: nlp:21); C2(1: nlp:1); C3(1: nlp:1); C4(4: nlp:4); C5(12: authors:7, nlp:5)
+  490     40  L 0  0.825    3  2:32, 0:8  C0(6: nlp:6); C1(33: authors:7, nlp:26); C2(1: authors:1)
+  500     40  L 0  0.825    6  2:32, 0:8  C0(1: authors:1); C1(33: authors:7, nlp:26); C2(3: nlp:3); C3(1: nlp:1); C4(1: nlp:1); C5(1: nlp:1)
+  510     40  L 7  0.825    3  2:32, 0:8  C0(5: nlp:5); C1(34: authors:7, nlp:27); C2(1: authors:1)
+
+======================================================================
+TOP 20 BY PURITY
+======================================================================
+  Pos 310 × L 1: purity=0.875, k=6, n=56  C0(43: authors:7, nlp:36); C1(1: nlp:1); C2(9: nlp:9); C3(1: nlp:1); C4(1: nlp:1); C5(1: authors:1)
+  Pos 310 × L 2: purity=0.875, k=4, n=56  C0(43: authors:7, nlp:36); C1(11: nlp:11); C2(1: nlp:1); C3(1: authors:1)
+  Pos 310 × L 3: purity=0.875, k=4, n=56  C0(43: authors:7, nlp:36); C1(11: nlp:11); C2(1: nlp:1); C3(1: authors:1)
+  Pos 310 × L 4: purity=0.875, k=5, n=56  C0(10: nlp:10); C1(43: authors:7, nlp:36); C2(1: authors:1); C3(1: nlp:1); C4(1: nlp:1)
+  Pos 310 × L 5: purity=0.875, k=4, n=56  C0(43: authors:7, nlp:36); C1(11: nlp:11); C2(1: nlp:1); C3(1: authors:1)
+  Pos 310 × L 6: purity=0.875, k=4, n=56  C0(43: authors:7, nlp:36); C1(11: nlp:11); C2(1: nlp:1); C3(1: authors:1)
+  Pos 310 × L 7: purity=0.875, k=5, n=56  C0(10: nlp:10); C1(43: authors:7, nlp:36); C2(1: authors:1); C3(1: nlp:1); C4(1: nlp:1)
+  Pos 310 × L 8: purity=0.875, k=5, n=56  C0(1: nlp:1); C1(43: authors:7, nlp:36); C2(1: authors:1); C3(1: nlp:1); C4(10: nlp:10)
+  Pos 310 × L 9: purity=0.875, k=6, n=56  C0(43: authors:7, nlp:36); C1(1: nlp:1); C2(1: nlp:1); C3(1: nlp:1); C4(9: nlp:9); C5(1: authors:1)
+  Pos 310 × L10: purity=0.875, k=6, n=56  C0(43: authors:7, nlp:36); C1(1: nlp:1); C2(1: nlp:1); C3(1: nlp:1); C4(9: nlp:9); C5(1: authors:1)
+  Pos 310 × L11: purity=0.875, k=5, n=56  C0(10: nlp:10); C1(43: authors:7, nlp:36); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1)
+  Pos 310 × L12: purity=0.875, k=5, n=56  C0(10: nlp:10); C1(43: authors:7, nlp:36); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1)
+  Pos 310 × L13: purity=0.875, k=5, n=56  C0(10: nlp:10); C1(43: authors:7, nlp:36); C2(1: nlp:1); C3(1: nlp:1); C4(1: authors:1)
+  Pos 310 × L14: purity=0.875, k=4, n=56  C0(2: nlp:2); C1(52: authors:7, nlp:45); C2(1: authors:1); C3(1: nlp:1)
+  Pos 310 × L15: purity=0.875, k=3, n=56  C0(54: authors:7, nlp:47); C1(1: authors:1); C2(1: nlp:1)
+  Pos 310 × L16: purity=0.875, k=3, n=56  C0(54: authors:7, nlp:47); C1(1: authors:1); C2(1: nlp:1)
+  Pos 310 × L20: purity=0.875, k=6, n=56  C0(42: authors:7, nlp:35); C1(9: nlp:9); C2(1: nlp:1); C3(2: nlp:2); C4(1: nlp:1); C5(1: authors:1)
+  Pos 310 × L23: purity=0.875, k=3, n=56  C0(53: authors:7, nlp:46); C1(1: authors:1); C2(2: nlp:2)
+  Pos 310 × L24: purity=0.875, k=3, n=56  C0(53: authors:7, nlp:46); C1(1: authors:1); C2(2: nlp:2)
+  Pos 320 × L 0: purity=0.875, k=4, n=56  C0(11: nlp:11); C1(43: authors:7, nlp:36); C2(1: authors:1); C3(1: nlp:1)
+
+======================================================================
+LAYER SUMMARY (avg purity)
+======================================================================
+  LOW (0-10)  : avg_purity=0.679
+  MID (11-21) : avg_purity=0.676
+  HIGH (22-30): avg_purity=0.672
+
+Layer        Tier  Avg Pur  Best Pos
+---------------------------------------------
+  L 0  LOW (0-10)    0.677       320
+  L 1  LOW (0-10)    0.681       310
+  L 2  LOW (0-10)    0.680       310
+  L 3  LOW (0-10)    0.680       310
+  L 4  LOW (0-10)    0.677       310
+  L 5  LOW (0-10)    0.679       310
+  L 6  LOW (0-10)    0.681       310
+  L 7  LOW (0-10)    0.680       310
+  L 8  LOW (0-10)    0.680       310
+  L 9  LOW (0-10)    0.677       310
+  L10  LOW (0-10)    0.680       310
+  L11  MID (11-21)    0.678       310
+  L12  MID (11-21)    0.676       310
+  L13  MID (11-21)    0.676       310
+  L14  MID (11-21)    0.676       310
+  L15  MID (11-21)    0.675       310
+  L16  MID (11-21)    0.675       310
+  L17  MID (11-21)    0.676       320
+  L18  MID (11-21)    0.674       390
+  L19  MID (11-21)    0.675       390
+  L20  MID (11-21)    0.674       310
+  L21  MID (11-21)    0.678       390
+  L22  HIGH (22-30)    0.673       340
+  L23  HIGH (22-30)    0.677       310
+  L24  HIGH (22-30)    0.673       310
+  L25  HIGH (22-30)    0.670       320
+  L26  HIGH (22-30)    0.669       390
+  L27  HIGH (22-30)    0.671       340
+  L28  HIGH (22-30)    0.669       310
+  L29  HIGH (22-30)    0.670       350
+  L30  HIGH (22-30)    0.674       370
