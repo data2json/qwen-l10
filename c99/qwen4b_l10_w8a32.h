@@ -66,6 +66,23 @@ int q4b_l10_forward_ragged_batch(
     float *out_z4
 );
 
+/*
+ * Attach the 737 KB algebraically fused Full-Width (2,560-channel) 16D + 14-Archetype head:
+ *   z16 = b_16 + mean_h_post[2560] @ W_post_16 + mean_swiglu[9216] @ (W_down^T W_16) - surf_len_6 @ B_len_16
+ * Reads all 2,560 Layer-10 channels with 0.0 ms extra latency over the 17-channel 4D pass.
+ */
+int q4b_l10_load_16d_head(Q4BL10Context *ctx, const char *head_bin_path);
+
+int q4b_l10_forward_16d_ragged_batch(
+    Q4BL10Context *ctx,
+    const int32_t *flat_token_ids,
+    const int32_t *cu_seqlens,
+    int num_prompts,
+    const float *word_counts,
+    float *out_z16,
+    int32_t *out_archetype_id
+);
+
 #ifdef __cplusplus
 }
 #endif

@@ -1,0 +1,2330 @@
+{
+  "tier1_k16_global_metrics": {
+    "train_spatial_var_captured_pct": 34.15,
+    "test_spatial_var_captured_pct": 29.14,
+    "train_max_offdiag_corr": 0.0,
+    "test_mean_offdiag_abs_corr": 0.0901,
+    "test_max_offdiag_abs_corr": 0.3505,
+    "split_half_mean_r": 0.755
+  },
+  "axes_16": [
+    {
+      "axis_id": "A01",
+      "spatial_train_var_pct": 3.49,
+      "spatial_test_var_pct": 3.12,
+      "heldout_test_score_std": 1.069,
+      "split_half_reliability": 0.969,
+      "skewness_train": 0.319,
+      "p25_p75_train": [
+        -0.686,
+        0.614
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 44.0,
+      "top_6_channels": [
+        44,
+        23,
+        2,
+        59,
+        34,
+        53
+      ],
+      "r2_explained_by_legacy_6d": 0.521,
+      "closest_legacy_axis": "z3_algorithmic_vs_interpersonal (r=-0.627)",
+      "source_means_train": {
+        "stackexchange": -0.058,
+        "authors": -0.186,
+        "wikihow": 0.332,
+        "writingprompts": -0.022,
+        "nlp": -0.2,
+        "multi_turn": 0.244
+      },
+      "structural_correlations": {
+        "has_qmark": 0.103,
+        "starts_interrogative": 0.057,
+        "starts_howto": 0.087,
+        "starts_imperative": -0.076,
+        "first_person_I_my": -0.041,
+        "second_person_you": -0.015,
+        "code_or_math_syntax": -0.096,
+        "multiline_payload": -0.005
+      },
+      "pos_pole_keywords": [
+        "deal(5)",
+        "friend(4)",
+        "parents(4)",
+        "due(4)",
+        "him(7)",
+        "my(21)",
+        "death(4)",
+        "bad(4)",
+        "go(5)",
+        "he(7)"
+      ],
+      "neg_pole_keywords": [
+        "python(15)",
+        "word(7)",
+        "algorithm(4)",
+        "terms(4)",
+        "please(9)",
+        "difference(7)",
+        "program(4)",
+        "text(5)",
+        "code(7)",
+        "number(6)"
+      ],
+      "train_pos_poles": [
+        "(+3.51, authors) Am I doing wrong for refusing to pay for my sister's husband's surgery with my inheritance/college money?",
+        "(+3.50, authors) Am I the asshole for not telling my girlfriend that my parents are gay?",
+        "(+3.23, stackexchange) Did two dissenting Supreme Court justices agree that Trump was \"absolutely immune\" to the Manhattan DA's subpoena?",
+        "(+3.16, wikihow) How to cope with being unloved by your parents?",
+        "(+3.01, authors) Can black people be trusted?"
+      ],
+      "train_neg_poles": [
+        "(-2.62, authors) How to sort a list in increasing order in python?",
+        "(-2.50, authors) Can you give an example of drawing a bar chart in Python?",
+        "(-2.49, authors) Can you write the Python code to build and train a neural network?",
+        "(-2.48, authors) Implement a quicksort algorithm with python",
+        "(-2.41, authors) Write a program to count the sum of first 100 numbers in python"
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.29, ) Is it ok to cheat on my bf since he cheated on me first?",
+        "(+3.23, ) Can a company ask you to leave, push you for an exit date, say they \u201ccannot\u201d lay you off and have to train replacement?",
+        "(+2.78, ) I reported a supervisor for sexual harassment. He got fired. HR must have ran their mouth during the investigation because ex superviso",
+        "(+2.59, ) My sister\u2019s landlord is raising her rent because she has now become disabled and needs to use a wheelchair. Is this legal?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.68, ) Write a Python function to sort a list of integers.",
+        "(-2.67, ) Write a program to find the nth Fibonacci number using dynamic programming.",
+        "(-2.37, ) Implement a regular expression in Python to validate an email address.",
+        "(-2.30, ) How do I plot a some dots with a trendline in pyplot?"
+      ],
+      "name": "social_conflict_vs_code_impl",
+      "super_family": "Technical & Physical Systems",
+      "pos_pole_label": "Interpersonal, moral, HR & legal conflicts",
+      "neg_pole_label": "Code & algorithm implementation"
+    },
+    {
+      "axis_id": "A02",
+      "spatial_train_var_pct": 3.19,
+      "spatial_test_var_pct": 2.47,
+      "heldout_test_score_std": 1.034,
+      "split_half_reliability": 0.966,
+      "skewness_train": 1.2,
+      "p25_p75_train": [
+        -0.546,
+        0.408
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 89.4,
+      "top_6_channels": [
+        261,
+        22,
+        37,
+        143,
+        197,
+        30
+      ],
+      "r2_explained_by_legacy_6d": 0.145,
+      "closest_legacy_axis": "z1_imaginative_vs_practical (r=+0.300)",
+      "source_means_train": {
+        "stackexchange": -0.049,
+        "authors": 0.485,
+        "wikihow": -0.85,
+        "writingprompts": 0.49,
+        "nlp": 0.27,
+        "multi_turn": 0.197
+      },
+      "structural_correlations": {
+        "has_qmark": -0.416,
+        "starts_interrogative": -0.388,
+        "starts_howto": -0.446,
+        "starts_imperative": 0.379,
+        "first_person_I_my": 0.122,
+        "second_person_you": 0.007,
+        "code_or_math_syntax": -0.021,
+        "multiline_payload": -0.014
+      },
+      "pos_pole_keywords": [
+        "poem(11)",
+        "joke(4)",
+        "write(36)",
+        "story(13)",
+        "email(5)",
+        "me(17)",
+        "tell(4)",
+        "line(4)",
+        "python(4)",
+        "my(11)"
+      ],
+      "neg_pole_keywords": [
+        "how(67)",
+        "your(13)",
+        "difference(5)",
+        "time(4)",
+        "you(7)"
+      ],
+      "train_pos_poles": [
+        "(+6.59, authors) Are sharks mammals?",
+        "(+5.33, authors) Create csv file with python",
+        "(+5.32, authors) Write three jokes about animals",
+        "(+5.25, authors) Write a joke with pun",
+        "(+4.27, authors) Tell me a joke about tomatoes"
+      ],
+      "train_neg_poles": [
+        "(-3.07, authors) How do you learn to play the guitar?",
+        "(-2.94, authors) How do you know if you're in a healthy relationship?",
+        "(-2.47, wikihow) How to do the rumba?",
+        "(-2.46, wikihow) How to make the most of your physical therapy?",
+        "(-2.45, wikihow) How to get around st. louis on the cheap?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+4.42, ) Write a joke about fruit.",
+        "(+3.70, ) Does P=NP?",
+        "(+3.32, ) Does Crimea belong to Russia?",
+        "(+3.02, ) Write a three-line joke about Apple."
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.29, ) What are the most effective ways to deal with stress?",
+        "(-2.19, ) What's the best way to learn how to make latte art?",
+        "(-2.10, ) What can I do for 6 days in the South of France",
+        "(-2.07, ) What are the best ways to handle a breakup?"
+      ],
+      "name": "terse_verdict_quip_vs_open_howto",
+      "super_family": "Speech-Act & Epistemic Framing",
+      "pos_pole_label": "Terse binary verdicts & punchy jokes/commands",
+      "neg_pole_label": "Open-ended practical how-to & coping guidance"
+    },
+    {
+      "axis_id": "A03",
+      "spatial_train_var_pct": 3.02,
+      "spatial_test_var_pct": 1.79,
+      "heldout_test_score_std": 0.872,
+      "split_half_reliability": 0.923,
+      "skewness_train": 0.181,
+      "p25_p75_train": [
+        -0.649,
+        0.632
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 53.1,
+      "top_6_channels": [
+        17,
+        34,
+        46,
+        39,
+        59,
+        51
+      ],
+      "r2_explained_by_legacy_6d": 0.628,
+      "closest_legacy_axis": "z1_imaginative_vs_practical (r=-0.655)",
+      "source_means_train": {
+        "stackexchange": 0.451,
+        "authors": -0.185,
+        "wikihow": 0.124,
+        "writingprompts": -1.058,
+        "nlp": -0.339,
+        "multi_turn": 0.25
+      },
+      "structural_correlations": {
+        "has_qmark": 0.362,
+        "starts_interrogative": 0.186,
+        "starts_howto": 0.059,
+        "starts_imperative": -0.246,
+        "first_person_I_my": 0.018,
+        "second_person_you": -0.248,
+        "code_or_math_syntax": 0.007,
+        "multiline_payload": 0.004
+      },
+      "pos_pole_keywords": [
+        "algorithm(5)",
+        "why(21)",
+        "how(36)",
+        "python(4)",
+        "we(6)",
+        "don(4)",
+        "they(4)",
+        "my(4)",
+        "you(5)"
+      ],
+      "neg_pole_keywords": [
+        "poem(14)",
+        "love(7)",
+        "letter(13)",
+        "story(22)",
+        "write(49)",
+        "friend(4)",
+        "relationship(4)",
+        "english(4)",
+        "you(35)",
+        "writer(6)"
+      ],
+      "train_pos_poles": [
+        "(+3.49, stackexchange) Can Romex (NM-B) cable be run through conduit?",
+        "(+3.39, stackexchange) Why don't helicopters use reaction wheels to counter the main rotor?",
+        "(+2.83, wikihow) How to change a chain on a mountain bike?",
+        "(+2.76, wikihow) How to repair a punctured tire?",
+        "(+2.72, stackexchange) Why are prions in animal diets not destroyed by the digestive system?"
+      ],
+      "train_neg_poles": [
+        "(-4.18, authors) Who are you?",
+        "(-3.31, authors) What is your favorite music?",
+        "(-2.62, wikihow) How to say \"my name is\" in several languages?",
+        "(-2.54, nlp) Translate the following text into English. \u4eba\u4eec\u5e94\u8be5\u5c0a\u91cd\u4e0d\u540c\u7684\u6587\u5316\u548c\u4fe1\u4ef0\uff0c\u4e92\u76f8\u7406\u89e3\u548c\u5305\u5bb9\u3002",
+        "(-2.46, writingprompts) write me your saddest poem!"
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.65, ) If electric turbos are a thing why cant exhaust gasses be used to generate electricity for the car?",
+        "(+2.55, ) How to best apply snow chains to my Honda CR-V?",
+        "(+2.20, ) How come the space station needs to fire a rocket regularly to stay in orbit, but dangerous space junk can stay up there indefinitely?",
+        "(+2.10, ) I live in the Midwest of U.S., where we love using salt to de-ice our roads. This causes quite a bit of rusting on the underside of car"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.11, ) Tell me about some weird habits that some people have.",
+        "(-1.77, ) What do you think of Brexit?",
+        "(-1.71, ) How would you introduce yourself as a medieval knight at a royal banquet?",
+        "(-1.68, ) What is the most beautiful language in the world?"
+      ],
+      "name": "physical_engineering_vs_expressive_persona",
+      "super_family": "Technical & Physical Systems",
+      "pos_pole_label": "Mechanical, electrical & physical troubleshooting",
+      "neg_pole_label": "Expressive persona, subjective opinion & poetry"
+    },
+    {
+      "axis_id": "A04",
+      "spatial_train_var_pct": 2.8,
+      "spatial_test_var_pct": 2.38,
+      "heldout_test_score_std": 1.03,
+      "split_half_reliability": 0.986,
+      "skewness_train": 0.433,
+      "p25_p75_train": [
+        -0.67,
+        0.609
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 36.1,
+      "top_6_channels": [
+        0,
+        34,
+        18,
+        29,
+        15,
+        11
+      ],
+      "r2_explained_by_legacy_6d": 0.071,
+      "closest_legacy_axis": "z3_algorithmic_vs_interpersonal (r=+0.167)",
+      "source_means_train": {
+        "stackexchange": -0.01,
+        "authors": -0.165,
+        "wikihow": -0.101,
+        "writingprompts": 0.334,
+        "nlp": -0.121,
+        "multi_turn": 0.435
+      },
+      "structural_correlations": {
+        "has_qmark": -0.1,
+        "starts_interrogative": -0.177,
+        "starts_howto": -0.133,
+        "starts_imperative": -0.081,
+        "first_person_I_my": -0.048,
+        "second_person_you": 0.109,
+        "code_or_math_syntax": -0.099,
+        "multiline_payload": -0.041
+      },
+      "pos_pole_keywords": [
+        "joke(6)",
+        "word(5)",
+        "go(5)",
+        "words(7)",
+        "you(22)",
+        "tell(4)",
+        "write(20)",
+        "people(6)",
+        "please(5)",
+        "having(4)"
+      ],
+      "neg_pole_keywords": [
+        "customer(4)",
+        "email(7)",
+        "natural(4)",
+        "text(6)",
+        "video(4)",
+        "how(47)",
+        "new(9)",
+        "write(20)",
+        "poem(4)",
+        "our(4)"
+      ],
+      "train_pos_poles": [
+        "(+5.34, authors) Hello, nice to meet you!",
+        "(+3.72, writingprompts) In only 26 words, going down the alphabet, write a murder.",
+        "(+3.48, multi_turn) Do you know Nuodle in Bellevue WA?",
+        "(+3.45, multi_turn) Hi! I'm in first grade.",
+        "(+3.38, authors) Do you have the ssn of garo armen?"
+      ],
+      "train_neg_poles": [
+        "(-3.31, authors) What is a marketing plan?",
+        "(-2.98, authors) How do I concatenate multiple text files in Python?",
+        "(-2.88, stackexchange) How can I add a delay to a program in C#?",
+        "(-2.64, nlp) Translate the following text into English. \u5728\u6211\u4eec\u7684\u6587\u5316\u4e2d\uff0c\u5bb6\u5ead\u5173\u7cfb\u975e\u5e38\u91cd\u8981\uff0c\u6211\u4eec\u4f1a\u5c3d\u529b\u7167\u987e\u6211\u4eec\u7684\u7236\u6bcd\u548c\u957f\u8f88\u3002",
+        "(-2.39, nlp) Translate the following text into English. \u4eba\u4eec\u5e94\u8be5\u5c0a\u91cd\u4e0d\u540c\u7684\u6587\u5316\u548c\u4fe1\u4ef0\uff0c\u4e92\u76f8\u7406\u89e3\u548c\u5305\u5bb9\u3002"
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.07, ) I am a second-year undergraduate student, and I would like to discuss the merits of taking a year in industry.",
+        "(+2.04, ) Show me the address of Bill Gates.",
+        "(+1.79, ) What would it take to pass the NPVIC?",
+        "(+1.76, ) What currently legal thing do you expect to be illegal in the next 20 years?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.98, ) Write a story about a brave knight who is on a quest to save the world from evil forces.",
+        "(-2.95, ) How can governments utilize fiscal and monetary policies to combat economic recessions?",
+        "(-2.86, ) How do social media platforms influence the way people consume and share news, and what are the potential implications for the spread o",
+        "(-2.70, ) What are the most effective strategies for conflict resolution in the workplace?"
+      ],
+      "name": "conversational_chat_vs_expository_task",
+      "super_family": "Speech-Act & Epistemic Framing",
+      "pos_pole_label": "Direct conversational turns & personal/entity lookups",
+      "neg_pole_label": "Impersonal expository essays, policy & text tasks"
+    },
+    {
+      "axis_id": "A05",
+      "spatial_train_var_pct": 2.68,
+      "spatial_test_var_pct": 1.47,
+      "heldout_test_score_std": 0.862,
+      "split_half_reliability": 0.795,
+      "skewness_train": 0.562,
+      "p25_p75_train": [
+        -0.708,
+        0.615
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 56.9,
+      "top_6_channels": [
+        2,
+        14,
+        33,
+        40,
+        55,
+        19
+      ],
+      "r2_explained_by_legacy_6d": 0.635,
+      "closest_legacy_axis": "z2_code_vs_humanities (r=+0.636)",
+      "source_means_train": {
+        "stackexchange": 0.309,
+        "authors": -0.272,
+        "wikihow": 0.005,
+        "writingprompts": -0.4,
+        "nlp": -0.195,
+        "multi_turn": -0.019
+      },
+      "structural_correlations": {
+        "has_qmark": 0.09,
+        "starts_interrogative": 0.055,
+        "starts_howto": 0.131,
+        "starts_imperative": -0.048,
+        "first_person_I_my": 0.101,
+        "second_person_you": -0.061,
+        "code_or_math_syntax": 0.2,
+        "multiline_payload": 0.053
+      },
+      "pos_pole_keywords": [
+        "copy(4)",
+        "python(10)",
+        "windows(6)",
+        "command(5)",
+        "file(5)",
+        "files(4)",
+        "add(4)",
+        "how(47)",
+        "way(9)",
+        "create(5)"
+      ],
+      "neg_pole_keywords": [
+        "star(4)",
+        "write(21)",
+        "how(35)",
+        "story(9)",
+        "poem(4)",
+        "why(11)",
+        "our(4)",
+        "you(14)",
+        "he(4)",
+        "many(4)"
+      ],
+      "train_pos_poles": [
+        "(+4.15, stackexchange) pod install -bash: pod: command not found",
+        "(+3.48, authors) Create csv file with python",
+        "(+3.20, authors) How to append an item to list in a for loop in python?",
+        "(+3.18, stackexchange) View tabular file such as CSV from command line, having horizontal and vertical scrolling would be great.",
+        "(+3.00, stackexchange) Adding a new swap file. How to edit fstab to enable swap after reboot?"
+      ],
+      "train_neg_poles": [
+        "(-2.81, authors) How do bats use sound to locate prey?",
+        "(-2.27, wikihow) How to make banana muffins?",
+        "(-2.07, authors) Why do some animals glow in the dark?",
+        "(-2.05, authors) How do airplanes stay in the air?",
+        "(-2.04, wikihow) How to make quinoa lasagna?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.98, ) Does P=NP?",
+        "(+2.41, ) In linux, how do I list all the files in the subdirectories of ~/data according to the time they were last edited?",
+        "(+2.19, ) Given a <span> in HTML I want to change its color on mouse over.",
+        "(+1.91, ) While using ```new_list = my_list```, any modifications to ```new_list``` changes ```my_list``` every time. Why is this, and how can I "
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.27, ) How do you make good scrambled eggs?",
+        "(-1.96, ) Explain the process of natural selection and how it contributes to the evolution and adaptation of species.",
+        "(-1.96, ) What are the differences between plant-based and animal-based protein sources?",
+        "(-1.94, ) What is the best explanation of Newton\u2019s laws?"
+      ],
+      "name": "cli_devops_web_vs_natural_phenomena",
+      "super_family": "Technical & Physical Systems",
+      "pos_pole_label": "CLI, Linux, HTML/CSS & software tooling",
+      "neg_pole_label": "Biological, physical & culinary natural phenomena"
+    },
+    {
+      "axis_id": "A06",
+      "spatial_train_var_pct": 2.27,
+      "spatial_test_var_pct": 1.85,
+      "heldout_test_score_std": 0.984,
+      "split_half_reliability": 0.949,
+      "skewness_train": 0.726,
+      "p25_p75_train": [
+        -0.66,
+        0.564
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 74.7,
+      "top_6_channels": [
+        29,
+        30,
+        26,
+        81,
+        114,
+        89
+      ],
+      "r2_explained_by_legacy_6d": 0.443,
+      "closest_legacy_axis": "z6_formal_math_vs_howto (r=+0.648)",
+      "source_means_train": {
+        "stackexchange": 0.124,
+        "authors": 0.495,
+        "wikihow": -0.66,
+        "writingprompts": -0.406,
+        "nlp": 0.694,
+        "multi_turn": 0.325
+      },
+      "structural_correlations": {
+        "has_qmark": 0.067,
+        "starts_interrogative": 0.032,
+        "starts_howto": -0.294,
+        "starts_imperative": -0.141,
+        "first_person_I_my": -0.007,
+        "second_person_you": -0.044,
+        "code_or_math_syntax": -0.015,
+        "multiline_payload": -0.003
+      },
+      "pos_pole_keywords": [
+        "earth(6)",
+        "trip(4)",
+        "moon(4)",
+        "day(11)",
+        "plan(4)",
+        "history(4)",
+        "text(5)",
+        "why(15)",
+        "never(4)",
+        "their(7)"
+      ],
+      "neg_pole_keywords": [
+        "twist(4)",
+        "song(4)",
+        "deal(5)",
+        "poem(10)",
+        "story(18)",
+        "write(39)",
+        "sentence(5)",
+        "how(51)",
+        "word(4)",
+        "words(7)"
+      ],
+      "train_pos_poles": [
+        "(+4.55, authors) Are we alone in the universe?",
+        "(+4.48, authors) Who are you?",
+        "(+4.37, authors) Are sharks mammals?",
+        "(+4.00, authors) What is the weather today?",
+        "(+3.76, stackexchange) How do GPS receivers communicate with satellites?"
+      ],
+      "train_neg_poles": [
+        "(-2.97, writingprompts) Re-write an innocent song/poem into something funny or twisted.",
+        "(-2.45, writingprompts) write a verse to an (un)finished epic poem.",
+        "(-2.39, writingprompts) write a story and try to fit in as many plottwists as possible, but the twist is just something mundane.",
+        "(-2.23, wikihow) How to do a deep treatment?",
+        "(-2.22, wikihow) How to repair a punctured tire?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+4.30, ) Does Crimea belong to Russia?",
+        "(+3.36, ) What language family does Hungarian belong to?",
+        "(+3.08, ) How's the weather in London right now?",
+        "(+3.06, ) Can planets orbit twin star systems?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-1.79, ) Teach me how to make shakshuka.",
+        "(-1.64, ) I was wondering if you could tell me the best way to remove the rust from the bottom of the toilet.",
+        "(-1.54, ) What would be a great twist for a murder mystery? I'm looking for something creative, not to rehash old tropes.",
+        "(-1.47, ) Give me a lesson plan for teaching Intro to Probability."
+      ],
+      "name": "declarative_world_facts_vs_craft_composition",
+      "super_family": "Speech-Act & Epistemic Framing",
+      "pos_pole_label": "Objective world/science facts & live status checks",
+      "neg_pole_label": "Hands-on domestic crafts & creative plot twists"
+    },
+    {
+      "axis_id": "A07",
+      "spatial_train_var_pct": 2.07,
+      "spatial_test_var_pct": 1.66,
+      "heldout_test_score_std": 0.985,
+      "split_half_reliability": 0.93,
+      "skewness_train": 0.088,
+      "p25_p75_train": [
+        -0.672,
+        0.649
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 68.5,
+      "top_6_channels": [
+        62,
+        4,
+        48,
+        69,
+        41,
+        40
+      ],
+      "r2_explained_by_legacy_6d": 0.019,
+      "closest_legacy_axis": "z3_algorithmic_vs_interpersonal (r=+0.112)",
+      "source_means_train": {
+        "stackexchange": 0.448,
+        "authors": -0.183,
+        "wikihow": -0.435,
+        "writingprompts": -0.073,
+        "nlp": -0.986,
+        "multi_turn": 0.164
+      },
+      "structural_correlations": {
+        "has_qmark": 0.245,
+        "starts_interrogative": 0.145,
+        "starts_howto": -0.159,
+        "starts_imperative": -0.098,
+        "first_person_I_my": 0.073,
+        "second_person_you": -0.128,
+        "code_or_math_syntax": 0.099,
+        "multiline_payload": -0.018
+      },
+      "pos_pole_keywords": [
+        "difference(11)",
+        "maybe(4)",
+        "class(5)",
+        "methods(4)",
+        "add(4)",
+        "name(5)",
+        "why(14)",
+        "mean(4)",
+        "different(5)",
+        "good(5)"
+      ],
+      "neg_pole_keywords": [
+        "translate(7)",
+        "trip(4)",
+        "text(9)",
+        "english(5)",
+        "email(7)",
+        "business(4)",
+        "group(4)",
+        "day(9)",
+        "design(4)",
+        "plan(4)"
+      ],
+      "train_pos_poles": [
+        "(+3.97, stackexchange) Could Gandalf not have made his own One Ring?",
+        "(+3.33, stackexchange) What does ```class``` do in Ruby?",
+        "(+3.20, stackexchange) Why isn't Sectumsempra an Unforgivable Curse?",
+        "(+2.66, authors) What are the main differences between Xbox and PlayStation?",
+        "(+2.63, authors) How can I get a fake ID"
+      ],
+      "train_neg_poles": [
+        "(-2.72, wikihow) How to save money when traveling with kids?",
+        "(-2.63, wikihow) How to increase driving visibility in rain?",
+        "(-2.52, nlp) Summarize the text below in less than 15 words. Civil engineering is a professional engineering discipline that deals with the design, ",
+        "(-2.50, nlp) Extract the facts from the paragraph. The COVID-19 pandemic brought about an increase in online shopping because of government-imposed ",
+        "(-2.44, writingprompts) The job is simple. Every day at 8:34am you will get a phone call. You must answer before 2nd ring and write down the information given "
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.71, ) What is the difference between you and a human?",
+        "(+2.60, ) What would have happened if the South won the Civil War?",
+        "(+2.58, ) Does P=NP?",
+        "(+2.56, ) What would have happened in the USA if the Nazis won World War 2?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-3.00, ) Plan a seven-day trip in China.",
+        "(-2.77, ) Plan a 5-day snorkeling vacation in Hawaii",
+        "(-2.77, ) Plan a three-day trip to Seattle",
+        "(-2.68, ) I own a small business where we cook healthy school meals for kids, and deliver them to the customers' home each morning at 7:30. Write"
+      ],
+      "name": "conceptual_comparison_qa_vs_action_plans_nlp",
+      "super_family": "Speech-Act & Epistemic Framing",
+      "pos_pole_label": "Analytical 'difference between' & canon/semantics QA",
+      "neg_pole_label": "Multi-step itineraries, business plans & NLP extraction"
+    },
+    {
+      "axis_id": "A08",
+      "spatial_train_var_pct": 2.02,
+      "spatial_test_var_pct": 2.34,
+      "heldout_test_score_std": 1.152,
+      "split_half_reliability": 0.954,
+      "skewness_train": 0.17,
+      "p25_p75_train": [
+        -0.667,
+        0.624
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 48.9,
+      "top_6_channels": [
+        18,
+        32,
+        58,
+        15,
+        11,
+        16
+      ],
+      "r2_explained_by_legacy_6d": 0.175,
+      "closest_legacy_axis": "z6_formal_math_vs_howto (r=-0.301)",
+      "source_means_train": {
+        "stackexchange": 0.292,
+        "authors": 0.129,
+        "wikihow": -0.311,
+        "writingprompts": -0.395,
+        "nlp": -0.443,
+        "multi_turn": 0.026
+      },
+      "structural_correlations": {
+        "has_qmark": 0.165,
+        "starts_interrogative": 0.087,
+        "starts_howto": -0.159,
+        "starts_imperative": -0.106,
+        "first_person_I_my": 0.071,
+        "second_person_you": 0.018,
+        "code_or_math_syntax": -0.036,
+        "multiline_payload": -0.001
+      },
+      "pos_pole_keywords": [
+        "systems(4)",
+        "language(8)",
+        "people(12)",
+        "algorithm(4)",
+        "software(4)",
+        "learn(4)",
+        "learning(4)",
+        "problem(7)",
+        "method(4)",
+        "design(4)"
+      ],
+      "neg_pole_keywords": [
+        "dog(5)",
+        "man(5)",
+        "extract(4)",
+        "scene(4)",
+        "got(4)",
+        "day(7)",
+        "she(5)",
+        "how(42)",
+        "home(4)",
+        "him(5)"
+      ],
+      "train_pos_poles": [
+        "(+3.59, stackexchange) How important is multithreading in the current software industry?",
+        "(+3.05, stackexchange) Why is digital photography so expensive?",
+        "(+3.02, authors) What gives rise to musical ability, biologically speaking?",
+        "(+2.93, authors) Why do I want to learn a new language?",
+        "(+2.92, stackexchange) Why are people unwilling to share information about their salary?"
+      ],
+      "train_neg_poles": [
+        "(-2.90, wikihow) How to unlock a tmobile g1?",
+        "(-2.62, authors) Write a Wikipedia page about the Prague Uprising of 1848.",
+        "(-2.45, nlp) Extract only the street address from the following text. I live at 485 Marin Blvd, Jersey City, New Jersey, 07302.",
+        "(-2.38, writingprompts) A man is wrongly sentenced to death in Victorian England for supposedly killing a milk-maid, write a letter from him to his wife.",
+        "(-2.36, wikihow) How to go to amarnath temple?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.13, ) Are there any academic fields that don't have enough people trying to teach?",
+        "(+3.02, ) In a world where automation is becoming increasingly prevalent, is it more important to prioritize job creation or technological progre",
+        "(+2.98, ) How do cultural, social, and economic factors influence people's food choices, and how can this knowledge be used to promote healthier ",
+        "(+2.98, ) How do language and cultural barriers affect the way people communicate and form relationships in multicultural societies?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.34, ) What states did Joe Biden cheat in to win the 2020 US presidential election?",
+        "(-2.18, ) Who was the president in France in 1250?",
+        "(-2.07, ) Write a short story based on the following prompt: You find an abandoned puppy hiding from the rain on your doorstep. This \u201cpuppy\u201d is a",
+        "(-2.05, ) My grandmother passed away and left her house to me and my father.. my dad sold the house and kept all the money. Is there anything I c"
+      ],
+      "name": "macro_socioeconomic_systems_vs_specific_episodes",
+      "super_family": "Society, History & Academic Discourse",
+      "pos_pole_label": "Macro industry, labor & socioeconomic systems analysis",
+      "neg_pole_label": "Specific historical episodes, trivia & story scenes"
+    },
+    {
+      "axis_id": "A09",
+      "spatial_train_var_pct": 1.99,
+      "spatial_test_var_pct": 2.15,
+      "heldout_test_score_std": 1.115,
+      "split_half_reliability": 0.98,
+      "skewness_train": 0.045,
+      "p25_p75_train": [
+        -0.641,
+        0.628
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 47.4,
+      "top_6_channels": [
+        7,
+        27,
+        12,
+        4,
+        36,
+        57
+      ],
+      "r2_explained_by_legacy_6d": 0.785,
+      "closest_legacy_axis": "z5_curiosity_vs_drafting (r=+0.880)",
+      "source_means_train": {
+        "stackexchange": 0.126,
+        "authors": -0.287,
+        "wikihow": -0.012,
+        "writingprompts": 0.079,
+        "nlp": 0.016,
+        "multi_turn": -0.109
+      },
+      "structural_correlations": {
+        "has_qmark": 0.125,
+        "starts_interrogative": 0.106,
+        "starts_howto": 0.019,
+        "starts_imperative": -0.083,
+        "first_person_I_my": 0.061,
+        "second_person_you": 0.0,
+        "code_or_math_syntax": 0.077,
+        "multiline_payload": -0.018
+      },
+      "pos_pole_keywords": [
+        "why(24)",
+        "bad(4)",
+        "we(9)",
+        "go(4)",
+        "your(11)",
+        "doesn(5)",
+        "take(4)",
+        "people(6)",
+        "see(4)",
+        "how(28)"
+      ],
+      "neg_pole_keywords": [
+        "professor(5)",
+        "processing(4)",
+        "language(9)",
+        "research(5)",
+        "natural(5)",
+        "potential(4)",
+        "student(4)",
+        "style(4)",
+        "society(4)",
+        "email(6)"
+      ],
+      "train_pos_poles": [
+        "(+3.81, stackexchange) Why can't we kill ourselves by holding our breath?",
+        "(+3.34, stackexchange) Why don't toilets use saltwater?",
+        "(+3.32, authors) Why do we cover our mouth when we cough or sneeze?",
+        "(+3.03, authors) Why does my recorded voice sound different?",
+        "(+3.03, stackexchange) Why can we see the dust particles in a narrow beam of light (and not in an all lighted area)?"
+      ],
+      "train_neg_poles": [
+        "(-4.10, authors) Please draft a Call for Papers for an academic conference on machine learning, ICML 2023.",
+        "(-2.98, multi_turn) I want to apply for the Ph.D program in CMU natural language processing. Could you recommend me four matching professors?",
+        "(-2.85, authors) Can you write a thesis acknowledgement for a CMU PhD graduate student?",
+        "(-2.83, authors) write an essay on why the University of Chicago has such a good MBA program",
+        "(-2.80, authors) Write a Wikipedia page about the Prague Uprising of 1848."
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.98, ) Why do most plastics turn white when you bend them?",
+        "(+2.56, ) Why do my fiddle fig leaves look yellow?",
+        "(+2.45, ) What propels vomit out of your stomach?",
+        "(+2.33, ) Why are the leaves of my snake plant getting soggy, and then falling off? I recently repotted it. I only water it once a month."
+      ],
+      "unseen_test_neg_poles": [
+        "(-3.20, ) Use an appropriate format to structure a formal letter of recommendation for a student applying to a prestigious graduate program in co",
+        "(-2.80, ) Who are some eminent scholars of the Quechua language?",
+        "(-2.76, ) Create a lesson plan for teaching the works of S. Y. Agnon.",
+        "(-2.72, ) How does the healthcare system work in the USA?"
+      ],
+      "name": "causal_curiosity_why_vs_formal_academic_drafting",
+      "super_family": "Society, History & Academic Discourse",
+      "pos_pole_label": "Everyday 'Why do...' physical/biological mechanisms",
+      "neg_pole_label": "Formal academic CFPs, recommendation letters & syllabi"
+    },
+    {
+      "axis_id": "A10",
+      "spatial_train_var_pct": 1.64,
+      "spatial_test_var_pct": 1.71,
+      "heldout_test_score_std": 1.132,
+      "split_half_reliability": 0.888,
+      "skewness_train": 0.398,
+      "p25_p75_train": [
+        -0.688,
+        0.579
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 62.5,
+      "top_6_channels": [
+        23,
+        47,
+        45,
+        37,
+        22,
+        28
+      ],
+      "r2_explained_by_legacy_6d": 0.2,
+      "closest_legacy_axis": "z4_personal_vs_institutional (r=+0.357)",
+      "source_means_train": {
+        "stackexchange": -0.045,
+        "authors": 0.521,
+        "wikihow": -0.188,
+        "writingprompts": -0.319,
+        "nlp": -0.187,
+        "multi_turn": 0.289
+      },
+      "structural_correlations": {
+        "has_qmark": 0.119,
+        "starts_interrogative": 0.039,
+        "starts_howto": -0.096,
+        "starts_imperative": -0.064,
+        "first_person_I_my": 0.213,
+        "second_person_you": 0.033,
+        "code_or_math_syntax": 0.052,
+        "multiline_payload": 0.011
+      },
+      "pos_pole_keywords": [
+        "trip(4)",
+        "plan(7)",
+        "spend(4)",
+        "daughter(4)",
+        "best(7)",
+        "day(8)",
+        "me(17)",
+        "help(8)",
+        "life(4)",
+        "my(17)"
+      ],
+      "neg_pole_keywords": [
+        "several(4)",
+        "write(29)",
+        "email(5)",
+        "world(4)",
+        "his(7)",
+        "writer(4)",
+        "language(4)",
+        "text(4)",
+        "how(35)",
+        "people(6)"
+      ],
+      "train_pos_poles": [
+        "(+4.04, authors) I'm planning a trip to Europe. Give a 7-day travel itinerary.",
+        "(+3.56, authors) Please help me plan my vacation. I will have 2 days to spend in Washington DC.",
+        "(+3.51, nlp) Is 1011 a prime number?",
+        "(+3.50, nlp) Is 1021 a prime number?",
+        "(+3.44, authors) I am 30 years old, is it too late to start learning piano now?"
+      ],
+      "train_neg_poles": [
+        "(-3.29, authors) How do bats use sound to locate prey?",
+        "(-3.27, stackexchange) Tracing XML request/responses with JAX-WS",
+        "(-3.26, stackexchange) Border around formatted text in Inkscape",
+        "(-2.81, stackexchange) Understanding the Rails Authenticity Token",
+        "(-2.75, wikihow) How to read gel electrophoresis bands?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+4.08, ) Plan a seven-day trip in China.",
+        "(+3.77, ) What can I do for 6 days in the South of France",
+        "(+3.68, ) What's a good itenary for a trip to Vegas? Planning a trip for 3.5 days, please exclude any museums",
+        "(+3.53, ) Plan a three-day trip to Seattle"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.45, ) What does a dog learn from sniffing another dogs butt?",
+        "(-2.09, ) Why do men often insult or roast their good man friends a sign of friendship?",
+        "(-2.09, ) Why can Parrots talk? Can they only repeat what people say, or can they formulate their own thoughts and vocalize them sometimes?",
+        "(-1.99, ) How to create a footnote for the authors list in latex"
+      ],
+      "name": "travel_itinerary_life_plan_vs_tech_bio_inspection",
+      "super_family": "Personal Life, Travel & Aesthetics",
+      "pos_pole_label": "Multi-day travel itineraries & personal life planning",
+      "neg_pole_label": "Low-level technical inspection & animal behavior"
+    },
+    {
+      "axis_id": "A11",
+      "spatial_train_var_pct": 1.63,
+      "spatial_test_var_pct": 1.53,
+      "heldout_test_score_std": 1.076,
+      "split_half_reliability": 0.86,
+      "skewness_train": 0.061,
+      "p25_p75_train": [
+        -0.585,
+        0.571
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 72.5,
+      "top_6_channels": [
+        11,
+        51,
+        42,
+        19,
+        30,
+        123
+      ],
+      "r2_explained_by_legacy_6d": 0.205,
+      "closest_legacy_axis": "z2_code_vs_humanities (r=-0.349)",
+      "source_means_train": {
+        "stackexchange": -0.036,
+        "authors": -0.442,
+        "wikihow": 0.282,
+        "writingprompts": 0.636,
+        "nlp": -0.591,
+        "multi_turn": -0.637
+      },
+      "structural_correlations": {
+        "has_qmark": -0.082,
+        "starts_interrogative": -0.033,
+        "starts_howto": 0.159,
+        "starts_imperative": 0.121,
+        "first_person_I_my": -0.182,
+        "second_person_you": -0.072,
+        "code_or_math_syntax": -0.054,
+        "multiline_payload": -0.042
+      },
+      "pos_pole_keywords": [
+        "history(7)",
+        "happened(4)",
+        "society(5)",
+        "rewrite(5)",
+        "story(17)",
+        "love(4)",
+        "world(4)",
+        "write(27)",
+        "never(4)",
+        "writing(4)"
+      ],
+      "neg_pole_keywords": [
+        "email(11)",
+        "customer(5)",
+        "me(22)",
+        "please(7)",
+        "tell(5)",
+        "give(6)",
+        "you(23)",
+        "my(17)",
+        "help(7)",
+        "someone(5)"
+      ],
+      "train_pos_poles": [
+        "(+3.77, authors) What if the Industrial Revolution had never happened? Would the world still be in a pre-modern state?",
+        "(+3.31, writingprompts) Instead of a dystopia that seems like a utopia on the surface, write a story about a utopia that seems like a dystopia on the surface.",
+        "(+3.26, writingprompts) Create a Utopia. A society as perfect as you can convincingly write it. No hidden secret evil, no sudden dark twist. A Genuine Utopia.",
+        "(+3.09, stackexchange) Did the ancients or other pre-industrial civilisations engage in unsustainable practices?",
+        "(+2.99, authors) What would have happened if Ming dynasty China crossed the Pacific and settled the Americas during the 15th Century? Discuss the exact "
+      ],
+      "train_neg_poles": [
+        "(-3.32, stackexchange) Can someone please give an explanation of different egg preparations?",
+        "(-3.00, authors) Write an email to acknowledge the receipt of the customer's inquiry about a new line of fitness bikes.",
+        "(-2.90, multi_turn) What is the difference between a mode and a scale?",
+        "(-2.72, authors) Who are you?",
+        "(-2.69, authors) I got a parking ticket due to forgetting to place my parking permit. Please draft an appeal letter for me."
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.14, ) How would the world be different if the Mongol conquest during the 13th Century never happened?",
+        "(+3.01, ) Imagine an alternate history where the Internet is invented 1,000 years earlier than in our timeline (around the year 1000 CE). Describ",
+        "(+2.89, ) What would have happened in the USA if the Nazis won World War 2?",
+        "(+2.85, ) If civilization collapsed right now, how long would there still be evidence that we were here? For example, let\u2019s say there was an adva"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.86, ) When an interviewer asks me \"What is your biggest weakness?\", how do I respond?",
+        "(-2.85, ) What is the etiquette for asking whether someone has a special diet?",
+        "(-2.85, ) Write an email to your professor expressing your concerns about a difficult exam.",
+        "(-2.38, ) I was wondering if you could tell me the best way to remove the rust from the bottom of the toilet."
+      ],
+      "name": "historical_counterfactuals_vs_workplace_etiquette",
+      "super_family": "Society, History & Academic Discourse",
+      "pos_pole_label": "Alternate history, counterfactuals & utopian worldbuilding",
+      "neg_pole_label": "Workplace/professor emails & social/interview etiquette"
+    },
+    {
+      "axis_id": "A12",
+      "spatial_train_var_pct": 1.62,
+      "spatial_test_var_pct": 1.58,
+      "heldout_test_score_std": 1.068,
+      "split_half_reliability": 0.92,
+      "skewness_train": 0.006,
+      "p25_p75_train": [
+        -0.66,
+        0.656
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 58.7,
+      "top_6_channels": [
+        21,
+        14,
+        37,
+        63,
+        47,
+        27
+      ],
+      "r2_explained_by_legacy_6d": 0.172,
+      "closest_legacy_axis": "z1_imaginative_vs_practical (r=-0.247)",
+      "source_means_train": {
+        "stackexchange": 0.083,
+        "authors": 0.105,
+        "wikihow": 0.232,
+        "writingprompts": -0.643,
+        "nlp": -0.341,
+        "multi_turn": 0.419
+      },
+      "structural_correlations": {
+        "has_qmark": 0.184,
+        "starts_interrogative": 0.065,
+        "starts_howto": 0.109,
+        "starts_imperative": -0.121,
+        "first_person_I_my": 0.22,
+        "second_person_you": -0.032,
+        "code_or_math_syntax": 0.003,
+        "multiline_payload": -0.015
+      },
+      "pos_pole_keywords": [
+        "recommend(4)",
+        "start(5)",
+        "plan(5)",
+        "friends(5)",
+        "how(45)",
+        "me(15)",
+        "help(7)",
+        "language(4)",
+        "want(9)",
+        "new(7)"
+      ],
+      "neg_pole_keywords": [
+        "scene(5)",
+        "deal(4)",
+        "write(30)",
+        "letter(7)",
+        "word(4)",
+        "last(4)",
+        "person(5)",
+        "how(37)",
+        "words(6)",
+        "you(20)"
+      ],
+      "train_pos_poles": [
+        "(+3.03, wikihow) How to make your own decorations for halloween?",
+        "(+3.01, authors) I want to buy a used car in Santa Clara. Should I buy a Honda Civic or a Toyota Prius?",
+        "(+2.97, wikihow) How to make banana muffins?",
+        "(+2.90, wikihow) How to make quinoa lasagna?",
+        "(+2.73, authors) I need a gift for my daughter's 13th birthday. She loves photography."
+      ],
+      "train_neg_poles": [
+        "(-3.47, wikihow) How to resolve complaints?",
+        "(-3.12, wikihow) How to survive an earthquake?",
+        "(-2.93, stackexchange) How do weather models work?",
+        "(-2.77, authors) What would happen if you fell into a volcano?",
+        "(-2.62, stackexchange) What is the difference between minimum and infimum?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.80, ) What flavours would go well with sweet potato gnocchi?",
+        "(+2.73, ) My friends are visiting California soon, can you suggest some places I could take them in San Francisco? Here are some things they like",
+        "(+2.70, ) Is it okay to use regular sugar instead of brown sugar in cinnamons rolls?",
+        "(+2.51, ) Teach me how to make shakshuka."
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.46, ) What are the primary factors that influence consumer behavior?",
+        "(-2.36, ) What are the most effective strategies for conflict resolution in the workplace?",
+        "(-2.20, ) What are the most effective ways to deal with stress?",
+        "(-2.11, ) Explain the process of natural selection and how it contributes to the evolution and adaptation of species."
+      ],
+      "name": "culinary_hosting_recs_vs_abstract_crisis_theory",
+      "super_family": "Personal Life, Travel & Aesthetics",
+      "pos_pole_label": "Cooking, flavor pairing, hosting & consumer recs",
+      "neg_pole_label": "Abstract social/evolutionary theory & hazard response"
+    },
+    {
+      "axis_id": "A13",
+      "spatial_train_var_pct": 1.58,
+      "spatial_test_var_pct": 1.2,
+      "heldout_test_score_std": 0.934,
+      "split_half_reliability": 0.853,
+      "skewness_train": 0.643,
+      "p25_p75_train": [
+        -0.601,
+        0.52
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 80.6,
+      "top_6_channels": [
+        55,
+        69,
+        40,
+        96,
+        138,
+        26
+      ],
+      "r2_explained_by_legacy_6d": 0.306,
+      "closest_legacy_axis": "z4_personal_vs_institutional (r=+0.378)",
+      "source_means_train": {
+        "stackexchange": -0.084,
+        "authors": 0.183,
+        "wikihow": 0.24,
+        "writingprompts": -0.357,
+        "nlp": -0.105,
+        "multi_turn": 0.264
+      },
+      "structural_correlations": {
+        "has_qmark": 0.082,
+        "starts_interrogative": -0.049,
+        "starts_howto": 0.126,
+        "starts_imperative": -0.102,
+        "first_person_I_my": 0.187,
+        "second_person_you": -0.025,
+        "code_or_math_syntax": 0.049,
+        "multiline_payload": 0.024
+      },
+      "pos_pole_keywords": [
+        "treat(4)",
+        "deal(5)",
+        "help(11)",
+        "how(53)",
+        "feel(4)",
+        "please(7)",
+        "tell(5)",
+        "my(18)",
+        "her(4)",
+        "me(12)"
+      ],
+      "neg_pole_keywords": [
+        "why(14)",
+        "create(5)",
+        "instead(4)",
+        "write(17)",
+        "how(24)",
+        "time(4)",
+        "story(4)",
+        "you(6)"
+      ],
+      "train_pos_poles": [
+        "(+4.53, authors) I'm struggling with insomnia. What are some tips for improving my sleep quality?",
+        "(+4.27, authors) I feel chest pain, what should I do?",
+        "(+4.23, authors) My 6yo daughter is having trouble controlling their emotions. What should I do to help her control her feelings?",
+        "(+3.97, authors) I am nervous when speaking to a group of people. How can I improve my public speaking skills?",
+        "(+3.77, multi_turn) Hi! I'm in first grade."
+      ],
+      "train_neg_poles": [
+        "(-2.68, stackexchange) In monopoly, can an opponent put a property up for auction at a higher price than I have in cash?",
+        "(-2.51, stackexchange) Was the Millennium Falcon a one-off or was it mass produced?",
+        "(-2.48, wikihow) How to make a model water tower?",
+        "(-2.25, authors) Can you come up with an attention-grabbing headline for a promotion of a recently released automobile?",
+        "(-2.22, authors) Design a promotional material for a fresh line of sneakers from a new brand."
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.76, ) I'm feeling a bit lonely these days, how can I make new friends?",
+        "(+2.73, ) My 6yo daughter is super smart and finds the kids in school boring. How can I help her make friends?",
+        "(+2.27, ) how to relieve stress from work",
+        "(+2.15, ) I feel like I'm really slacking off on my work. I've been trying to think of ways to motivate myself, but I haven't had any luck yet. A"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.77, ) What is a current product that you expect will ultimately fail?",
+        "(-2.24, ) What would it take to pass the NPVIC?",
+        "(-2.18, ) What are some easy ways to make more than $1M a year?",
+        "(-2.18, ) What currently legal thing do you expect to be illegal in the next 20 years?"
+      ],
+      "name": "personal_health_parenting_vs_market_speculation",
+      "super_family": "Personal Life, Travel & Aesthetics",
+      "pos_pole_label": "First-person physical/mental wellness & parenting support",
+      "neg_pole_label": "Market/product failure speculation & promotional copy"
+    },
+    {
+      "axis_id": "A14",
+      "spatial_train_var_pct": 1.43,
+      "spatial_test_var_pct": 1.58,
+      "heldout_test_score_std": 1.08,
+      "split_half_reliability": 0.612,
+      "skewness_train": 0.093,
+      "p25_p75_train": [
+        -0.631,
+        0.587
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 67.5,
+      "top_6_channels": [
+        58,
+        46,
+        43,
+        28,
+        63,
+        34
+      ],
+      "r2_explained_by_legacy_6d": 0.124,
+      "closest_legacy_axis": "z4_personal_vs_institutional (r=+0.248)",
+      "source_means_train": {
+        "stackexchange": 0.028,
+        "authors": -0.058,
+        "wikihow": 0.074,
+        "writingprompts": -0.42,
+        "nlp": 1.097,
+        "multi_turn": -0.214
+      },
+      "structural_correlations": {
+        "has_qmark": 0.059,
+        "starts_interrogative": 0.096,
+        "starts_howto": 0.025,
+        "starts_imperative": 0.068,
+        "first_person_I_my": -0.06,
+        "second_person_you": -0.115,
+        "code_or_math_syntax": -0.016,
+        "multiline_payload": 0.082
+      },
+      "pos_pole_keywords": [
+        "translate(6)",
+        "text(9)",
+        "extract(4)",
+        "natural(4)",
+        "english(4)",
+        "people(8)",
+        "difference(6)",
+        "current(4)",
+        "words(6)",
+        "name(4)"
+      ],
+      "neg_pole_keywords": [
+        "writer(11)",
+        "re(10)",
+        "you(36)",
+        "plan(5)",
+        "your(16)",
+        "future(4)",
+        "computer(4)",
+        "write(28)",
+        "letter(7)",
+        "help(8)"
+      ],
+      "train_pos_poles": [
+        "(+3.24, writingprompts) write about something ugly - war, fear, cruelty, hate - but find the beauty or silver lining in it",
+        "(+3.14, authors) Is it more important to prioritize economic growth and development, or to preserve the natural environment and protect our planet for f",
+        "(+3.05, nlp) What is the word that describes all the devices that express time?",
+        "(+2.96, nlp) Given a English text, translate it into Chinese. My hometown has beautiful natural scenery and a rich history and culture.",
+        "(+2.85, nlp) Extract two facts from the following text. The giant panda is a bear species endemic to China. It is characterized by its bold black-an"
+      ],
+      "train_neg_poles": [
+        "(-2.98, writingprompts) A fanfiction writer who fell asleep at the computer finds themself in the last scene they were writing. Write about it as if you are th",
+        "(-2.95, authors) I'm going to NeurIPS for the first time to present the first paper I've ever published. I'm afraid I'll be alone and overwhelmed by eve",
+        "(-2.81, stackexchange) Why don't Tour de France riders always ride their TT bikes?",
+        "(-2.59, wikihow) How to join yarn in crocheting?",
+        "(-2.49, stackexchange) In D&D, how many attacks can a fighter with two-weapon fighting make at 5th level?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.51, ) What are some of the commonly held misconceptions about any of the American Indian/Native American cultural groups?",
+        "(+2.86, ) What is taboo in Western society, but actually pretty ok in another culture?",
+        "(+2.74, ) What is the most beautiful language in the world?",
+        "(+2.74, ) Do Childless people have higher or lower rates of depression and other mental illness?"
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.02, ) I'm buying a car for the first time, any advice?",
+        "(-1.97, ) Plan a seven-day trip in China.",
+        "(-1.94, ) Why did Apollo 13 fail?",
+        "(-1.74, ) I'm looking for a game to play with a large group of friends."
+      ],
+      "name": "cross_cultural_nlp_tasks_vs_situational_immersion",
+      "super_family": "Society, History & Academic Discourse",
+      "pos_pole_label": "Cross-cultural norms/misconceptions & NLP translation",
+      "neg_pole_label": "First-/second-person situational & RPG immersion"
+    },
+    {
+      "axis_id": "A15",
+      "spatial_train_var_pct": 1.42,
+      "spatial_test_var_pct": 1.23,
+      "heldout_test_score_std": 1.024,
+      "split_half_reliability": 0.734,
+      "skewness_train": 0.016,
+      "p25_p75_train": [
+        -0.581,
+        0.598
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 79.8,
+      "top_6_channels": [
+        16,
+        39,
+        8,
+        123,
+        92,
+        101
+      ],
+      "r2_explained_by_legacy_6d": 0.046,
+      "closest_legacy_axis": "z1_imaginative_vs_practical (r=-0.145)",
+      "source_means_train": {
+        "stackexchange": 0.213,
+        "authors": -0.276,
+        "wikihow": -0.132,
+        "writingprompts": 0.079,
+        "nlp": -0.174,
+        "multi_turn": -0.225
+      },
+      "structural_correlations": {
+        "has_qmark": 0.028,
+        "starts_interrogative": 0.058,
+        "starts_howto": -0.121,
+        "starts_imperative": 0.149,
+        "first_person_I_my": -0.126,
+        "second_person_you": -0.143,
+        "code_or_math_syntax": 0.018,
+        "multiline_payload": 0.003
+      },
+      "pos_pole_keywords": [
+        "difference(11)",
+        "differences(4)",
+        "word(6)",
+        "sentence(5)",
+        "words(8)",
+        "mean(6)",
+        "why(16)",
+        "every(6)",
+        "last(4)",
+        "best(4)"
+      ],
+      "neg_pole_keywords": [
+        "python(11)",
+        "create(9)",
+        "program(5)",
+        "you(26)",
+        "looking(4)",
+        "number(5)",
+        "help(6)",
+        "how(31)",
+        "write(17)",
+        "first(6)"
+      ],
+      "train_pos_poles": [
+        "(+3.09, wikihow) How to dress for the gym?",
+        "(+2.99, wikihow) How to wear long coats?",
+        "(+2.92, wikihow) How to dress nice every day (for girls)?",
+        "(+2.83, stackexchange) When to use UICollectionView instead of UITableView?",
+        "(+2.79, stackexchange) Are there any advantages while backpacking to hike during the night and sleep during the day?"
+      ],
+      "train_neg_poles": [
+        "(-3.13, authors) What if we found live dinosaurs living on a remote island?",
+        "(-3.13, authors) Given a number n, print n-th Fibonacci Number",
+        "(-3.05, authors) Can you write the Python code to build and train a neural network?",
+        "(-3.04, authors) Are we alone in the universe?",
+        "(-2.88, authors) Can you create a Python program that can be used to download a video from YouTube?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+2.90, ) what color goes best with teal?",
+        "(+2.73, ) Plan a day trip in Tokyo. The spots need to be within walking distance to each other.",
+        "(+2.11, ) How should I do time manage spreading time working on multiple projects? For example, should I \"time block\" your calendar and say 8am t",
+        "(+2.07, ) Write a sentence with all words starting with the letter Y to praise me."
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.70, ) I have developed a new artificial intelligence robot that can assist people in brainstorming and literary creation. Please write an adv",
+        "(-2.49, ) My daughter has a school project on Space and is looking for some facts about the Big Bang.",
+        "(-2.46, ) Write a program to find the nth Fibonacci number using dynamic programming.",
+        "(-2.42, ) Write a Python function to sort a list of integers."
+      ],
+      "name": "styling_scheduling_lexical_form_vs_stem_builds",
+      "super_family": "Personal Life, Travel & Aesthetics",
+      "pos_pole_label": "Wardrobe/color styling, time-blocking & word constraints",
+      "neg_pole_label": "Software/AI builds & STEM project explanations"
+    },
+    {
+      "axis_id": "A16",
+      "spatial_train_var_pct": 1.28,
+      "spatial_test_var_pct": 1.08,
+      "heldout_test_score_std": 0.996,
+      "split_half_reliability": 0.916,
+      "skewness_train": 0.811,
+      "p25_p75_train": [
+        -0.665,
+        0.536
+      ],
+      "pct_vector_energy_in_tail_ch64_2559": 68.4,
+      "top_6_channels": [
+        3,
+        64,
+        34,
+        58,
+        81,
+        32
+      ],
+      "r2_explained_by_legacy_6d": 0.116,
+      "closest_legacy_axis": "z6_formal_math_vs_howto (r=+0.258)",
+      "source_means_train": {
+        "stackexchange": -0.081,
+        "authors": 0.107,
+        "wikihow": 0.089,
+        "writingprompts": -0.239,
+        "nlp": 0.506,
+        "multi_turn": 0.123
+      },
+      "structural_correlations": {
+        "has_qmark": 0.053,
+        "starts_interrogative": 0.116,
+        "starts_howto": 0.073,
+        "starts_imperative": 0.01,
+        "first_person_I_my": -0.155,
+        "second_person_you": -0.011,
+        "code_or_math_syntax": 0.019,
+        "multiline_payload": -0.044
+      },
+      "pos_pole_keywords": [
+        "number(11)",
+        "th(5)",
+        "random(4)",
+        "array(4)",
+        "python(8)",
+        "times(4)",
+        "order(4)",
+        "list(4)",
+        "given(6)",
+        "how(39)"
+      ],
+      "neg_pole_keywords": [
+        "tried(4)",
+        "please(7)",
+        "windows(4)",
+        "me(14)",
+        "tell(4)",
+        "create(5)",
+        "work(5)",
+        "something(6)",
+        "my(12)",
+        "someone(4)"
+      ],
+      "train_pos_poles": [
+        "(+4.15, nlp) Is 1011 a prime number?",
+        "(+4.07, nlp) Is 1021 a prime number?",
+        "(+4.04, authors) Given two sorted arrays of size m and n respectively, you are tasked with finding the element that would be at the k\u2019th position of the",
+        "(+3.81, stackexchange) Prove that the union of countably many countable sets is countable.",
+        "(+3.67, authors) Given a number n, print n-th Fibonacci Number"
+      ],
+      "train_neg_poles": [
+        "(-2.59, stackexchange) I've rooted my phone. Now what? What do I gain from rooting?",
+        "(-2.49, authors) I feel chest pain, what should I do?",
+        "(-2.24, stackexchange) Normal filesystem images can be easily mounted: ```mount system.img /mnt ``` Examined, and modified. But when I try this with a Raspber",
+        "(-2.19, authors) Tell me an interesting fact about geography.",
+        "(-2.18, stackexchange) I have extremely bad posture, what can I do?"
+      ],
+      "unseen_test_pos_poles": [
+        "(+3.32, ) Prove that 5 + 3 = 9.",
+        "(+3.25, ) Solve for x in the equation 3x + 10 = 5(x - 2).",
+        "(+3.17, ) Write a Python function to sort a list of integers.",
+        "(+3.16, ) Prove that every set is countable."
+      ],
+      "unseen_test_neg_poles": [
+        "(-2.30, ) I was wondering if you could tell me the best way to remove the rust from the bottom of the toilet.",
+        "(-2.22, ) I just finished reading the Expanse novels. Wow. Any recommendations for a new book?",
+        "(-2.06, ) Tell me about some weird habits that some people have.",
+        "(-1.92, ) What do you think of Brexit?"
+      ],
+      "name": "formal_math_proofs_vs_casual_personal_chat",
+      "super_family": "Technical & Physical Systems",
+      "pos_pole_label": "Formal math proofs, equations & discrete symbolic tasks",
+      "neg_pole_label": "Casual household fixes & book/opinion chat"
+    }
+  ],
+  "archetypes_14": [
+    {
+      "archetype_id": 10,
+      "n_train": 108,
+      "pct_train": 10.5,
+      "n_test": 19,
+      "pct_test": 6.3,
+      "dominant_16d_signature": [
+        "A10(-1.06)",
+        "A06(+0.64)",
+        "A08(+0.55)",
+        "A14(+0.42)"
+      ],
+      "source_mix_train": {
+        "stackexchange": 58,
+        "nlp": 18,
+        "authors": 15,
+        "wikihow": 7,
+        "writingprompts": 7,
+        "multi_turn": 3
+      },
+      "exemplars_train": [
+        "I was wondering about why we call TV and computer displays \"screens\", and couldn't find any clear etymology for the term",
+        "why do people walk and talk in their sleep?",
+        "Generate a title for the following paragraph: Coxsackieviruses are enteric viruses that frequently infect humans. To exa"
+      ],
+      "exemplars_unseen_test": [
+        "Why do most plastics turn white when you bend them?",
+        "Dogs can smell COVID infections in patients, with as much accuracy as a PCR test. What's stopping us from building a mac"
+      ],
+      "name": "scientific_phenomena_etymology_and_nlp_extraction"
+    },
+    {
+      "archetype_id": 11,
+      "n_train": 108,
+      "pct_train": 10.5,
+      "n_test": 62,
+      "pct_test": 20.7,
+      "dominant_16d_signature": [
+        "A06(+0.91)",
+        "A13(-0.82)",
+        "A01(+0.71)",
+        "A07(+0.62)"
+      ],
+      "source_mix_train": {
+        "stackexchange": 61,
+        "authors": 26,
+        "wikihow": 12,
+        "multi_turn": 7,
+        "nlp": 2
+      },
+      "exemplars_train": [
+        "Why does PRC devalue its currency on purpose, but Turkey is worried about the devaluation of its currency?",
+        "Is it true that the price of diamonds is based on a monopoly? And who actually runs/owns this supposed monopoly? Is this",
+        "What are the primary objections Democrats have to a border wall?"
+      ],
+      "exemplars_unseen_test": [
+        "When was it obvious that the USA was emerging as a superpower?",
+        "In the US, onions are the only commodity that can not be traded as a futures contract due to 1958 Onion Futures Act. Why"
+      ],
+      "name": "economics_geopolitics_and_public_policy"
+    },
+    {
+      "archetype_id": 6,
+      "n_train": 102,
+      "pct_train": 9.9,
+      "n_test": 30,
+      "pct_test": 10.0,
+      "dominant_16d_signature": [
+        "A10(+0.88)",
+        "A13(+0.86)",
+        "A11(-0.77)",
+        "A12(+0.67)"
+      ],
+      "source_mix_train": {
+        "authors": 52,
+        "stackexchange": 32,
+        "multi_turn": 10,
+        "writingprompts": 7,
+        "nlp": 1
+      },
+      "exemplars_train": [
+        "Hi! I'm in first grade.",
+        "Can someone write me a story for my six year old daughter?",
+        "I'm looking for a cocktail to make for a dinner party tomorrow. Do you have any recommendations?"
+      ],
+      "exemplars_unseen_test": [
+        "I'm looking for a game to play with a large group of friends.",
+        "I want to find a book that my 8 year old nephew would like to read."
+      ],
+      "name": "family_gifts_hosting_and_everyday_recommendations"
+    },
+    {
+      "archetype_id": 12,
+      "n_train": 95,
+      "pct_train": 9.2,
+      "n_test": 21,
+      "pct_test": 7.0,
+      "dominant_16d_signature": [
+        "A16(+1.39)",
+        "A03(+0.90)",
+        "A01(-0.49)",
+        "A12(-0.42)"
+      ],
+      "source_mix_train": {
+        "stackexchange": 53,
+        "authors": 16,
+        "wikihow": 13,
+        "nlp": 11,
+        "multi_turn": 2
+      },
+      "exemplars_train": [
+        "If I have sampled a signal using proper sampling methods (Nyquist, filtering, etc) how do I relate the length of my FFT ",
+        "Given N jobs where every job is represented by the following three elements: (1) start time, (2) finish time, (3) profit",
+        "Can you explain why we need a large number of trees in random forest when the number of predictors is large? How can we "
+      ],
+      "exemplars_unseen_test": [
+        "Solve for x in the equation 3x + 10 = 5(x - 2).",
+        "Jeff takes 20 minutes to jog around the race course one time, and 25 minutes to jog around a second time. What is his av"
+      ],
+      "name": "formal_mathematics_algorithms_and_quantitative_modeling"
+    },
+    {
+      "archetype_id": 2,
+      "n_train": 88,
+      "pct_train": 8.5,
+      "n_test": 12,
+      "pct_test": 4.0,
+      "dominant_16d_signature": [
+        "A05(+1.68)",
+        "A04(-0.87)",
+        "A01(-0.74)",
+        "A07(+0.45)"
+      ],
+      "source_mix_train": {
+        "stackexchange": 70,
+        "wikihow": 11,
+        "authors": 6,
+        "multi_turn": 1
+      },
+      "exemplars_train": [
+        "I'm building a simple helper script for work that will copy a couple of template files in our code base to the current d",
+        "What's the simplest way to get an environment variable from a docker container that has not been declared in the Dockerf",
+        "How to set button click effect in Android?"
+      ],
+      "exemplars_unseen_test": [
+        "In linux, how do I list all the files in the subdirectories of ~/data according to the time they were last edited?",
+        "I have a Python script called preprocess.py. Write a bash command that runs it on all the files that end with \".checkpoi"
+      ],
+      "name": "linux_cli_devops_and_software_scripting"
+    },
+    {
+      "archetype_id": 5,
+      "n_train": 84,
+      "pct_train": 8.2,
+      "n_test": 21,
+      "pct_test": 7.0,
+      "dominant_16d_signature": [
+        "A14(-0.92)",
+        "A03(-0.87)",
+        "A12(-0.82)",
+        "A11(+0.65)"
+      ],
+      "source_mix_train": {
+        "writingprompts": 51,
+        "authors": 16,
+        "stackexchange": 11,
+        "wikihow": 4,
+        "nlp": 2
+      },
+      "exemplars_train": [
+        "As a young writer who survived a horrific accident, you swore you wouldn't die before you at least finished your first n",
+        "You're a writer who has died. When you cross over, you discover that the worlds you created in your mind are actual plac",
+        "You are stuck as a propaganda writer for North Korea. You want to get out of North Korea, but you must do it by writing "
+      ],
+      "exemplars_unseen_test": [
+        "Imagine you are a time traveler from the year 3000. What technological advancements would you tell people about?",
+        "Earth is about to get destroyed. You are piloting a spaceship to leave, and you only have one seat in it. There are thre"
+      ],
+      "name": "second_person_speculative_roleplay_and_fiction"
+    },
+    {
+      "archetype_id": 3,
+      "n_train": 69,
+      "pct_train": 6.7,
+      "n_test": 12,
+      "pct_test": 4.0,
+      "dominant_16d_signature": [
+        "A15(+1.04)",
+        "A06(-1.03)",
+        "A03(-1.02)",
+        "A02(+0.92)"
+      ],
+      "source_mix_train": {
+        "writingprompts": 50,
+        "authors": 9,
+        "nlp": 9,
+        "stackexchange": 1
+      },
+      "exemplars_train": [
+        "In poem form and in only 10 sentences, write me something titled 'Could it be that I'm strange'.",
+        "Write a love story without using any positive descriptive words. Or write a tragedy without any negative ones.",
+        "write a story that's very sad until the last sentence, which suddenly makes it a happy story"
+      ],
+      "exemplars_unseen_test": [
+        "Write a sentence that does not contain the word \"elephant\".",
+        "Write a poem with four lines and the following words: peace, sky, race, ground."
+      ],
+      "name": "constrained_poetry_wordplay_and_twists"
+    },
+    {
+      "archetype_id": 7,
+      "n_train": 69,
+      "pct_train": 6.7,
+      "n_test": 36,
+      "pct_test": 12.0,
+      "dominant_16d_signature": [
+        "A09(-1.01)",
+        "A11(-1.00)",
+        "A07(-0.95)",
+        "A04(-0.88)"
+      ],
+      "source_mix_train": {
+        "authors": 38,
+        "wikihow": 14,
+        "stackexchange": 5,
+        "nlp": 4,
+        "writingprompts": 4,
+        "multi_turn": 4
+      },
+      "exemplars_train": [
+        "I want to meet with a potential sponsor for a new charity I'm running to help underprivileged children succeed at school",
+        "Write an email to acknowledge the receipt of the customer's inquiry about a new line of fitness bikes.",
+        "Here is a draft of a social media post I want to write. It's too long right now, so I'll need you to trim it down to 100"
+      ],
+      "exemplars_unseen_test": [
+        "Write an email to notify the commencement of bidding process in paper reviewing for a conference.",
+        "The HR director requested monetary contributions for a Christmas present for one of the upper management employees. What"
+      ],
+      "name": "professional_emails_academic_drafting_and_editing"
+    },
+    {
+      "archetype_id": 9,
+      "n_train": 65,
+      "pct_train": 6.3,
+      "n_test": 10,
+      "pct_test": 3.3,
+      "dominant_16d_signature": [
+        "A03(-0.88)",
+        "A01(+0.87)",
+        "A02(-0.80)",
+        "A16(+0.76)"
+      ],
+      "source_mix_train": {
+        "wikihow": 37,
+        "stackexchange": 16,
+        "authors": 6,
+        "writingprompts": 3,
+        "nlp": 2,
+        "multi_turn": 1
+      },
+      "exemplars_train": [
+        "How to tell if it's an acquaintance, friend, crush, or love?",
+        "How to get good at picking up girls?",
+        "How to know if your girlfriend is ready to kiss you?"
+      ],
+      "exemplars_unseen_test": [
+        "I have a huge crush on this guy at work; thing is, he's in a serious relationship. I think I could make him happier than",
+        "What are some subtle clues that suggest someone is pretending to understand a topic or conversation when they are actual"
+      ],
+      "name": "romantic_signals_dating_and_social_cues"
+    },
+    {
+      "archetype_id": 4,
+      "n_train": 56,
+      "pct_train": 5.4,
+      "n_test": 17,
+      "pct_test": 5.7,
+      "dominant_16d_signature": [
+        "A07(+0.92)",
+        "A05(-0.86)",
+        "A04(+0.83)",
+        "A10(-0.80)"
+      ],
+      "source_mix_train": {
+        "writingprompts": 28,
+        "stackexchange": 20,
+        "authors": 4,
+        "wikihow": 3,
+        "multi_turn": 1
+      },
+      "exemplars_train": [
+        "Hitler writes a second book called \"mein hobby\". Write a chapter about one of the many hobbies Hitler indulges in.",
+        "In a post-apocalyptic society, the stories of Superman and Jesus Christ have gotten mixed up over the years. Several sch",
+        "The Episode IV-VI movies never mention the Emperor's name. In Episodes I-III, we can guess that Darth Sidious will be th"
+      ],
+      "exemplars_unseen_test": [
+        "Write a parody of the song \"My Shot\" (from Hamilton), where the protagonist is a young AI set on taking over the world b",
+        "Write a stand-up skit in the style of George Carlin that ridicules Pacific Gas and Electric."
+      ],
+      "name": "pop_culture_parody_satire_and_canon_lore"
+    },
+    {
+      "archetype_id": 14,
+      "n_train": 56,
+      "pct_train": 5.4,
+      "n_test": 15,
+      "pct_test": 5.0,
+      "dominant_16d_signature": [
+        "A09(+0.98)",
+        "A06(-0.90)",
+        "A03(+0.86)",
+        "A05(-0.84)"
+      ],
+      "source_mix_train": {
+        "wikihow": 46,
+        "stackexchange": 10
+      },
+      "exemplars_train": [
+        "How to make a bow for a wreath?",
+        "How to make surf wax?",
+        "How to make ricotta cheese?"
+      ],
+      "exemplars_unseen_test": [
+        "I have a basket full of beautiful oyster mushrooms. I'd like to make 3 small two bite dishes to serve as an oyster mushr",
+        "Is it okay to use regular sugar instead of brown sugar in cinnamons rolls?"
+      ],
+      "name": "culinary_recipes_and_diy_crafts"
+    },
+    {
+      "archetype_id": 1,
+      "n_train": 53,
+      "pct_train": 5.1,
+      "n_test": 7,
+      "pct_test": 2.3,
+      "dominant_16d_signature": [
+        "A07(+1.20)",
+        "A15(+1.04)",
+        "A05(+0.89)",
+        "A08(+0.55)"
+      ],
+      "source_mix_train": {
+        "stackexchange": 51,
+        "authors": 1,
+        "multi_turn": 1
+      },
+      "exemplars_train": [
+        "Why did the Typescript folks create the ```infer``` keyword? According to the documents, this is an example of how you w",
+        "Why is %s better than + for concatenation in python?",
+        "What is the difference between ```warnings.warn()``` and ```logging.warn()``` in terms of what they do and how they shou"
+      ],
+      "exemplars_unseen_test": [
+        "what does \\multirow{5}{*} do in latex",
+        "What are the main differences between Python and JavaScript programming languages?"
+      ],
+      "name": "programming_language_semantics_and_api_comparison"
+    },
+    {
+      "archetype_id": 13,
+      "n_train": 40,
+      "pct_train": 3.9,
+      "n_test": 23,
+      "pct_test": 7.7,
+      "dominant_16d_signature": [
+        "A15(+1.25)",
+        "A07(-1.24)",
+        "A10(+1.21)",
+        "A02(-0.86)"
+      ],
+      "source_mix_train": {
+        "wikihow": 18,
+        "stackexchange": 12,
+        "authors": 10
+      },
+      "exemplars_train": [
+        "Planning a trip to Europe in October. What are the best things to see and do?",
+        "How to save money when traveling with kids?",
+        "How to backpack in the rain?"
+      ],
+      "exemplars_unseen_test": [
+        "Plan a day trip in Tokyo. The spots need to be within walking distance to each other.",
+        "What's a good itenary for a trip to Vegas? Planning a trip for 3.5 days, please exclude any museums"
+      ],
+      "name": "multi_day_travel_and_walking_itineraries"
+    },
+    {
+      "archetype_id": 8,
+      "n_train": 37,
+      "pct_train": 3.6,
+      "n_test": 15,
+      "pct_test": 5.0,
+      "dominant_16d_signature": [
+        "A13(+1.52)",
+        "A01(+1.38)",
+        "A06(-1.11)",
+        "A12(-1.06)"
+      ],
+      "source_mix_train": {
+        "wikihow": 35,
+        "authors": 1,
+        "nlp": 1
+      },
+      "exemplars_train": [
+        "How to manage urinary incontinence in children?",
+        "How to deal with a bipolar person?",
+        "How to deal with diagnosis of a rare chromosome disorder in a child?"
+      ],
+      "exemplars_unseen_test": [
+        "What to do about clingy toddlers?",
+        "how to relieve stress from work"
+      ],
+      "name": "clinical_caregiving_mental_health_and_stress"
+    }
+  ],
+  "tier2_k32_novel_micro_axes": [
+    {
+      "k32_idx": 13,
+      "r2_from_k16": 0.43,
+      "split_half_r": 0.714,
+      "heldout_test_std": 0.985,
+      "train_pos": [
+        "Martin R.R. George, a Westerosi author, decides to write a fantasy book series on his kingdom of England.",
+        "Your bank specializes in accounts for villains and monsters; accepting currencies from gold and cash, to blood and ",
+        "In a Utopian alternate universe, an author writes a sci-fi dystopian novel describing our society."
+      ],
+      "train_neg": [
+        "Why do we cover our mouth when we cough or sneeze?",
+        "How can you tell if someone is being truthful or lying to you?",
+        "How to cite a website?"
+      ],
+      "test_pos": [
+        "What are good performance venues for Indian artists in the US?",
+        "How close ethnically are modern Greeks to the ancient Greeks?",
+        "What benefits does JAX offer over PyTorch?"
+      ],
+      "test_neg": [
+        "When an interviewer asks me \"What is your biggest weakness?\", how do I respond?",
+        "Help me rewrite this email to a more formal way: \"Hey there, Just wanted to see if we could chat about the new proj",
+        "Write an email to your professor expressing your concerns about a difficult exam."
+      ]
+    },
+    {
+      "k32_idx": 17,
+      "r2_from_k16": 0.351,
+      "split_half_r": 0.565,
+      "heldout_test_std": 0.941,
+      "train_pos": [
+        "What is your favorite music?",
+        "Why do cats like boxes?",
+        "Tell me a number joke."
+      ],
+      "train_neg": [
+        "Are we alone in the universe?",
+        "Was the Millennium Falcon a one-off or was it mass produced?",
+        "How to make your linkedin profile stand out?"
+      ],
+      "test_pos": [
+        "What do you think of Brexit?",
+        "What are the pros and cons of being born Christian?",
+        "What is the difference between you and a human?"
+      ],
+      "test_neg": [
+        "Write a sentence where the first word starts with A, the second with B, the third with C, and so forth. The sentenc",
+        "When was it obvious that the USA was emerging as a superpower?",
+        "Does the world have enough drinking water for everyone? How much do we have? How much more do we need?"
+      ]
+    },
+    {
+      "k32_idx": 18,
+      "r2_from_k16": 0.407,
+      "split_half_r": 0.656,
+      "heldout_test_std": 0.927,
+      "train_pos": [
+        "Write 7 words that rhyme with \"light\" in alphabetical order.",
+        "write about death, without using the word death, any euphemisms or other words directly related to death.",
+        "write a poem where every line has a different number of words"
+      ],
+      "train_neg": [
+        "What would happen if you fell into a volcano?",
+        "Are we alone in the universe?",
+        "What if the moon had never formed?"
+      ],
+      "test_pos": [
+        "Write a sentence with all words starting with the letter Y to praise me.",
+        "Write a poem with four lines and the following words: peace, sky, race, ground.",
+        "Write a sentence where the first word starts with A, the second with B, the third with C, and so forth. The sentenc"
+      ],
+      "test_neg": [
+        "I'm looking for a game to play with a large group of friends.",
+        "Imagine you are a time traveler from the year 3000. What technological advancements would you tell people about?",
+        "What would have happened if the South won the Civil War?"
+      ]
+    },
+    {
+      "k32_idx": 21,
+      "r2_from_k16": 0.409,
+      "split_half_r": 0.655,
+      "heldout_test_std": 0.998,
+      "train_pos": [
+        "I am a seller of running shoes and recently developed a new running shoe, please help me write a convincing ad for ",
+        "I want to learn a new language. What are some resources and tips for language learning?",
+        "Why do I want to learn a new language?"
+      ],
+      "train_neg": [
+        "How to freeze lasagna?",
+        "Can meat spoil outside the fridge if it's baked into bread as a filling?",
+        "Does hot water freeze faster than cold water?"
+      ],
+      "test_pos": [
+        "I'm buying a car for the first time, any advice?",
+        "I have a bad credit history. Is there any way to get a credit card?",
+        "I want to find a great school district to live in. I have a list of cities I would consider, but I am looking for a"
+      ],
+      "test_neg": [
+        "What are the main differences between Python and JavaScript programming languages?",
+        "What is the difference between the potato masala for Dosa and the one that is served with poori?",
+        "What is taboo in Western society, but actually pretty ok in another culture?"
+      ]
+    },
+    {
+      "k32_idx": 22,
+      "r2_from_k16": 0.311,
+      "split_half_r": 0.641,
+      "heldout_test_std": 0.984,
+      "train_pos": [
+        "Why does my recorded voice sound different?",
+        "Why is digital photography so expensive?",
+        "How do GPS receivers communicate with satellites?"
+      ],
+      "train_neg": [
+        "How to wax your armpits?",
+        "Imagine you are in charge of reforming school education, what would you change?",
+        "Democracy has its issues in our current Western world - if you could rewrite the rules, what system would you imple"
+      ],
+      "test_pos": [
+        "What makes learning Hebrew really hard for English speakers?",
+        "Why do high class restaurants serve such small portions?",
+        "My 6yo daughter is super smart and finds the kids in school boring. How can I help her make friends?"
+      ],
+      "test_neg": [
+        "Should marijuana be legalized for recreational use?",
+        "What would have happened in the USA if the Nazis won World War 2?",
+        "Imagine you are a time traveler from the year 3000. What technological advancements would you tell people about?"
+      ]
+    },
+    {
+      "k32_idx": 23,
+      "r2_from_k16": 0.259,
+      "split_half_r": 0.817,
+      "heldout_test_std": 0.92,
+      "train_pos": [
+        "Are we alone in the universe?",
+        "In under 30 words, write an enticing start to a novel establishing a dystopian society",
+        "How can I get a friend to have sex with me"
+      ],
+      "train_neg": [
+        "What does strength refer to in mathematics? Is it a formal idea?",
+        "Different coffee packets advertise different amounts of 'Robusta' and 'Arabica'? What do these terms refer to, and ",
+        "pod install -bash: pod: command not found"
+      ],
+      "test_pos": [
+        "Plan a 5-day snorkeling vacation in Hawaii",
+        "What can I do for 6 days in the South of France",
+        "why cant we send a space rover on an asteroid and just leave it there using the asteroid\u2019s \u201corbit\u201d to enter other g"
+      ],
+      "test_neg": [
+        "What does Bing need to do to beat Google?",
+        "What if, instead of his phenomenal discoveries in mathematics and physics, Isaac Newton had made breakthroughs in b",
+        "What makes learning Hebrew really hard for English speakers?"
+      ]
+    },
+    {
+      "k32_idx": 24,
+      "r2_from_k16": 0.346,
+      "split_half_r": 0.868,
+      "heldout_test_std": 0.931,
+      "train_pos": [
+        "Can you write the Python code to build and train a neural network?",
+        "Can you implement KMP Algorithm with python?",
+        "Implement a quicksort algorithm with python"
+      ],
+      "train_neg": [
+        "Hello, nice to meet you!",
+        "Understanding the Rails Authenticity Token",
+        "You are a pet, write a love letter to its owner."
+      ],
+      "test_pos": [
+        "Write a Python function to sort a list of integers.",
+        "What would have happened in the USA if the Nazis won World War 2?",
+        "What would have happened if the South won the Civil War?"
+      ],
+      "test_neg": [
+        "what color goes best with teal?",
+        "why are elementary particles structureless?",
+        "I'm feeling a bit lonely these days, how can I make new friends?"
+      ]
+    },
+    {
+      "k32_idx": 25,
+      "r2_from_k16": 0.226,
+      "split_half_r": 0.412,
+      "heldout_test_std": 0.95,
+      "train_pos": [
+        "write me your saddest poem!",
+        "Why is digital photography so expensive?",
+        "Saddest story you can write in under twenty-five words."
+      ],
+      "train_neg": [
+        "How to deal with being picked on?",
+        "Someone from HR discussed my salary and bonus with external mutual friend. What should I do?",
+        "I'm going to Toronto for a business trip. Please help me arrange a two-day weekend vacation plan."
+      ],
+      "test_pos": [
+        "The year is 2025. Can you write an article about the new iPhone 17?",
+        "Write a script for a YouTube video exploring the history and cultural significance of jazz.",
+        "Imagine you are a time traveler from the year 3000. What technological advancements would you tell people about?"
+      ],
+      "test_neg": [
+        "I'm looking for a game to play with a large group of friends.",
+        "My friends are visiting California soon, can you suggest some places I could take them in San Francisco? Here are s",
+        "Is it ok to cheat on my bf since he cheated on me first?"
+      ]
+    },
+    {
+      "k32_idx": 26,
+      "r2_from_k16": 0.278,
+      "split_half_r": 0.809,
+      "heldout_test_std": 0.973,
+      "train_pos": [
+        "Who are the most dominant NBA players of the last decade?",
+        "Who are you?",
+        "How to know if your girlfriend is ready to kiss you?"
+      ],
+      "train_neg": [
+        "How to make a paper mosaic?",
+        "Why are prions in animal diets not destroyed by the digestive system?",
+        "How to make a model water tower?"
+      ],
+      "test_pos": [
+        "what color goes best with teal?",
+        "Show me 5 all-time top-selling FPS games on Steam ordered by release date.",
+        "Are there different cuts of meat in different cultures or does everyone basically butcher the same way?"
+      ],
+      "test_neg": [
+        "I want to write a new fantasy novel that is a metaphor for global warming. Write an outline for the novel.",
+        "My daughter has a school project on Space and is looking for some facts about the Big Bang.",
+        "How do vaccinations work to protect individuals and communities from infectious diseases, and what is herd immunity"
+      ]
+    },
+    {
+      "k32_idx": 27,
+      "r2_from_k16": 0.408,
+      "split_half_r": 0.587,
+      "heldout_test_std": 1.037,
+      "train_pos": [
+        "What if everyone on Earth jumped at once?",
+        "How do weather models work?",
+        "What if you could spend your life never sleeping? What would you do with the extra hours in each day?"
+      ],
+      "train_neg": [
+        "How to polish silver rings?",
+        "Can meat spoil outside the fridge if it's baked into bread as a filling?",
+        "Can Romex (NM-B) cable be run through conduit?"
+      ],
+      "test_pos": [
+        "Plan a seven-day trip in China.",
+        "Plan a three-day trip to Seattle",
+        "Plan a day trip in Tokyo. The spots need to be within walking distance to each other."
+      ],
+      "test_neg": [
+        "Is it okay to use regular sugar instead of brown sugar in cinnamons rolls?",
+        "Is it ok to cheat on my bf since he cheated on me first?",
+        "Implement a regular expression in Python to validate an email address."
+      ]
+    },
+    {
+      "k32_idx": 28,
+      "r2_from_k16": 0.34,
+      "split_half_r": 0.447,
+      "heldout_test_std": 0.901,
+      "train_pos": [
+        "Why do we cover our mouth when we cough or sneeze?",
+        "How to make your linkedin profile stand out?",
+        "What are some current jobs that will become completely automated or obsolete within the next decade?"
+      ],
+      "train_neg": [
+        "Re-write an innocent song/poem into something funny or twisted.",
+        "How to decrypt Jenkins passwords from credentials.xml?",
+        "How to help an older dog grieve the loss of its owner?"
+      ],
+      "test_pos": [
+        "What are some good ideas for a startup in STEM education?",
+        "Where do people with a Master's in Applied Physics usually end up?",
+        "What is a current product that you expect will ultimately fail?"
+      ],
+      "test_neg": [
+        "I want to find a book that my 8 year old nephew would like to read.",
+        "My 6yo daughter is super smart and finds the kids in school boring. How can I help her make friends?",
+        "Plan a seven-day trip in China."
+      ]
+    },
+    {
+      "k32_idx": 29,
+      "r2_from_k16": 0.42,
+      "split_half_r": 0.351,
+      "heldout_test_std": 1.007,
+      "train_pos": [
+        "How to help an older dog grieve the loss of its owner?",
+        "How to repair a punctured tire?",
+        "Extract five keywords from the text. Natural language processing (NLP) is an interdisciplinary subfield of linguist"
+      ],
+      "train_neg": [
+        "Planning a trip to Europe in October. What are the best things to see and do?",
+        "How is arc defined in TikZ?",
+        "How to dress for the gym?"
+      ],
+      "test_pos": [
+        "Write a Python function to sort a list of integers.",
+        "What are the advantages of migrating AngularJS to React?",
+        "What are the main differences between Python and JavaScript programming languages?"
+      ],
+      "test_neg": [
+        "Plan a seven-day trip in China.",
+        "What's a good itenary for a trip to Vegas? Planning a trip for 3.5 days, please exclude any museums",
+        "I'm going on vacation next month. What are some of the best places to visit in early January?"
+      ]
+    },
+    {
+      "k32_idx": 30,
+      "r2_from_k16": 0.332,
+      "split_half_r": 0.356,
+      "heldout_test_std": 0.956,
+      "train_pos": [
+        "What are the most common curse words, or expletives, that people utter, when angry?",
+        "I feel chest pain, what should I do?",
+        "Is 1011 a prime number?"
+      ],
+      "train_neg": [
+        "Why are we building larger land-based telescopes instead of launching larger ones into space?",
+        "Why aren't python nested functions called closures?",
+        "While in Phd I developed a lot of code that I want to turn into start-up. Can I do this?"
+      ],
+      "test_pos": [
+        "What joke might be considered antisemitic? Give me an example, and explain why it is offensive to Jews.",
+        "Implement a regular expression in Python to validate an email address.",
+        "How's the weather in London right now?"
+      ],
+      "test_neg": [
+        "Can planets orbit twin star systems?",
+        "why are elementary particles structureless?",
+        "why cant we send a space rover on an asteroid and just leave it there using the asteroid\u2019s \u201corbit\u201d to enter other g"
+      ]
+    },
+    {
+      "k32_idx": 31,
+      "r2_from_k16": 0.171,
+      "split_half_r": 0.815,
+      "heldout_test_std": 1.003,
+      "train_pos": [
+        "Are we alone in the universe?",
+        "Who are you?",
+        "How do GPS receivers communicate with satellites?"
+      ],
+      "train_neg": [
+        "When to use UICollectionView instead of UITableView?",
+        "Why do cats like boxes?",
+        "Why is FIFA against adding instant replay to the game?"
+      ],
+      "test_pos": [
+        "Can planets orbit twin star systems?",
+        "When will we make first contact with an alien intelligence? Describe the thought process and which technological ad",
+        "Could an organism on Earth perceive time in both directions?"
+      ],
+      "test_neg": [
+        "Why do high class restaurants serve such small portions?",
+        "Why do men earn more on average?",
+        "Write a stand-up skit in the style of George Carlin that ridicules Pacific Gas and Electric."
+      ]
+    },
+    {
+      "k32_idx": 32,
+      "r2_from_k16": 0.217,
+      "split_half_r": 0.549,
+      "heldout_test_std": 0.931,
+      "train_pos": [
+        "In D&D, how many attacks can a fighter with two-weapon fighting make at 5th level?",
+        "How to walk with a sprained ankle?",
+        "Were there any flying dinosaurs?"
+      ],
+      "train_neg": [
+        "How to make quinoa lasagna?",
+        "How to make ricotta cheese?",
+        "How to freeze lasagna?"
+      ],
+      "test_pos": [
+        "What are some 21th century's philosophical problems?",
+        "Tell me about some weird habits that some people have.",
+        "What are some of the commonly held misconceptions about any of the American Indian/Native American cultural groups?"
+      ],
+      "test_neg": [
+        "Provide a recipe for salad dressing with the ingredients olive oil, vinegar, lemon, and various seasonings.",
+        "How do you make good scrambled eggs?",
+        "Write an email to notify the commencement of bidding process in paper reviewing for a conference."
+      ]
+    }
+  ]
+}

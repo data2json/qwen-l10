@@ -1,0 +1,397 @@
+{
+  "parity_cpu_w8a32_vs_gpu_fp16": {
+    "r_ch0": 0.99931,
+    "r_ch2": 0.99997,
+    "r_ch261": 0.99998
+  },
+  "length_and_sink_audit_all_2560_channels": {
+    "pct_total_raw_variance_explained_by_4term_word_len": 28.1,
+    "pct_total_raw_variance_explained_by_7term_word_and_tok_len": 31.0,
+    "n_channels_r2_len_gt_0p80": 3,
+    "n_channels_r2_len_gt_0p50": 23,
+    "n_channels_r2_len_gt_0p25": 246,
+    "n_channels_r2_len_lt_0p05": 940,
+    "top_12_length_sink_channels": [
+      {
+        "ch": 261,
+        "r2_len": 0.9767,
+        "pos0_mean": 25.723,
+        "raw_var": 2.4242
+      },
+      {
+        "ch": 16,
+        "r2_len": 0.892,
+        "pos0_mean": -1.826,
+        "raw_var": 0.2508
+      },
+      {
+        "ch": 92,
+        "r2_len": 0.8452,
+        "pos0_mean": -0.32,
+        "raw_var": 0.078
+      },
+      {
+        "ch": 24,
+        "r2_len": 0.7593,
+        "pos0_mean": 0.961,
+        "raw_var": 0.0183
+      },
+      {
+        "ch": 93,
+        "r2_len": 0.7571,
+        "pos0_mean": 0.492,
+        "raw_var": 0.0513
+      },
+      {
+        "ch": 38,
+        "r2_len": 0.6769,
+        "pos0_mean": 0.906,
+        "raw_var": 0.0123
+      },
+      {
+        "ch": 30,
+        "r2_len": 0.6329,
+        "pos0_mean": 0.711,
+        "raw_var": 0.0823
+      },
+      {
+        "ch": 267,
+        "r2_len": 0.6043,
+        "pos0_mean": -0.21,
+        "raw_var": 0.018
+      },
+      {
+        "ch": 205,
+        "r2_len": 0.5944,
+        "pos0_mean": 0.085,
+        "raw_var": 0.0162
+      },
+      {
+        "ch": 177,
+        "r2_len": 0.5611,
+        "pos0_mean": 0.758,
+        "raw_var": 0.0205
+      },
+      {
+        "ch": 26,
+        "r2_len": 0.5523,
+        "pos0_mean": 1.709,
+        "raw_var": 0.0596
+      },
+      {
+        "ch": 106,
+        "r2_len": 0.5472,
+        "pos0_mean": 0.317,
+        "raw_var": 0.0304
+      }
+    ],
+    "top_10_pos0_abs_channels": [
+      {
+        "ch": 261,
+        "pos0_mean": 25.723,
+        "r2_len": 0.9767
+      },
+      {
+        "ch": 16,
+        "pos0_mean": -1.826,
+        "r2_len": 0.892
+      },
+      {
+        "ch": 26,
+        "pos0_mean": 1.709,
+        "r2_len": 0.5523
+      },
+      {
+        "ch": 8,
+        "pos0_mean": -1.644,
+        "r2_len": 0.3239
+      },
+      {
+        "ch": 62,
+        "pos0_mean": 1.54,
+        "r2_len": 0.0607
+      },
+      {
+        "ch": 39,
+        "pos0_mean": -1.489,
+        "r2_len": 0.5466
+      },
+      {
+        "ch": 27,
+        "pos0_mean": 1.45,
+        "r2_len": 0.0799
+      },
+      {
+        "ch": 51,
+        "pos0_mean": -1.319,
+        "r2_len": 0.2151
+      },
+      {
+        "ch": 295,
+        "pos0_mean": 1.288,
+        "r2_len": 0.2453
+      },
+      {
+        "ch": 41,
+        "pos0_mean": -1.204,
+        "r2_len": 0.0215
+      }
+    ]
+  },
+  "spectra_summary": {
+    "raw_mean_h10_cov_2560": {
+      "participation_ratio": 11.06,
+      "shannon_effective_rank": 93.23,
+      "top1_pct": 29.0,
+      "top6_pct": 42.98,
+      "top10_pct": 48.13,
+      "top20_pct": 55.48,
+      "top50_pct": 66.05,
+      "top100_pct": 74.87,
+      "k_50pct": 12,
+      "k_70pct": 69,
+      "k_80pct": 147,
+      "k_90pct": 311,
+      "k_95pct": 479,
+      "k_99pct": 785,
+      "horn_parallel_analysis_k": 44
+    },
+    "length_clean_mean_h10_cov_2560": {
+      "participation_ratio": 82.39,
+      "shannon_effective_rank": 260.59,
+      "top1_pct": 5.89,
+      "top6_pct": 21.5,
+      "top10_pct": 27.98,
+      "top20_pct": 37.26,
+      "top50_pct": 51.73,
+      "top100_pct": 64.14,
+      "k_50pct": 46,
+      "k_70pct": 137,
+      "k_80pct": 229,
+      "k_90pct": 399,
+      "k_95pct": 558,
+      "k_99pct": 830,
+      "horn_parallel_analysis_k": 75
+    },
+    "length_clean_mean_h10_corr_2560": {
+      "participation_ratio": 149.62,
+      "shannon_effective_rank": 392.28,
+      "top1_pct": 4.32,
+      "top6_pct": 14.58,
+      "top10_pct": 19.04,
+      "top20_pct": 26.39,
+      "top50_pct": 39.68,
+      "top100_pct": 52.95,
+      "k_50pct": 87,
+      "k_70pct": 209,
+      "k_80pct": 313,
+      "k_90pct": 485,
+      "k_95pct": 635,
+      "k_99pct": 872,
+      "horn_parallel_analysis_k": 120,
+      "train_kaiser_gt1": 512
+    },
+    "length_clean_last_tok_cov_2560": {
+      "participation_ratio": 154.51,
+      "shannon_effective_rank": 381.68,
+      "top1_pct": 3.78,
+      "top6_pct": 14.41,
+      "top10_pct": 19.19,
+      "top20_pct": 27.19,
+      "top50_pct": 41.21,
+      "top100_pct": 54.6,
+      "k_50pct": 80,
+      "k_70pct": 199,
+      "k_80pct": 303,
+      "k_90pct": 478,
+      "k_95pct": 631,
+      "k_99pct": 871,
+      "horn_parallel_analysis_k": 112
+    },
+    "length_clean_last_tok_corr_2560": {
+      "participation_ratio": 236.94,
+      "shannon_effective_rank": 471.32,
+      "top1_pct": 2.57,
+      "top6_pct": 10.08,
+      "top10_pct": 13.83,
+      "top20_pct": 20.75,
+      "top50_pct": 34.12,
+      "top100_pct": 47.98,
+      "k_50pct": 110,
+      "k_70pct": 239,
+      "k_80pct": 345,
+      "k_90pct": 517,
+      "k_95pct": 663,
+      "k_99pct": 887,
+      "horn_parallel_analysis_k": 143
+    },
+    "pos0_tok_cov_2560": {
+      "participation_ratio": 2.31,
+      "shannon_effective_rank": 6.35,
+      "top1_pct": 65.09,
+      "top6_pct": 82.59,
+      "top10_pct": 87.31,
+      "top20_pct": 92.24,
+      "top50_pct": 96.82,
+      "top100_pct": 99.2,
+      "k_50pct": 1,
+      "k_70pct": 2,
+      "k_80pct": 5,
+      "k_90pct": 14,
+      "k_95pct": 34,
+      "k_99pct": 93,
+      "horn_parallel_analysis_k": 22
+    }
+  },
+  "out_of_sample_lima_test_generalization": {
+    "test_cum_var_captured_by_top6_train_pcs_pct": 16.95,
+    "test_cum_var_captured_by_top15_train_pcs_pct": 28.41,
+    "test_cum_var_captured_by_top30_train_pcs_pct": 36.73,
+    "test_cum_var_captured_by_top50_train_pcs_pct": 43.24,
+    "test_cum_var_captured_by_top68_pa_pcs_pct": 48.38,
+    "test_cum_var_captured_by_top100_train_pcs_pct": 51.77,
+    "test_cum_var_captured_by_top250_train_pcs_pct": 62.51,
+    "standardized_oos_contiguous_pcs_var_gt_2p0": 169,
+    "standardized_oos_contiguous_pcs_var_gt_1p5": 250,
+    "standardized_oos_contiguous_pcs_var_gt_1p0": 419,
+    "standardized_oos_total_pcs_var_gt_1p5": 309,
+    "standardized_oos_total_pcs_var_gt_1p0": 556
+  },
+  "how_much_our_6d_and_18ch_captured_of_all_2560": {
+    "direct_U_sem_6d_subspace_energy_train_pct": 12.46,
+    "direct_U_sem_6d_subspace_energy_test_pct": 9.79,
+    "linear_oos_r2_from_z1_z6_onto_clean_2560_test_pct": 11.28,
+    "linear_oos_r2_from_18_curated_channels_onto_clean_2560_test_pct": 22.29,
+    "remaining_horn_pa_directions_orthogonal_to_z1_z6": 94
+  },
+  "top_unmapped_directions_orthogonal_to_z1_z6": [
+    {
+      "orth_pc": 1,
+      "pct_of_remaining_var": 4.53,
+      "train_var": 0.396,
+      "heldout_test_var": 0.5196,
+      "low_test_examples": [
+        "[] Does P=NP?",
+        "[] What are the main differences between Python and JavaScript programming languages?",
+        "[] What are the primary factors that influence consumer behavior?"
+      ],
+      "high_test_examples": [
+        "[] Plan a seven-day trip in China.",
+        "[] Plan a three-day trip to Seattle",
+        "[] Plan a 5-day snorkeling vacation in Hawaii"
+      ]
+    },
+    {
+      "orth_pc": 2,
+      "pct_of_remaining_var": 3.95,
+      "train_var": 0.3452,
+      "heldout_test_var": 0.2765,
+      "low_test_examples": [
+        "[] How to create a footnote for the authors list in latex",
+        "[] How do I plot a some dots with a trendline in pyplot?",
+        "[] In linux, how do I list all the files in the subdirectories of ~/data according to the time they were last edi"
+      ],
+      "high_test_examples": [
+        "[] Does Crimea belong to Russia?",
+        "[] What do you think of Brexit?",
+        "[] Should marijuana be legalized for recreational use?"
+      ]
+    },
+    {
+      "orth_pc": 3,
+      "pct_of_remaining_var": 2.54,
+      "train_var": 0.2219,
+      "heldout_test_var": 0.2583,
+      "low_test_examples": [
+        "[] Write a joke about fruit.",
+        "[] Provide a recipe for salad dressing with the ingredients olive oil, vinegar, lemon, and various seasonings.",
+        "[] Write a poem with four lines and the following words: peace, sky, race, ground."
+      ],
+      "high_test_examples": [
+        "[] When was it obvious that the USA was emerging as a superpower?",
+        "[] What would it take to pass the NPVIC?",
+        "[] What would have happened in the USA if the Nazis won World War 2?"
+      ]
+    },
+    {
+      "orth_pc": 4,
+      "pct_of_remaining_var": 1.83,
+      "train_var": 0.1604,
+      "heldout_test_var": 0.1288,
+      "low_test_examples": [
+        "[] Write a sentence with all words starting with the letter Y to praise me.",
+        "[] Write a sentence where the first word starts with A, the second with B, the third with C, and so forth. The se",
+        "[] What language family does Hungarian belong to?"
+      ],
+      "high_test_examples": [
+        "[] What are some good ideas for a startup in STEM education?",
+        "[] I'm buying a car for the first time, any advice?",
+        "[] I have developed a new artificial intelligence robot that can assist people in brainstorming and literary crea"
+      ]
+    },
+    {
+      "orth_pc": 5,
+      "pct_of_remaining_var": 1.72,
+      "train_var": 0.1508,
+      "heldout_test_var": 0.194,
+      "low_test_examples": [
+        "[] What are the most effective ways to deal with stress?",
+        "[] What are the most effective strategies for conflict resolution in the workplace?",
+        "[] What are the primary factors that influence consumer behavior?"
+      ],
+      "high_test_examples": [
+        "[] My 6yo daughter is super smart and finds the kids in school boring. How can I help her make friends?",
+        "[] My wife is a total Tolkein nerd. Can you help me write her a birthday card inspired by stuff from Lord of the ",
+        "[] Does Crimea belong to Russia?"
+      ]
+    },
+    {
+      "orth_pc": 6,
+      "pct_of_remaining_var": 1.56,
+      "train_var": 0.1367,
+      "heldout_test_var": 0.1792,
+      "low_test_examples": [
+        "[] how to relieve stress from work",
+        "[] Does P=NP?",
+        "[] How can governments utilize fiscal and monetary policies to combat economic recessions?"
+      ],
+      "high_test_examples": [
+        "[] What is the difference between you and a human?",
+        "[] What is the nearest bike shop that is open right now?",
+        "[] Can you order me a large pizza from Domino's?"
+      ]
+    },
+    {
+      "orth_pc": 7,
+      "pct_of_remaining_var": 1.39,
+      "train_var": 0.1215,
+      "heldout_test_var": 0.1248,
+      "low_test_examples": [
+        "[] What would have happened in the USA if the Nazis won World War 2?",
+        "[] What would have happened if the South won the Civil War?",
+        "[] How do I make poached eggs at home?"
+      ],
+      "high_test_examples": [
+        "[] Write an email to notify the commencement of bidding process in paper reviewing for a conference.",
+        "[] Show me the address of Bill Gates.",
+        "[] Provide recommendations for the best pillow brands"
+      ]
+    },
+    {
+      "orth_pc": 8,
+      "pct_of_remaining_var": 1.34,
+      "train_var": 0.1169,
+      "heldout_test_var": 0.1312,
+      "low_test_examples": [
+        "[] Plan a seven-day trip in China.",
+        "[] As a space colonist on Mars, describe your daily life and the challenges you face living on another planet.",
+        "[] Imagine you are a time traveler from the year 3000. What technological advancements would you tell people abou"
+      ],
+      "high_test_examples": [
+        "[] Why do men often insult or roast their good man friends a sign of friendship?",
+        "[] Is it ok to cheat on my bf since he cheated on me first?",
+        "[] I reported a supervisor for sexual harassment. He got fired. HR must have ran their mouth during the investiga"
+      ]
+    }
+  ]
+}

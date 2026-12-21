@@ -133,6 +133,14 @@ struct Q4BL10Context {
     int8_t *x_q8;      /* [cap * 9280] padded 64B-odd stride to avoid 4KB L1d aliasing! */
     float  *x_bscale;  /* [cap * 320] per-32-element FP32 block scales */
     float  *x_pack;    /* [cap * 528] KC=512 padded panel for pure FP32 mode */
+
+    /* Optional Full-Width (2,560-channel) Fused 16D + 14-Archetype Head (737 KB) */
+    int    has_16d_head;
+    float *W_sw_16;        /* [16, 9216] = (W_scores_16^T @ W_down_2560x9216) */
+    float *W_post_16;      /* [16, 2560] = W_scores_16^T */
+    float  B_len_16[16][6];/* [16, 6]    = (beta_len[1..6]^T @ W_scores_16)^T */
+    float  b_16[16];       /* [16]       = -((beta_len[0] + mu_tr) @ W_scores_16) */
+    float  centroids_14[14][16];
 };
 
 /* -------------------------------------------------------------------------
@@ -2061,6 +2069,8 @@ fail:
 void q4b_l10_free(Q4BL10Context *ctx) {
     if (!ctx) return;
     free_workspace(ctx);
+    free(ctx->W_sw_16);
+    free(ctx->W_post_16);
     if (ctx->pack_mmap_ptr && ctx->pack_mmap_len > 0) {
         munmap(ctx->pack_mmap_ptr, ctx->pack_mmap_len);
     }
@@ -2137,4 +2147,122 @@ int q4b_l10_forward_one(
         memcpy(out_mean17, ctx->l10_out17, L10_OUT_CHANNELS * sizeof(float));
     }
     return rc;
+}
+
+int q4b_l10_load_16d_head(Q4BL10Context *ctx, const char *head_bin_path) {
+    if (!ctx || !head_bin_path) return -1;
+    FILE *fp = fopen(head_bin_path, "rb");
+    if (!fp) return -2;
+
+    uint32_t hdr[4];
+    if (fread(hdr, sizeof(uint32_t), 4, fp) != 4 ||
+        hdr[0] != 0x3631314Cu || hdr[1] != 1u || hdr[2] != 16u || hdr[3] != 14u) {
+        fclose(fp);
+        return -3;
+    }
+
+    free(ctx->W_sw_16);
+    free(ctx->W_post_16);
+    ctx->W_sw_16   = alloc_aligned_f32(16 * INTER_SIZE);
+    ctx->W_post_16 = alloc_aligned_f32(16 * HIDDEN_SIZE);
+    if (!ctx->W_sw_16 || !ctx->W_post_16) {
+        fclose(fp);
+        return -4;
+    }
+
+    if (fread(ctx->W_sw_16, sizeof(float), 16 * INTER_SIZE, fp) != 16 * INTER_SIZE ||
+        fread(ctx->W_post_16, sizeof(float), 16 * HIDDEN_SIZE, fp) != 16 * HIDDEN_SIZE ||
+        fread(ctx->B_len_16, sizeof(float), 16 * 6, fp) != 16 * 6 ||
+        fread(ctx->b_16, sizeof(float), 16, fp) != 16 ||
+        fread(ctx->centroids_14, sizeof(float), 14 * 16, fp) != 14 * 16) {
+        fclose(fp);
+        return -5;
+    }
+    fclose(fp);
+    ctx->has_16d_head = 1;
+    return 0;
+}
+
+int q4b_l10_forward_16d_ragged_batch(
+    Q4BL10Context *ctx,
+    const int32_t *flat_token_ids,
+    const int32_t *cu_seqlens,
+    int num_prompts,
+    const float *word_counts,
+    float *out_z16,
+    int32_t *out_archetype_id
+) {
+    if (!ctx || !ctx->has_16d_head || !flat_token_ids || !cu_seqlens ||
+        num_prompts <= 0 || !word_counts || !out_z16) return -1;
+
+    float *dummy_surf = (float *)calloc((size_t)num_prompts * 4, sizeof(float));
+    float *dummy_z4   = (float *)calloc((size_t)num_prompts * 4, sizeof(float));
+    if (!dummy_surf || !dummy_z4) {
+        free(dummy_surf);
+        free(dummy_z4);
+        return -2;
+    }
+    int rc = q4b_l10_forward_ragged_batch(ctx, flat_token_ids, cu_seqlens, num_prompts, dummy_surf, dummy_z4);
+    free(dummy_surf);
+    free(dummy_z4);
+    if (rc != 0) return rc;
+
+    #pragma omp parallel for schedule(static) num_threads(ctx->num_threads)
+    for (int b = 0; b < num_prompts; b++) {
+        int t0 = cu_seqlens[b];
+        int slen = cu_seqlens[b + 1] - t0;
+        float t_f = (float)(slen > 0 ? slen : 1);
+        float inv_l = 1.0f / t_f;
+        __m256 vinv = _mm256_set1_ps(inv_l);
+
+        float mean_post[HIDDEN_SIZE] __attribute__((aligned(32)));
+        memset(mean_post, 0, sizeof(mean_post));
+        for (int t = t0; t < t0 + slen; t++) {
+            const float *src = ctx->h_cur + (size_t)t * HIDDEN_SIZE;
+            for (int c = 0; c < HIDDEN_SIZE; c += 8) {
+                _mm256_store_ps(mean_post + c, _mm256_add_ps(_mm256_load_ps(mean_post + c), _mm256_loadu_ps(src + c)));
+            }
+        }
+        for (int c = 0; c < HIDDEN_SIZE; c += 8) {
+            _mm256_store_ps(mean_post + c, _mm256_mul_ps(_mm256_load_ps(mean_post + c), vinv));
+        }
+
+        const float *mean_sw = ctx->mlp_up + (size_t)b * INTER_SIZE;
+        float w_f = word_counts[b] >= 1.0f ? word_counts[b] : 1.0f;
+        float sl6[6] = { w_f, log1pf(w_f), 1.0f / w_f, t_f, log1pf(t_f), 1.0f / t_f };
+
+        float *zb = out_z16 + (size_t)b * 16;
+        float norm_sq = 0.0f;
+        for (int k = 0; k < 16; k++) {
+            __m256 acc0 = _mm256_setzero_ps();
+            __m256 acc1 = _mm256_setzero_ps();
+            const float *wp = ctx->W_post_16 + (size_t)k * HIDDEN_SIZE;
+            for (int c = 0; c < HIDDEN_SIZE; c += 16) {
+                acc0 = _mm256_fmadd_ps(_mm256_load_ps(mean_post + c),     _mm256_load_ps(wp + c),     acc0);
+                acc1 = _mm256_fmadd_ps(_mm256_load_ps(mean_post + c + 8), _mm256_load_ps(wp + c + 8), acc1);
+            }
+            const float *ws = ctx->W_sw_16 + (size_t)k * INTER_SIZE;
+            for (int c = 0; c < INTER_SIZE; c += 16) {
+                acc0 = _mm256_fmadd_ps(_mm256_loadu_ps(mean_sw + c),     _mm256_load_ps(ws + c),     acc0);
+                acc1 = _mm256_fmadd_ps(_mm256_loadu_ps(mean_sw + c + 8), _mm256_load_ps(ws + c + 8), acc1);
+            }
+            float val = ctx->b_16[k] + hsum256_ps(_mm256_add_ps(acc0, acc1));
+            for (int j = 0; j < 6; j++) val -= sl6[j] * ctx->B_len_16[k][j];
+            zb[k] = val;
+            norm_sq += val * val;
+        }
+
+        if (out_archetype_id) {
+            float inv_n = 1.0f / sqrtf(norm_sq > 1e-12f ? norm_sq : 1e-12f);
+            int best_c = 0;
+            float best_sim = -1e9f;
+            for (int c = 0; c < 14; c++) {
+                float sim = 0.0f;
+                for (int k = 0; k < 16; k++) sim += (zb[k] * inv_n) * ctx->centroids_14[c][k];
+                if (sim > best_sim) { best_sim = sim; best_c = c; }
+            }
+            out_archetype_id[b] = best_c;
+        }
+    }
+    return 0;
 }
