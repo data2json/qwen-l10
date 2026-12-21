@@ -6,6 +6,9 @@ __pycache__/
 *.so
 *.bin
 !c99/trit_router_weights.bin
+!c99/trit_router_16d_weights.bin
+!c99/l10_16d_fused_head.bin
 *.pt
 *.npz
 !data/l10_steering_vectors.npz
+!data/l10_full2560_taxonomy_transform.npz
